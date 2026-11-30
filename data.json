@@ -2,105 +2,123 @@
   "tickers": {
     "fed_rate": "Chưa có dữ liệu",
     "cpi": "3.7%",
-    "usd_vnd": "25,831",
-    "vnindex": "1,653.90",
-    "vnindex_change": "+24.22",
-    "vnindex_change_pct": "+1.49%",
-    "vnindex_direction": "up",
-    "vnindex_previous_close": "1,629.68",
-    "vnindex_updated_at": "27/11/2026 15:33"
+    "usd_vnd": "25,829",
+    "vnindex": "1,644.78",
+    "vnindex_change": "-9.12",
+    "vnindex_change_pct": "-0.55%",
+    "vnindex_direction": "down",
+    "vnindex_previous_close": "1,653.90",
+    "vnindex_updated_at": "30/11/2026 10:50"
   },
   "macro": [
     {
-      "title": "Tăng trưởng việc làm ổn định ở Mỹ sẽ giữ Fed tập trung vào lạm phát",
-      "summary": "Báo cáo cho thấy tăng trưởng việc làm ở Mỹ vẫn ổn định. Điều này khiến Cục Dự trữ Liên bang tiếp tục chú ý đến áp lực lạm phát. Fed có thể duy trì chính sách hiện hành.",
+      "title": "Fed Mỹ bước vào giai đoạn yên lặng khi các nhà hoạch định chính sách nhận thấy lạm phát đang lan rộng",
+      "summary": "Fed Mỹ đã chính thức vào thời kỳ không đưa ra quyết định lãi suất mới, trong khi các nhà hoạch định lo ngại lạm phát có xu hướng tăng rộng hơn. Dữ liệu CPI năm 2026 cho thấy mức tăng 3,7%, gây áp lực duy trì chính sách thắt chặt. Thị trường dự đoán Fed sẽ tiếp tục theo dõi chặt chẽ các chỉ số kinh tế.",
       "tag": "Vĩ mô / FED / Lạm phát",
-      "source": "Bloomberg",
+      "source": "The National",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdzlPUHF5bHAyM3ZnXzVlb2sxU1BmQzRpTmJ2TDVSM29zdll6VVpscFdWYkhXSXNKdmh3U0NSM3V1b0ZsVUpOZFo4U1FyMmtyTnpZeEtWZFJrUzQ2Ukc2d0xtZmZ1UlZPMURqTHRWMEdXMTRTZmczZ2cxOFA3NFRnNmhnYXFkMFNFYWhDMjRNSEdMdk9UWWdvX005bFhCbjVZX0NJX01taDUzc1BUa3JLcVhjbVo5TjVvMmF4M0ZuY1lhaGk0clhN?oc=5",
+      "published_at": "Mon, 30 Nov 2026 02:37:30 GMT",
+      "id": "506c51a52d7f0d324bd4"
+    },
+    {
+      "title": "Tăng trưởng việc làm ổn định ở Mỹ khiến Fed tiếp tục tập trung vào lạm phát",
+      "summary": "Báo cáo việc làm mới cho thấy thị trường lao động Mỹ vẫn tăng trưởng mạnh, hỗ trợ nền kinh tế. Tuy nhiên, Fed vẫn ưu tiên kiểm soát lạm phát, với CPI năm 2026 đạt 3,7%. Các nhà phân tích cho rằng Fed có thể duy trì chính sách thắt chặt cho đến khi lạm phát giảm.",
+      "tag": "Vĩ mô / FED / Lạm phát",
+      "source": "Bloomberg.com",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWFZHUS1tZm51Tm9uSVRDODVGVHFLRWduTjdZMEJQRFpOQW9hSnJweE0yNnJpUlpzal9jblpZNEpBbUUxbDVmTkstZF8yWHlqRG5VSmFpQmlhTzZuTlhtZzhEN0RhM1dSOHlMTkFDRnpEUklna29Rb05KRHB4UDJ2MzFYWWJMXzk0NWdkNEl6QkstUENtbEV3NFF0a1duRlNZRWNRMWFtNUZvT3ZYZEhGcHVn?oc=5",
       "published_at": "Sun, 29 Nov 2026 16:54:14 GMT",
       "id": "d33ec146423b2fda9c44"
     },
     {
-      "title": "Fed Mỹ bước vào giai đoạn yên lặng khi các nhà hoạch định chính sách nhận thấy lạm phát đang lan rộng",
-      "summary": "Fed đang trong thời kỳ yên lặng trước cuộc họp. Các nhà hoạch định nhận thấy lạm phát đang mở rộng phạm vi. Điều này có thể ảnh hưởng đến quyết định lãi suất.",
+      "title": "Thị trường lao động mạnh ở Mỹ đặt thử thách cho cuộc chiến chống lạm phát của Fed",
+      "summary": "Thị trường lao động Mỹ vẫn mạnh mẽ với mức tăng việc làm cao, gây áp lực tăng lương. Điều này làm Fed phải cân nhắc giữa duy trì tăng lãi suất và không làm suy giảm tăng trưởng. CPI hiện ở mức 3,7% vẫn là mối quan tâm chính.",
       "tag": "Vĩ mô / FED / Lạm phát",
-      "source": "www.thenationalnews.com",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdzlPUHF5bHAyM3ZnXzVlb2sxU1BmQzRpTmJ2TDVSM29zdll6VVpscFdWYkhXSXNKdmh3U0NSM3V1b0ZsVUpOZFo4U1FyMmtyTnpZeEtWZFJrUzQ2Ukc2d0xtZmZ1UlZPMURqTHRWMEdXMTRTZmczZ2cxOFA3NFRnNmhnYXFkMFNFYWhDMjRNSEdMdk9UWWdvX005bFhCbjVZX0NJX01taDUzc1BUa3JLcVhjbVo5TjVvMmF4M0ZuY1lhaGk0clhN?oc=5",
-      "published_at": "Sun, 29 Nov 2026 17:27:54 GMT",
-      "id": "506c51a52d7f0d324bd4"
-    },
-    {
-      "title": "Mối quan hệ giữa lạm phát, lãi suất và tăng trưởng kinh tế, và ý nghĩa đối với Chủ tịch mới của Fed",
-      "summary": "Bài viết khám phá cách lạm phát, lãi suất và tăng trưởng kinh tế tương tác. Nó cũng phân tích tác động đối với Chủ tịch mới của Cục Dự trữ Liên bang. Các yếu tố này sẽ định hướng chính sách tiền tệ.",
-      "tag": "Vĩ mô / FED / Lạm phát",
-      "source": "Equitable Growth",
-      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNNFA5UjFuU2liNzRjVGlwRWtsbWVuM0tsUnVmaUVQYl9adnBocWlmZVNObVN4NkNEdl9haV93RENXR3dnektFY2dpM3JBaXZ6UUMtYWM3bDJzcV90VUd5dEc3RjhPcE56WmFSZDllNkZSeW82R2NobUROdEtuekhPZFRlY0hiVzlWX2NEOHM1VWk2ZVJwaExGdHUwRUNRNjZnbnRhakFjNzNfcG1mSEkyQU5FYkV0ZkxTcF93WFNmVjhtRW9pRE9LQ2Q0aXpkVUtMYXA0Y2w4bTJDaFR3RFlOWGxQeEkyQ0ItcHgwOFhsZ0lRRURKSDZPUlN2ZnNUQ3B3NU1EcXd1ZnlnUHQ2Y2xLb2ZuUQ?oc=5",
-      "published_at": "Sat, 28 Nov 2026 12:21:00 GMT",
-      "id": "93e07b730a5827501536"
+      "source": "سانا",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1qcnV5T2tkN1FxcHIySmV6bEFxM2hteWM0LW83c21sMEpXUjNsZTQtVUpyZ2E5eUJjamJ2OG11UUpIMWx5WXotcF93aUk?oc=5",
+      "published_at": "Sun, 29 Nov 2026 12:15:04 GMT",
+      "id": "bf195b9182b864df1d4a"
     }
   ],
   "vietnam": [
     {
-      "title": "Khởi đầu tích cực, VN-Index vẫn giảm gần 35 điểm cuối tuần",
-      "summary": "VN-Index bắt đầu tuần với xu hướng tích cực nhưng vẫn giảm khoảng 35 điểm trong cuối tuần. Thị trường chứng khoán cho thấy áp lực bán nhẹ. Đà giảm này cần được theo dõi.",
+      "title": "Chứng khoán tuần mới: Kỳ vọng VN-Index lấy lại mức 1.700 điểm",
+      "summary": "VN-Index hiện đang ở mức 1.644,78 điểm, gần mức 1.700 điểm mà nhà đầu tư mong đợi. Các nhà phân tích cho rằng nếu xu hướng tích cực tiếp tục, chỉ số có thể vượt ngưỡng này trong tuần tới. Đồng thời, tỷ giá USD/VND duy trì ở mức 25.829.",
       "tag": "Việt Nam / Tỷ giá / Thị trường",
-      "source": "Báo và Phát thanh Truyền hình Hà Nội",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNaUtPNzRqR3JRMVFQanA4aXp2Zzd2OHZ1a0VzY0pCRlZNa0hpZjd5TTlGNG90RzJIbEFvZV81MDE4d0U5SXcwZDlwOGo4empvT2tkTXR2MjUtM0pTT0xyNzJQVWIxMVpGRzhNS3U0X2VaMEVpXzRMWERpMkdLQmtJTGhxeFRYZ0hUUVV6VWhKcHhLNV9lWldVaGhuRnFkLWE1Y0lMczB3?oc=5",
-      "published_at": "Sun, 29 Nov 2026 11:25:00 GMT",
-      "id": "2f08c21c93cd15a57138"
+      "source": "Báo Tuổi Trẻ",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObUtIeFpna3FtejRicnlSQ09yYW1DbDRMalRsbElYRTJPOEZVUURWVzlVTHVVRC1ieERYLUVVanhxSFBnQVhiRlhNdnhTTkFkN09ZSlRjcGZfdHJIdE9Tc21BX1NGVnlRbjc0c1hjSW0yTHo0LUpVRW83NkkzSEMxR093QnZJM3N4Q0hlV2lwb0RJcGFBMXBhYmV2R2h1MHJpLUtN?oc=5",
+      "published_at": "Mon, 30 Nov 2026 00:23:00 GMT",
+      "id": "3369c76a38663c831f8b"
     },
     {
-      "title": "Chuyên gia: VN-Index vẫn trong xu hướng giảm giá ngắn hạn",
-      "summary": "Theo chuyên gia, VN-Index đang duy trì xu hướng giảm giá trong ngắn hạn. Áp lực bán có thể tiếp tục trong thời gian tới. Nhà đầu tư cần thận trọng.",
+      "title": "VN-Index tiến gần ngưỡng cản 1.700 điểm",
+      "summary": "VN-Index đang dao động quanh 1.645 điểm, chỉ cách ngưỡng 1.700 điểm khoảng 55 điểm. Nếu tâm lý thị trường tích cực và dòng vốn ròng vào, chỉ số có thể phá vỡ mức cản này. Tỷ giá USD/VND hiện ở 25.829, hỗ trợ nhập khẩu và ảnh hưởng đến lợi nhuận doanh nghiệp.",
       "tag": "Việt Nam / Tỷ giá / Thị trường",
-      "source": "CafeF",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbzZvQkRoOHV5dU9sQVcwMHdicEpGbUJnV2hNOFZmSURhWTBhbzdISWduQWFKQTR0VkNWcmFnTkRHcUkybEpxb3BWYk9VMl8zVlBLY1J0ZlpJNGhCYXprZjFuUEpMMW1ONFEzZWdlbmhoV3lfUkRlcEFxcERDOFl1Y3NhWnVBczdMSDhZRkMxbEtSRjBPVi04ekVEcks?oc=5",
-      "published_at": "Sun, 29 Nov 2026 14:10:00 GMT",
-      "id": "bb43a90555ceb5fe3f08"
+      "source": "Tạp chí Kinh tế - Tài chính Online",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcm1mN3c1QWlxZmVna0dIdmlNUFZsX0NXOExIWnpJSno4R25TaWRZS2Y0WnBPWkxKTTA1cGFVY3NtSnBISUhNaTd5WFhZM011aS16ZnUyQXpMN25MT0UtWDhqWEZRYXpZSzJwYjZRNk1UZlI5dEx4TU1mMVo1Z3hXc2tneU5pczg?oc=5",
+      "published_at": "Mon, 30 Nov 2026 02:09:24 GMT",
+      "id": "3161bb9f421257afc2f8"
     },
     {
-      "title": "NHNN bơm ròng gần 100 nghìn tỷ, lãi suất bắt đầu giảm rõ",
-      "summary": "Ngân hàng Nhà nước đã bơm ròng gần 100 nghìn tỷ đồng vào thị trường. Đồng thời, lãi suất đang giảm đáng kể. Biện pháp này nhằm hỗ trợ thanh khoản và tăng trưởng kinh tế.",
+      "title": "VN-Index hồi phục nhưng chưa xác nhận đáy",
+      "summary": "Sau một thời gian giảm, VN-Index đã tăng lên mức 1.644,78 điểm, cho thấy dấu hiệu hồi phục. Tuy nhiên, các chuyên gia vẫn cảnh báo chưa chắc đã đạt đáy mới. Tỷ giá USD/VND ổn định ở 25.829, giảm áp lực lên các công ty nhập khẩu.",
       "tag": "Việt Nam / Tỷ giá / Thị trường",
-      "source": "Tạp chí Diễn đàn Doanh nghiệp",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMnF5SkxHZkczUWNMaTk0U0t0cS1hOFU1U3Bra19tejlCdUdod1B5TUdxTzZncG53YXRoNGJEWko3QUdIekMycHNBS1pYakJ5Rk9IT3BTLW5mYXlYTEh0SDZtemd4VncwVVpzWmFHVG1HSWRpdE9xN3BEVzMwZTIwUU1HaHFRQjhpdThKYll3UUl4Z1NKY3hTbEZnM0hQckdW?oc=5",
-      "published_at": "Sun, 29 Nov 2026 09:05:01 GMT",
-      "id": "1db0b478c12e1a2242dd"
+      "source": "Tin nhanh chứng khoán",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdXRRR2F4RnRQa1N5ZEVqQVdGQi0tNW1LMW9FUzZUaWZ6eUR2VUdMUkZZVWowclFmdElJX19ZbkpTbEdnVVFJeVBmbXVvWS10N3NJOGVka3pCUXZsa2FUOE43UW1BNUI5N3lqdkZOR3BBcFVxUkUwOUpIdkpEYUdHX0xhTkczaENpRjZHQVhHb1dSd9IBkgFBVV95cUxQdXRRR2F4RnRQa1N5ZEVqQVdGQi0tNW1LMW9FUzZUaWZ6eUR2VUdMUkZZVWowclFmdElJX19ZbkpTbEdnVVFJeVBmbXVvWS10N3NJOGVka3pCUXZsa2FUOE43UW1BNUI5N3lqdkZOR3BBcFVxUkUwOUpIdkpEYUdHX0xhTkczaENpRjZHQVhHb1dSdw?oc=5",
+      "published_at": "Sun, 29 Nov 2026 23:34:40 GMT",
+      "id": "ceba054b60fcd416732c"
     }
   ],
   "ai": [
     {
-      "title": "Đại biểu Ro Khanna cho biết sẽ thẩm vấn CEO Nvidia về cách Trung Quốc có được chip AI trong phiên điều trần Quốc hội",
-      "summary": "Đại biểu Ro Khanna dự định hỏi CEO Nvidia về việc Trung Quốc thu mua chip AI. Vấn đề này sẽ được đưa ra trong phiên điều trần của Quốc hội Mỹ. Cuộc thẩm vấn nhằm làm rõ nguồn gốc và kiểm soát xuất khẩu.",
+      "title": "Amazon chuẩn bị thách thức Nvidia với doanh nghiệp chip AI riêng",
+      "summary": "Amazon đang phát triển chip AI riêng nhằm cạnh tranh với Nvidia trong lĩnh vực tính toán hiệu năng cao. Sản phẩm mới hứa hẹn cải thiện hiệu suất đào tạo mô hình AI so với các giải pháp hiện có. Đây là bước đi quan trọng trong cuộc đua công nghệ AI toàn cầu.",
       "tag": "Trí tuệ nhân tạo / Chip AI",
-      "source": "NBC News",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOclE5WEE1WmQyd09ld054RHJoTFg5T0dOejRuN3BfV0xlRVhpTjJHc2NfRWJ4WG9zSGdxc2d5bUg1SUpUOHRja0lSU1BKcHQ1NkZyS1QzYnY0Zjc1VS1RRlFBYkV2Y3hhR19relhESUVRVFg0d0VySEtPclFxNkp3VzZidDV1QTB6Qy1HTkNBVTREOHhRYmgwM3pGNWh1TThXZk9sNUFMY2FuWkxRR0NhNERKZVFTX3RpMEIw?oc=5",
-      "published_at": "Sun, 29 Nov 2026 19:39:52 GMT",
-      "id": "26b6bcd39e42523b5e11"
+      "source": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTjB1TUFSQXdkZkNpMTJNR1Vpb1ptYk52WkpSVTlvVkloRVJoeDdrNHZkaHN4ak1UbXZRcUJRWUl4eEJWTlFRVlVIdDNMX0MzaEFqYmhGRWxjakpocW54LWM2QUdVSFMtWVMyX0wwWW1pRENjaUQ3NXNRRnBkc2IyT0liNnZpN2tvTDE5ZW9wVUt5Q0w2a3dRTDFZaGFud2J6c0g3X0RYOWdERTdLY1FMOE5kN0Z3N3hIRzgw?oc=5",
+      "published_at": "Sun, 29 Nov 2026 22:00:05 GMT",
+      "id": "da05072ebec002fbbcee"
     },
     {
-      "title": "Cố vấn Trump cho rằng Mỹ nên thắt chặt việc tiếp cận chip AI nếu chúng rơi vào tay kẻ xấu",
-      "summary": "Một cố vấn của Trump khẳng định Mỹ cần siết chặt kiểm soát chip AI. Nếu chip rơi vào tay kẻ xấu, có thể gây rủi ro an ninh. Đề xuất này nhấn mạnh việc quản lý công nghệ cao.",
+      "title": "Trump cho rằng chip mới của Nvidia có thể làm cho chip Blackwell AI trở nên lỗi thời",
+      "summary": "Cựu Tổng thống Trump tuyên bố rằng các chip mới của Nvidia có thể làm cho chip Blackwell AI của công ty trở nên lạc hậu. Lời phát biểu này phản ánh mối quan ngại về tốc độ đổi mới trong ngành chip AI. Các nhà phân tích theo dõi phản ứng của thị trường đối với tuyên bố này.",
       "tag": "Trí tuệ nhân tạo / Chip AI",
-      "source": "The Washington Post",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaDUwMElBc2FzcmhZNXdrUmdjTWlvb0I4eFZMLUdIaXBrRGQ4aWRMamRvZ0g3NV9OSmN3TC1YbHR3MzRNc003RjkxS3VfUXZReXk5eXF0WjRIUURYZDNCS09xbDJ0TlZaTlhodGRmUzFyS01qY2F5QUhjWE0xcjRZeUxLelZSMDd6ekp4dFJnMW50X1RFc01TVE1TZTM0THI5aFdpbVRUNGFMcVhJelgyLXNoN0tWVEpBQTBTbTJyM3l3UQ?oc=5",
-      "published_at": "Sun, 29 Nov 2026 19:50:48 GMT",
-      "id": "9cd9b34f7726b94435ef"
+      "source": "Anadolu Ajansı",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRGp1bWYzd25RQ2tQeUNILVJndHkwRjNzM3BHbnBydUh5Tm40Q3ZHUkt1YnlDWVpSYXoyRm8zcmFhYnVlQ0p3Z1NsQWpjWlpKM3dOUVRnY3E4aWNKdE5PaFpZRmtONDVDWmczdFl5U25lbTlSdEd2NmVVTURsSmU4VWoxNERaajkzYmF2UVdIZHRZUTZUekl0b2dUYl9UVGVHb1VzZFQxUm0zcEdySTAwVzhB?oc=5",
+      "published_at": "Mon, 30 Nov 2026 03:08:40 GMT",
+      "id": "4d3fefee315fda589fef"
     },
     {
-      "title": "Không phải Nvidia, không phải AMD. Đây là cổ phiếu chip AI tôi sẽ mua trước năm 2027",
-      "summary": "Bài viết đề xuất một cổ phiếu chip AI tiềm năng không phải của Nvidia hay AMD. Tác giả tin rằng cổ phiếu này sẽ tăng mạnh trước năm 2027. Đề xuất hướng tới nhà đầu tư quan tâm vào công nghệ AI.",
+      "title": "Amazon chuẩn bị bán chip AI cho khách hàng bên ngoài – Đánh giá Trainium so với Google TPU và Nvidia",
+      "summary": "Amazon đang chuẩn bị mở bán chip AI Trainium cho các khách hàng bên ngoài, nhằm mở rộng thị phần. Đánh giá cho thấy Trainium có hiệu năng cạnh tranh so với Google TPU và các sản phẩm của Nvidia. Việc này có thể thay đổi cân bằng cung cầu trong thị trường chip AI.",
       "tag": "Trí tuệ nhân tạo / Chip AI",
       "source": "Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSVJLZXpxUjlDTExJdm0zUE9id3FYdDlqTldWd3BGTFc2bHVKR2RLZ0pxRGNXLXpkTWdpM0RLRVhYYV94a2xYTFdObC1JcUE0ODVhdVBDXzZDVlQ2X2ViZGFkV0xvUTVNd0g1TXNVaHhpam1xQ2FDTG13LUJka2c1ek1WcS1WUXVuU2wyM2VLRnZqYmVuVFNFOQ?oc=5",
-      "published_at": "Sun, 29 Nov 2026 14:32:02 GMT",
-      "id": "49d76c8ebaf4e7a1c20f"
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTlA3TFNkdjVlSEdwT0xzS29pLUNsR3p2WW5xRlFmbVpGTC0zdTgzN0JOUVhEZlhEQ19tSG44b1FGMENma1lNMm0yaDBBV1U0VUsyZlZ2bE9sMFExQ2VBQ0RCZDREZ1BRazRjVGRxc2JzaHRvS1pCNW9jbldNeGNpb2pIb2V6cFZCNVdBbHBKemFQU2dsaElXUA?oc=5",
+      "published_at": "Mon, 30 Nov 2026 03:14:00 GMT",
+      "id": "036b60a40d942d25cfb4"
     }
   ],
   "logistics": [
     {
+      "title": "Cước vận tải trước sức ép giảm giá",
+      "summary": "Giá cước vận tải tại Việt Nam đang chịu áp lực giảm giá. Điều này có thể hạ thấp chi phí logistics cho các doanh nghiệp vận chuyển.",
+      "tag": "Logistics Việt Nam",
+      "source": "Báo Quân đội nhân dân",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbGVQd182MDE3N0F6bTliX1NwYWVqT2Uta3VkSEdjU1FsencxWElfVlNjWWtZc19WakpMNXNOZFlMSGh0OFd2VGw0M2xmc1dSUHkxUGs3emNiSmZ0MlYtd1hlS09tTGRIREo0VFY1bkgyZ0F5WXJKeVVsLUluclZTWUU0ZFRTTUpi?oc=5",
+      "published_at": "Sun, 29 Nov 2026 06:09:14 GMT",
+      "id": "5781401e2e2292fbe729"
+    },
+    {
+      "title": "Chủ tịch FIATA: 05 trụ cột chiến lược để Việt Nam xây dựng chuỗi cung ứng bền vững, có khả năng chống chịu",
+      "summary": "Chủ tịch FIATA đề xuất năm trụ cột chiến lược nhằm giúp Việt Nam xây dựng chuỗi cung ứng bền vững và tăng khả năng chịu đựng rủi ro. Các biện pháp này hướng tới nâng cao hiệu quả và độ tin cậy của logistics trong nước.",
+      "tag": "Logistics Việt Nam",
+      "source": "Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZzlzalBNT01kcS1KRklKVV9tOWlxWXpISGZGYXNzMHFKdWxnQ28xSnJ3NDl2Y0hlbDZOeWtfQnNxblJzV2pndlI5Qng2NzNsU3RIZUlRNVdFSkQ0MTJ1QW0zUlI2SXpvNGdJVjZtSVpaa2ZPeUZ4ZjRjajZHRjhOVWdpYVlXbzN2aE1QUElya1BYUFlkN0dKblJKcmQzTk9ndDZWUTE5dzl4Rjkzb2pmYzh0YTlrckhhVDFYM2lPNGtaVy1mTmc?oc=5",
+      "published_at": "Mon, 30 Nov 2026 03:06:31 GMT",
+      "id": "b0a46ac12413caa80340"
+    },
+    {
       "title": "Thương vụ liên quan siêu cảng Cần Giờ gần 129.000 tỉ đồng được chấp thuận có điều kiện",
-      "summary": "Giao dịch liên quan đến siêu cảng Cần Giờ trị gần 129.000 tỉ đồng đã được chấp thuận có điều kiện. Điều này cho thấy dự án siêu cảng đang tiến tới triển khai và có thể tăng năng lực cảng, thu hút lưu lượng hàng hóa.",
+      "summary": "Một thương vụ trị giá gần 129.000 tỉ đồng liên quan đến siêu cảng Cần Giờ đã được cấp phép có điều kiện. Việc này đánh dấu bước tiến trong việc phát triển cảng sâu và mở rộng năng lực xử lý hàng hóa tại miền Nam.",
       "tag": "Logistics Việt Nam",
       "source": "Laodong.vn",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbmoxZXl3VjRmR3c3TnZqeU84bDc5NGpHQ01Wd2FCcFZ0NXp2d2hMWFhIeGZUV0VUWUVtUDhfRlhMbXFyNWNTMnV5WlNWdGhTWFBqWjd4VlotVzVtandXeXZ3QUFqYVhjMXdjZy1aeDJMeHdLVUg4VU9xSnl6NjZQLTVqYUpOS0FUbkFsWGlrc054allNYmJGdFBpTVVVaE11S2tkSmEzeDlfT1l5VENUTTVDaHVWdWNCalhpcC1HUFRZQU1pQkE?oc=5",
@@ -108,142 +126,124 @@
       "id": "f6f1e2ddf03d00892960"
     },
     {
-      "title": "Cảng Cần Giờ được đầu tư gần 5 tỉ USD, doanh nghiệp nêu đề xuất để “siêu cảng” tiếp nhận “siêu tàu” 24/7",
-      "summary": "Đầu tư gần 5 tỉ USD vào cảng Cần Giờ đang được thực hiện, doanh nghiệp đề xuất nâng cấp để cảng có thể tiếp nhận siêu tàu 24/7. Dự án đang trong giai đoạn đầu tư, hứa hẹn cải thiện khả năng xử lý container và giảm thời gian quay vòng.",
-      "tag": "Logistics Việt Nam",
-      "source": "Báo Dân Việt",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQ3laRFJwME1pTmNTcjFfcVE2VmNaZUVlT0lOLWRqOTRoVW83aDk3dTM3RUZMUFZmYWtYYWp0WmtweWdBY21lWm9NVTRybW5DVjlTUXpNWG81enRHbDNoR29FQjZ4aVZRRWFVSlJIMkVQb2xnYko4WFpfdWpxZzFweFB1LWtpbHBkdXo5aGp6MWdzdTdyNnp1bTZ0RUNralV0aXB3b1hIcVd0Unc3NDdqa1EtcFEySE5YQmc3Z1h5bkQ1bUZIRDRpR041dWw?oc=5",
-      "published_at": "Sat, 07 Nov 2026 08:00:00 GMT",
-      "id": "156d8b3c76becf6de21c"
-    },
-    {
-      "title": "Vận tải hàng hóa: Hàng không Việt cần đổi mới để tranh thị phần",
-      "summary": "Bài viết nhấn mạnh nhu cầu đổi mới trong vận tải hàng không Việt Nam để cạnh tranh thị phần. Đề cập đến các thách thức và cơ hội cải tiến dịch vụ hàng không cargo.",
-      "tag": "Logistics Việt Nam",
-      "source": "Tạp chí Hàng không",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNN29aa0hzMWphTHdhcFR5VWtIWGdSem5jUUtQbVktRl8zRXlTb01jTzF2d0FFTjFGRWk5enlmYWpDOV9iTGhIUEpZOXpTQWI0RmVTTEZaX0tXdm1HSEx2Mmd0eDA3bUllYllRMS1PeGg2cmNWdF9YVVBJRGhVeTFIaVJSLTJabl9rV3hvUTVfM0JaZTNsdTBhR2lJNjBYZDQ0WGc0?oc=5",
-      "published_at": "Wed, 25 Nov 2026 07:38:40 GMT",
-      "id": "f9de9a47296f7330f4dc"
-    },
-    {
       "title": "Lo ngại chiến tranh Iran làm tăng mạnh giá cước container toàn cầu",
-      "summary": "Lo ngại về xung đột tại Iran đã đẩy giá cước container toàn cầu lên cao, làm tăng chi phí vận chuyển hàng hóa quốc tế. Tình hình này gây áp lực lên chuỗi cung ứng toàn cầu.",
+      "summary": "Căng thẳng liên quan đến chiến tranh Iran đã khiến giá cước container trên toàn cầu tăng vọt. Sự tăng giá này ảnh hưởng đến chi phí vận chuyển hàng hóa quốc tế.",
       "tag": "Logistics Thế giới",
       "source": "EnergyNow.com",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdmtCcm5uQXIxNTktbnI1QW55LWtqTjJvODRGWVJUUS04aW1TNWVhS1FpNVNicW5vWHhxWm1pU0FVYmZQRnNNNXRULUlRTHdQQ2gtaThhS19TVUZwdmZ0WG52SUlDUmRBellYVG96ckZ3WjVNSHp4WGNKV1ZidVA0U0JiS1ZON3VZaFA3UWJpMVJxNFllMElwSQ?oc=5",
-      "published_at": "Fri, 27 Nov 2026 21:23:45 GMT",
+      "published_at": "Sat, 28 Nov 2026 02:34:33 GMT",
       "id": "3e9276e6088403c56cd1"
     },
     {
-      "title": "Cập nhật thị trường cước vận tải biển tuần: 27 tháng 11 năm 2026",
-      "summary": "Báo cáo cập nhật xu hướng giá cước vận tải biển trong tuần tới ngày 27/11/2026, cung cấp thông tin về biến động thị trường. Các doanh nghiệp có thể dùng dữ liệu này để dự báo chi phí vận chuyển.",
+      "title": "Thị phần vận tải hàng hóa bằng đường sắt của Thụy Sĩ giảm xuống mức thấp kỷ lục 35%",
+      "summary": "Thị phần vận tải hàng hóa bằng đường sắt tại Thụy Sĩ đã giảm xuống mức kỷ lục 35%. Sự sụt giảm này cho thấy xu hướng chuyển sang các phương thức vận tải khác như đường bộ.",
       "tag": "Logistics Thế giới",
-      "source": "Xeneta",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5WYURuSGkwYmhqSUZJd1l1dHRaOENNR2d3bUJIQTBXMEpfcDdDSzZ1UlRjS0F3NDh1UG9FdHV2RHpTWEllU1F2eGFkQ19pTFhidWNBSmcyS21xMF9MX0t3MmhWY1ZUM2lWMjlVZHozMHdrdW1q?oc=5",
-      "published_at": "Thu, 26 Nov 2026 16:55:14 GMT",
-      "id": "89c80b0f3b63cf0cc4b0"
+      "source": "RAILMARKET.com",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTWQzWkdvcF9wTjZnbTNBUHlaQ0ZROW4wdXVNNGJza3dRV2RKYkZ1Q2oxUW5KbFVJSkFpNEtqcVJNZEdibEpSaGx1NkVWZUdfd0wtMlZ0dlY0MldKcU81YWt3b2V0VUJfSFA5UHYwRHZyS2RGU1NpNHNfOFg0MFpIeGNGRnhyX2o5UFhMUlhucGdiSVVINjlCazhvSWdXYXVRamFGUktxU0JmdS1CNEYtY3hQUXBvU2lw?oc=5",
+      "published_at": "Sun, 29 Nov 2026 23:39:26 GMT",
+      "id": "01987527d6b732c92a87"
     },
     {
-      "title": "Vận tải đường sắt Mỹ tăng 4,7% trong tuần khi tải liên tải tăng 8,3%",
-      "summary": "Vận tải đường sắt ở Mỹ tăng 4,7% trong tuần, trong khi tải liên tải tăng 8,3%, cho thấy nhu cầu chuyển hàng bằng rail và intermodal đang tăng. Xu hướng này có thể ảnh hưởng đến giá cước và khả năng cung cấp dịch vụ.",
+      "title": "MSC tăng giá cước vận chuyển từ Viễn Đông tới châu Âu, Bắc Phi và Biển Đen",
+      "summary": "MSC đã nâng giá cước vận chuyển hàng hóa từ khu vực Viễn Đông đến châu Âu, Bắc Phi và Biển Đen. Việc tăng giá này sẽ làm tăng chi phí vận tải trên các tuyến đường biển này.",
       "tag": "Logistics Thế giới",
-      "source": "FreightWaves",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNmFJZXlnYm82bV9DOGg5aUJKcDhubk1qemtTSlh6azhvZW9UZnBfd1otMUZ5Q3V0R0ROa1I0UkNibFJTQklYS0lCTHdXZGRkOHZLamJTRDQ5aXl0bGtPUVhjdVRFb0VxVlFyakJmUlJCNVhGNVpUd3gyVENYQTVUTXdPR1ZIX1NCUmhlMmx2YWlRSWppQlNz?oc=5",
-      "published_at": "Fri, 27 Nov 2026 14:45:31 GMT",
-      "id": "ed1e5cecdb50f1cf5dee"
+      "source": "Container News",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQS2xiTUVaUEt5ZlNVOEtDLXNuWTRhZF8zUFNVYzVGOGFEM3BiOFpwT3FLWC1NWmJnNzhudkNlaHZuMVZISnRlQnN4TXcxalBfdTk0VUxMdjFTcEh0eUpGLUU1SWp4UHF2VVFIUTVSbUdtcVh4NXFpTDAwSnlxNUl5ZVBHUFluZkhKUW15OHBOUkRqMm9ZWE5qWXpUY19Sclk?oc=5",
+      "published_at": "Sun, 29 Nov 2026 23:35:00 GMT",
+      "id": "30c765ab245c68ced42a"
     }
   ],
   "gold": [
     {
-      "title": "Giá vàng hôm nay ngày 29/11: Vàng miếng, vàng nhẫn tăng tại một số thương hiệu",
-      "summary": "Vào ngày 29/11, giá vàng miếng và vàng nhẫn đã tăng lên ở một số thương hiệu. Thông tin được đưa ra bởi Thời báo Tài chính Việt Nam.",
+      "title": "Giá vàng khởi sắc đầu tuần, thị trường đón loạt biến động lớn - Laodong.vn",
+      "summary": "Giá vàng tăng mạnh vào đầu tuần, đồng thời thị trường chứng kiến nhiều biến động lớn.",
       "tag": "Giá vàng",
-      "source": "Thời báo Tài chính Việt Nam",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVFNyaXJnRk13Uy1VUDhRdHF3dEVGeUxWNEczMXlBYmdEYUpzdFVqZXM3OUw0eFBGdG9TTHpsT1RDaG1JVmUzdjk4LXdUdWlQTDIxOEF0SmpJZU94VUpjTGx0UUw3djB4UFlYdHNOeEU5bmtoNjliTk9ObjNXbEZPTHFFSjRtZmc5b3hxOU1ic3U2RzZzVy1WXzlsc0VFQXp1dFJlSFY1dmxnLVRibHNQc3dfb3gzZVhxODE2VkVnYw?oc=5",
-      "published_at": "Sun, 29 Nov 2026 18:39:38 GMT",
-      "id": "d6e6a6e776e81e43cbf7"
+      "source": "Laodong.vn",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZnkzRWtYT3g1ZXo3b09Uckc1d2w5VGVfRzNMVUpXTGk4X1paXzlDbGdPWTJUSjE3MXJLcWJFMFR3ZWIzSUs4TDNEU0g1UWRJVFo2aUFaaTgwT1FJVjg1MFA0UVNYSElXS1VYQ2RzSFJXcDVmak45ZktaSDZSTVFYV253SFdueEpGbzBlbXpVNE1WcUt4VEhxNjlOVHFKRFJyWFlORVJvTHJXQQ?oc=5",
+      "published_at": "Mon, 30 Nov 2026 04:00:26 GMT",
+      "id": "ce31660211ca0adde4c7"
     },
     {
-      "title": "Giá vàng hôm nay 30/11 tăng vọt, áp sát 3.660 USD/ounce trước phiên đầu tuần",
-      "summary": "Ngày 30/11, giá vàng tăng mạnh, chạm gần mức 3.660 USD mỗi ounce trước khi thị trường mở cửa đầu tuần. Báo VietNamNet đưa tin.",
+      "title": "Giá vàng ngày 30/11: Trong nước đứng yên, thế giới tiếp đà tăng - Báo Nhân Dân điện tử",
+      "summary": "Trong ngày 30/11, giá vàng trong nước không thay đổi, trong khi giá vàng toàn cầu tiếp tục tăng.",
       "tag": "Giá vàng",
-      "source": "Báo VietNamNet",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRW9DWnV1Z2dZUU1uc01qcmdKZ1RQaXlKakJ1ZldyRFdFY2IwVzA4NmpMNUZEUjJFc1pET3RzZnM3bjRybmo3NFhSVVVIb2lUQ3JycUNZT2g5M00zYWMxS2U2VTRwbTVoTXRzekJFOFRmUURNQzFkU2ZWVzBQTlBueDNyRnY1WnNsNDUyNUJMd0g4ajNOUnc?oc=5",
-      "published_at": "Sun, 29 Nov 2026 17:41:00 GMT",
-      "id": "7fcc03c84e657bd36e9d"
+      "source": "Báo Nhân Dân điện tử",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOR1M3c3ZUVkU4cElkVWtqeTE4Z2FZV0dTSFBqOHlxaDRKT1UxU3dFUDNHTThQOGhabjFqNlpPT1hrZGRwRkFrQzdjZmJ4Z004d2NXd0hWUVdBMnR6a185UHV1c3lzV2hvZU9rMWhEQTBvWTRLMm1TcTE4WHJDNm5hQ1FQYjk4YmdjRXVWbmJmc1FTcC1KanRkSXFGM3c?oc=5",
+      "published_at": "Mon, 30 Nov 2026 03:41:23 GMT",
+      "id": "b30681f46fac5b2166eb"
     },
     {
-      "title": "Giá vàng miếng, vàng nhẫn trơn ngày 30/11 tại SJC, PNJ, DOJI, Bảo Tín Mạnh Hải, Bảo Tín Minh Châu",
-      "summary": "Vào ngày 30/11, giá vàng miếng và vàng nhẫn trơn được cập nhật tại các cửa hàng SJC, PNJ, DOJI, Bảo Tín Mạnh Hải và Bảo Tín Minh Châu. Thông tin từ CafeF.",
+      "title": "Giá vàng hôm nay 30-11: Vàng thế giới tăng mạnh đầu tuần, có lúc vượt 3.700 USD/ounce - Báo Tuổi Trẻ",
+      "summary": "Vào ngày 30/11, giá vàng toàn cầu tăng mạnh đầu tuần và đã vượt mức 3.700 USD mỗi ounce trong một thời điểm.",
       "tag": "Giá vàng",
-      "source": "CafeF",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOaU1lSmNUX1lBTkhBMk5YMGk0anVNZnZuZjlmQ2dHV3NsVkFBRXU5Z1Q2dFF0dTFuLUEtTkRMeEJHSmNfZmlzNUdVR2QxUzUyZmtWV3VKMVpqcDVzN2FwVzFxeWNwSFZwQkFxdTJ0YV9QM1hqTjVpb3BQbE9jWS1xck9ZWUY1NVBGd3RqdWp6Y2JQSWV4S1NKN1pyUlk3QWp0QTBNOWtLVVcxN0J3RGZOSGZlSjNfSTBPZmJ1OHduWGx0YXFTRHBlYmd2MFJKN01EYmlwangxMXBFUnZHX0k3RmxWQVk?oc=5",
-      "published_at": "Sun, 29 Nov 2026 20:15:00 GMT",
-      "id": "2015f0206dbf016ac8a7"
+      "source": "Báo Tuổi Trẻ",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNc252Q3l2LTgzRHdxcHZXaklqX05mTC12YnhjclBHQmxKOWlBM2cyR21fRUZ1aDVLVFNoUXlWNkEtVUt6VDBpWEdsU01oeklsX1MwWVRoU09mdXoyZERacXduSGwwMUJSelBveXZoNkU2blJMRThnTnppbGlSb1F4QURkQVZzRENMUy1TNG95ZEtMT0RSQ3E5d0VqMlJiTEVNbVd2OVUwcjZZSWplbG5jS2tVeUh2YnI5Ml9janR4SW1Pdw?oc=5",
+      "published_at": "Mon, 30 Nov 2026 00:30:00 GMT",
+      "id": "eaa4a22298c011c46c07"
     }
   ],
   "silver": [
     {
-      "title": "Giá bạc 1 chỉ hôm nay 29/11/2026: 1 chỉ, 1 cây, 1 lượng bao nhiêu tiền?",
-      "summary": "Báo Lâm Đồng cung cấp mức giá của bạc 1 chỉ, 1 cây và 1 lượng vào ngày 29/11/2026. Tiêu đề đặt câu hỏi về giá trị tiền tệ của các khối lượng này.",
+      "title": "Giá bạc 1 chỉ hôm nay 30/11/2026: 1 chỉ, 1 cây, 1 lượng bao nhiêu tiền? - Báo Lâm Đồng",
+      "summary": "Tiêu đề đưa ra câu hỏi về giá của 1 chỉ, 1 cây và 1 lượng bạc vào ngày 30/11/2026.",
       "tag": "Giá bạc",
       "source": "Báo Lâm Đồng",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9ESEpBMzBzRHVxakVWYlFBckdtX1dMR050cmNRajU1dGE0US1qd0pPUllKUDlFZ1pIX0Q3TGxmZXNpeHRacW9ObXNJTQ?oc=5",
-      "published_at": "Sun, 29 Nov 2026 15:39:00 GMT",
+      "published_at": "Sun, 29 Nov 2026 23:38:00 GMT",
       "id": "af0dc37c2f2aebacd4fc"
     },
     {
-      "title": "Biến động giá bạc 29.11: Khởi sắc nhưng triển vọng vẫn nhiều lực cản",
-      "summary": "Vào ngày 29/11, giá bạc có xu hướng tăng lên nhưng vẫn gặp nhiều rào cản về triển vọng. Bản tin được đăng trên Laodong.vn.",
+      "title": "Biến động giá bạc 30.11: Bạc miếng, bạc thỏi bật tăng - Laodong.vn",
+      "summary": "Vào ngày 30/11, giá bạc miếng và bạc thỏi đã có xu hướng tăng.",
       "tag": "Giá bạc",
       "source": "Laodong.vn",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTGtzQm9Dd0RYekdqLUlsaE1WREhCNkZrLVpzZ1FTaVg0V3dyTmFocDIwRXRyRG5YQng0eXVvdzFHZ2MtR3FWaGljaUlmOXdyU3ZINjhlTnlOdm5UcHdxVVI0WXhETzdFeUdPeGdEZ0gzOEpYR2NoNlBfZzNDY3dRV1ZYS3BfeXRzcVduN2F5Ui1TNW9fS082dW1OZWhmbkZpN1UtbkF2NTJpbUE1ZmZCbW1n?oc=5",
-      "published_at": "Sun, 29 Nov 2026 02:22:44 GMT",
-      "id": "cd851313f559a9bf29dd"
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMk8xSTRsTTNDbXp4NDBUdlRobmdMMWtlUU03N2d1cTVMcWNIN1V3c29UeEhmdnVpVnl2MkVnc3pxcnpGalhrYjZseFFBZDREal9UZEp6OTN6YkpMOTgwbFg4bEFsOVEtVU5tQ3FDOGJHdV9Nbkt2Q2V2ZGVpUUhCTmlrMFhDRVhOXzhOWWFPd3lsRlBSX0xLSTR1SzE?oc=5",
+      "published_at": "Mon, 30 Nov 2026 02:56:32 GMT",
+      "id": "80b208910001a0e202bf"
     },
     {
-      "title": "Dự báo giá bạc: Đợt hồi phục đối mặt với kiểm tra việc làm Mỹ khi lợi suất vẫn cao",
-      "summary": "FXEmpire đưa ra dự báo rằng giá bạc có thể hồi phục nhưng sẽ chịu áp lực từ dữ liệu việc làm Mỹ và mức lợi suất trái phiếu cao. Bài viết phân tích xu hướng thị trường.",
+      "title": "Giá bạc phục hồi, bạc thỏi đắt thêm gần nửa triệu đồng/kg - Báo VietNamNet",
+      "summary": "Giá bạc đang phục hồi, trong đó bạc thỏi tăng gần nửa triệu đồng mỗi kilogram.",
       "tag": "Giá bạc",
-      "source": "FXEmpire",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNemdjdmt6SzdzY3UtSXpfb29YQWExV2t4Z0Q1YXJuR1dNaFd1YVdpSXc2b2V3WkFNYjJjMTJFVjFneTAyZVBQWEVDLVJzTWN4YU9tV1g3Z2xZTl9NcXFoQkpGNnpXUWE5MGtjSVdSajhmbklPbzlDM2FrdjdQekxnZGpzNjNPa0U3ZEstbklGZmRMR2lEUklXUTd2UnhEU1UxNm1tcjVWbkN1cXFyWG1ia080QUVhemN6ZUJN?oc=5",
-      "published_at": "Sun, 29 Nov 2026 21:11:55 GMT",
-      "id": "a3d38ee81e7f181eff7d"
+      "source": "Báo VietNamNet",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNamE5b3pUeXVvcVJBUDhMRHhuU0RFRlcyQ2VDOGFQaGFjdWtXZEFBYllYUGhRWmV3V0tDVHJTYjNfRWpHblRIQmtscGZ4UnBBdFJ1NVBoVUtTbmFQU0djSDBycHdaUHg3VzdYRmhSZTRxTlJydFc2VXhHZXEzUEZNQ0N0MlNpWkNHazNHQUM5U1FZekVaWlE?oc=5",
+      "published_at": "Mon, 30 Nov 2026 03:29:00 GMT",
+      "id": "f0cc6f637d8d8060d6ba"
     }
   ],
   "stocks": [
     {
-      "title": "Khởi đầu tích cực, VN-Index vẫn giảm gần 35 điểm cuối tuần",
-      "summary": "Báo và Phát thanh Truyền hình Hà Nội nhận định khởi đầu giao dịch tích cực nhưng VN-Index vẫn giảm khoảng 35 điểm vào cuối tuần.",
+      "title": "Chứng khoán tuần mới: Kỳ vọng VN-Index lấy lại mốc 1.700 điểm - Báo Tuổi Trẻ",
+      "summary": "Trong tuần mới, nhà đầu tư kỳ vọng VN-Index sẽ hồi phục lên mức 1.700 điểm.",
       "tag": "VN-Index",
-      "source": "Báo và Phát thanh Truyền hình Hà Nội",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNaUtPNzRqR3JRMVFQanA4aXp2Zzd2OHZ1a0VzY0pCRlZNa0hpZjd5TTlGNG90RzJIbEFvZV81MDE4d0U5SXcwZDlwOGo4empvT2tkTXR2MjUtM0pTT0xyNzJQVWIxMVpGRzhNS3U0X2VaMEVpXzRMWERpMkdLQmtJTGhxeFRYZ0hUUVV6VWhKcHhLNV9lWldVaGhuRnFkLWE1Y0lMczB3?oc=5",
-      "published_at": "Sun, 29 Nov 2026 11:25:00 GMT",
-      "id": "2f08c21c93cd15a57138"
+      "source": "Báo Tuổi Trẻ",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObUtIeFpna3FtejRicnlSQ09yYW1DbDRMalRsbElYRTJPOEZVUURWVzlVTHVVRC1ieERYLUVVanhxSFBnQVhiRlhNdnhTTkFkN09ZSlRjcGZfdHJIdE9Tc21BX1NGVnlRbjc0c1hjSW0yTHo0LUpVRW83NkkzSEMxR093QnZJM3N4Q0hlV2lwb0RJcGFBMXBhYmV2R2h1MHJpLUtN?oc=5",
+      "published_at": "Mon, 30 Nov 2026 00:23:00 GMT",
+      "id": "3369c76a38663c831f8b"
     },
     {
-      "title": "VN-Index hồi phục nhẹ nhưng cần thời gian xác nhận tính bền vững",
-      "summary": "Theo VnEconomy, VN-Index đã có mức hồi phục nhẹ, tuy nhiên cần thời gian để xác nhận tính bền vững của xu hướng này.",
+      "title": "VN-Index trước ngưỡng cản 1.700 điểm - Tạp chí Kinh tế - Tài chính Online",
+      "summary": "VN-Index đang tiến gần ngưỡng cản 1.700 điểm.",
       "tag": "VN-Index",
-      "source": "VnEconomy",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOODdXeFpnM2RLcW1rZTVlZzZhS3UwUjczYVAycWF3TmdnMkpuajdrcmZJZEZ5bVhjZnRxdkRZb1FLc3I2clVCeXl1YmFYWUxtRTQ2WVVzUVQ1eng0VXR6WWVLNHpzSnN5V21EZWd2SHFDbjNfYUhnV0J2WEZUbE1UWktYMjNnZU9zckFsclVwcVFQYmc?oc=5",
-      "published_at": "Sun, 29 Nov 2026 02:31:15 GMT",
-      "id": "10e16b213dbeb543bd11"
+      "source": "Tạp chí Kinh tế - Tài chính Online",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcm1mN3c1QWlxZmVna0dIdmlNUFZsX0NXOExIWnpJSno4R25TaWRZS2Y0WnBPWkxKTTA1cGFVY3NtSnBISUhNaTd5WFhZM011aS16ZnUyQXpMN25MT0UtWDhqWEZRYXpZSzJwYjZRNk1UZlI5dEx4TU1mMVo1Z3hXc2tneU5pczg?oc=5",
+      "published_at": "Mon, 30 Nov 2026 02:09:24 GMT",
+      "id": "3161bb9f421257afc2f8"
     },
     {
-      "title": "VN-Index chờ “sóng tăng” trong năm 2027",
-      "summary": "Nhadautu.vn cho rằng VN-Index đang chờ một đợt tăng mạnh trong năm 2027.",
+      "title": "Nhịp đập Thị trường 30/11: Sắc xanh lan tỏa, VN-Index tạm neo quanh mốc 1,660 điểm - Fili.vn",
+      "summary": "Vào ngày 30/11, VN-Index duy trì quanh mức 1.660 điểm với xu hướng xanh lan tỏa.",
       "tag": "VN-Index",
-      "source": "Nhadautu.vn",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5WU1VpNFA2eW9WSnhCcTB1VUNzUENDN19zOEFMT3dPNElpSXM0VmN5U0pISG5DdS03Nk9NcFB5Qmtic0JxcG9DaFFOU2xRakI2QkdnRnRFalFMMkNhSV9iSHdFUzZmVFRHR1JQYXIxNkIyYmk3VjJqSU1n?oc=5",
-      "published_at": "Sun, 29 Nov 2026 00:00:00 GMT",
-      "id": "7d52f6b9102902e67090"
+      "source": "Fili.vn",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQS1J1SHBLelBwZlZDbHlZZTc4X3NXaWpQRGRlNDRsWlVac21YU0VxNXZ2amdYbU1qWWVtMjJpVVJFWWU2QmhLb0JPOFBnY21HOG1SZDdGTmI5MUt2T1Zqd0FWa0U5RVZYaEowT1pGVzdLR3l4WnA1c3FuR0E0ZlVCUjBua0tNRzZ2QTd3NGZGek5LOE1mWlkyRVlMNUlVZm14NmVNdXBjSFllT1M0SGxaSlhBMlM3MEdIcmNr?oc=5",
+      "published_at": "Mon, 30 Nov 2026 02:50:50 GMT",
+      "id": "b0c8597f64777bd878e9"
     }
   ],
   "realestate": [
     {
-      "title": "Bất động sản TP.HCM tăng tốc cuối năm, loạt dự án hồi sinh sau tháo gỡ pháp lý",
-      "summary": "Nhaquanly báo rằng bất động sản TP.HCM tăng tốc vào cuối năm khi nhiều dự án được hồi sinh sau khi các rào cản pháp lý được tháo gỡ.",
+      "title": "Bất động sản TP.HCM tăng tốc cuối năm, loạt dự án hồi sinh sau tháo gỡ pháp lý - Nhaquanly",
+      "summary": "Thị trường bất động sản TP.HCM tăng tốc vào cuối năm khi nhiều dự án được hồi sinh sau khi các rào cản pháp lý được tháo gỡ.",
       "tag": "Pháp lý",
       "source": "Nhaquanly",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPX2xZWVN1QlA4VW4xUEg0dVh5X3ZvblQ2ZTJpdzV3S3Z5ZlE5WkRPYXljWlhKLTk3aHhBVUlDSUhkZzY4c3BOaEo3d2VuNWw5ZDBEeUlIME9SNGc2eHZHS0wtV2VwaHdZelAyTnUxZ2ltdExMTDk4clg5TWFfakdOOUtDYm9CdGpFX3J4R2FtbjlLUllYWE4wQks5bHRkMEpEdTdpRmpBektYaXhZc1E?oc=5",
@@ -251,81 +251,72 @@
       "id": "b9f02b1eab0a950eb253"
     },
     {
-      "title": "Mua bất động sản cuối năm 2026, nhà đầu tư cần lưu ý gì?",
-      "summary": "Vietnam.vn đưa ra các lưu ý quan trọng cho nhà đầu tư khi mua bất động sản vào cuối năm 2026.",
+      "title": "Mua bất động sản cuối năm 2026, nhà đầu tư cần lưu ý gì? - Vietnam.vn",
+      "summary": "Bài viết đưa ra các lưu ý quan trọng cho nhà đầu tư khi mua bất động sản vào cuối năm 2026.",
       "tag": "Nhà ở",
       "source": "Vietnam.vn",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNbXh1SG1OeTl4MTEwQ0RyQTV5QVc2bEswVVZQZmx6M2pOU0l1VEN3RTFvOGVBSlQ4UHFkVFFUNlVsZ0puZHBDZzd4elFZcWxKdUp2cEJHNTJtSkg3Q3lHVFJjSVdaU3FmLXlyNzFyRW1rTG9la0JxWWUtUEZQbzZkTkRMTQ?oc=5",
       "published_at": "Sun, 29 Nov 2026 11:41:27 GMT",
       "id": "eb2a3682e62d42a449de"
-    },
-    {
-      "title": "TP.HCM tăng tốc kích cầu mua sắm, hướng đến tăng trưởng kinh tế hai con số",
-      "summary": "Baodautu cho biết TP.HCM đang tăng tốc kích cầu mua sắm, hướng tới mục tiêu tăng trưởng kinh tế hai con số.",
-      "tag": "Hạ tầng",
-      "source": "baodautu",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZzFVS2F1dXoxT2wxazFRSktJTzhJemQ4c2ZwUDY0U1Vrb0xtZi16NHF6amtSZkZ6MVJ6eFJTZ1U3dVozNGVlMmlNaDJTNkVRQ3ZKVlhjb0NUUF8yNHdmYXdoWUpfZnQxYUQxUVFPTGF5MmtKU1dyV0ZnN19Pcm9QUU52SnZNSkNaRGt2ZUhFWHJ1WGdUZThCNEgyNDcxOEhHYUJRcVJMRFA?oc=5",
-      "published_at": "Fri, 27 Nov 2026 01:19:00 GMT",
-      "id": "c7fabe5d0bd6a0fe7c9e"
     }
   ],
-  "updated_at": "30/11/2026 04:26",
+  "updated_at": "30/11/2026 11:05",
   "market_snapshot": {
-    "updated_at": "30/11/2026 04:26",
+    "updated_at": "30/11/2026 11:05",
     "gold": {
       "label": "Vàng thế giới",
-      "value": "3,668.50",
-      "numeric_value": 3668.5,
-      "previous_close": "3,535.80",
-      "change": "+132.70",
-      "change_pct": "+3.75%",
+      "value": "3,690.40",
+      "numeric_value": 3690.4,
+      "previous_close": "3,639.60",
+      "change": "+50.80",
+      "change_pct": "+1.40%",
       "direction": "up",
       "unit": "USD/oz",
       "source": "Yahoo Finance · COMEX",
       "source_url": "https://finance.yahoo.com/quote/GC%3DF",
-      "updated_at": "28/11/2026 02:44",
-      "vnd_equivalent": "114.25 triệu đồng/lượng",
+      "updated_at": "30/11/2026 10:55",
+      "vnd_equivalent": "114.92 triệu đồng/lượng",
       "conversion_note": "Quy đổi từ giá quốc tế; chưa gồm chênh lệch SJC, thuế và phí."
     },
     "silver": {
       "label": "Bạc thế giới",
-      "value": "43.70",
-      "numeric_value": 43.702,
-      "previous_close": "40.05",
-      "change": "+3.65",
-      "change_pct": "+9.11%",
+      "value": "44.48",
+      "numeric_value": 44.48,
+      "previous_close": "43.17",
+      "change": "+1.31",
+      "change_pct": "+3.04%",
       "direction": "up",
       "unit": "USD/oz",
       "source": "Yahoo Finance · COMEX",
       "source_url": "https://finance.yahoo.com/quote/SI%3DF",
-      "updated_at": "28/11/2026 02:44",
-      "vnd_equivalent": "36.29 triệu đồng/kg",
+      "updated_at": "30/11/2026 10:54",
+      "vnd_equivalent": "36.94 triệu đồng/kg",
       "conversion_note": "Quy đổi từ giá quốc tế; chưa gồm thuế, phí và chênh lệch bán lẻ."
     },
     "vnindex": {
       "label": "VN-Index",
-      "value": "1,653.90",
-      "previous_close": "1,629.68",
-      "change": "+24.22",
-      "change_pct": "+1.49%",
-      "direction": "up",
+      "value": "1,644.78",
+      "previous_close": "1,653.90",
+      "change": "-9.12",
+      "change_pct": "-0.55%",
+      "direction": "down",
       "unit": "điểm",
       "source": "Yahoo Finance",
       "source_url": "https://finance.yahoo.com/quote/%5EVNINDEX.VN/",
-      "updated_at": "27/11/2026 15:33"
+      "updated_at": "30/11/2026 10:50"
     },
     "vn30": {
       "label": "VN30",
-      "value": "1,753.53",
-      "numeric_value": 1753.53,
-      "previous_close": "1,728.88",
-      "change": "+24.65",
-      "change_pct": "+1.43%",
-      "direction": "up",
+      "value": "1,750.25",
+      "numeric_value": 1750.25,
+      "previous_close": "1,753.53",
+      "change": "-3.28",
+      "change_pct": "-0.19%",
+      "direction": "down",
       "unit": "điểm",
       "source": "TradingView · dữ liệu trễ khoảng 15 phút",
       "source_url": "https://www.tradingview.com/symbols/HOSE-VN30/",
-      "updated_at": "30/11/2026 04:26"
+      "updated_at": "30/11/2026 11:05"
     },
     "disclaimer": "Giá Vàng/Bạc là chuẩn quốc tế COMEX; số VND là quy đổi tham khảo, không phải giá bán lẻ SJC. VN30 có thể trễ khoảng 15 phút."
   },
@@ -672,23 +663,23 @@
     "disclaimer": "Dữ liệu chỉ để tham khảo, không phải định giá hay khuyến nghị đầu tư. Trước khi đặt cọc cần kiểm tra pháp lý, quy hoạch, phí bảo trì, phí quản lý và giá giao dịch thực tế."
   },
   "investment_overview": {
-    "updated_at": "30/11/2026 04:26",
-    "summary": "Tại mốc 30/11/2026 04:26, vàng quốc tế tăng +3.75%, bạc tăng +9.11%; VN-Index tăng +1.49% và VN30 tăng +1.43% so với phiên trước. Mốc tham khảo căn hộ sơ cấp khu trung tâm TP.HCM hiện ở 102 triệu đồng/m² (-1,2% QoQ). Hãy đọc từng chuyên mục để đối chiếu động lực giá, tin mới và rủi ro riêng của từng loại tài sản.",
+    "updated_at": "30/11/2026 11:05",
+    "summary": "Tại mốc 30/11/2026 11:05, vàng quốc tế tăng +1.40%, bạc tăng +3.04%; VN-Index giảm -0.55% và VN30 giảm -0.19% so với phiên trước. Mốc tham khảo căn hộ sơ cấp khu trung tâm TP.HCM hiện ở 102 triệu đồng/m² (-1,2% QoQ). Hãy đọc từng chuyên mục để đối chiếu động lực giá, tin mới và rủi ro riêng của từng loại tài sản.",
     "items": [
       {
         "key": "gold",
         "label": "Vàng",
-        "status": "tăng +3.75%"
+        "status": "tăng +1.40%"
       },
       {
         "key": "silver",
         "label": "Bạc",
-        "status": "tăng +9.11%"
+        "status": "tăng +3.04%"
       },
       {
         "key": "stocks",
         "label": "Cổ phiếu Việt Nam",
-        "status": "VN30 tăng +1.43%"
+        "status": "VN30 giảm -0.19%"
       },
       {
         "key": "realestate",
@@ -702,82 +693,83 @@
     "overall": {
       "label": "Toàn cảnh",
       "direction": "mixed",
-      "confidence": 65,
-      "summary": "Cục Dự trữ Liên bang (Fed) vẫn ưu tiên kiểm soát lạm phát trong khi thị trường lao động và GDP vẫn tăng trưởng mạnh, tạo áp lực lên chính sách tiền tệ. Lạm phát cao và các cú sốc cung khiến Fed có thể tiếp tục thắt chặt, trong khi các yếu tố kinh tế vĩ mô khác như tăng trưởng GDP và thị trường lao động ổn định làm giảm nguy cơ giảm tốc độ tăng trưởng. Ở thị trường Việt Nam, VN‑Index đang xoay quanh mức 1 700 điểm, với dòng tiền và tác động của đề xuất thuế mới từ Mỹ làm tăng tính bất ổn. Trên lĩnh vực AI, các công ty chip đang đối mặt với rào cản xuất khẩu và cạnh tranh khốc liệt, nhưng nhu cầu AI vẫn tăng. Trong logistics, giá cước vận tải biển vẫn cao do căng thẳng tại eo biển Hormuz và tắc nghẽn cảng, ảnh hưởng đến chuỗi cung ứng toàn cầu.",
+      "confidence": 75,
+      "summary": "Cục Dự trữ Liên bang Mỹ đang giữ lãi suất cao do lạm phát 3,7% và thị trường lao động mạnh, trong khi VN-Index vẫn dao động quanh 1.650–1.700 điểm và các yếu tố tiền tệ nội địa chưa rõ ràng. Trên thị trường công nghệ, Amazon chuẩn bị ra mắt chip AI Trainium và Nvidia đang đối mặt với áp lực cạnh tranh và kiểm soát xuất khẩu. Trong logistics, MSC tăng cước vận chuyển và chi phí container toàn cầu tăng do căng thẳng Hormuz, trong khi rail freight ở Mỹ tăng trưởng.",
       "short_term": {
         "horizon": "1-4 tuần",
         "outlook": "mixed",
-        "summary": "Fed có thể tăng lãi suất tại cuộc họp tháng 12, ảnh hưởng tiêu cực đến thị trường tài chính; VN‑Index có thể thử sức với ngưỡng 1 700 điểm, tùy thuộc vào dòng tiền; AI chip có thể gặp rào cản xuất khẩu ngắn hạn; giá cước biển có thể duy trì mức cao nếu căng thẳng tại Hormuz tiếp tục."
+        "summary": "Fed có thể duy trì hoặc nhẹ nhàng tăng lãi suất nếu CPI tiếp tục cao; VN-Index có thể tiếp tục dao động do áp lực bán; Amazon và Nvidia sẽ tiếp tục cạnh tranh chip, trong khi MSC và chi phí container sẽ tăng do Hormuz."
       },
       "long_term": {
         "horizon": "3-12 tháng",
         "outlook": "mixed",
-        "summary": "Nếu lạm phát giảm dần, Fed có thể dừng thắt chặt, hỗ trợ tăng trưởng; VN‑Index có thể ổn định quanh 1 650–1 700 điểm nếu tình hình kinh tế nội địa và ngoại vi ổn định; nhu cầu AI chip sẽ tăng mạnh, nhưng rủi ro về chính sách xuất khẩu và chuỗi cung ứng vẫn tồn tại; giá cước biển có thể ổn định nhưng vẫn cao hơn mức bình thường."
+        "summary": "Nếu lạm phát giảm, Fed có thể giảm lãi suất; VN-Index có thể ổn định hoặc giảm nếu điều kiện kinh tế nội địa yếu; thị trường chip AI có thể hội tụ quanh các nhà cung cấp lớn; chi phí logistics sẽ chịu ảnh hưởng của biến động dầu và chính sách thương mại."
       },
       "drivers": [
         {
-          "text": "lạm phát cao và Fed policy",
+          "text": "lạm phát và chính sách tiền tệ",
           "article_ids": [
+            "506c51a52d7f0d324bd4",
             "d33ec146423b2fda9c44",
+            "bf195b9182b864df1d4a",
             "16a919e696d42837865c",
             "830f55532fc0a309c253",
             "3b0818492213280d5d1a",
             "5752b092052e6cf72c71",
-            "7965e9bcc17ea85418df",
-            "e231b8fd13f82c561c41",
-            "883fb87a92324afe7cfb",
-            "d6e1df1f42089348f7f8"
+            "7965e9bcc17ea85418df"
           ]
         },
         {
-          "text": "VN‑Index và dòng tiền",
+          "text": "điều kiện thị trường VN-Index",
           "article_ids": [
+            "ceba054b60fcd416732c",
+            "bb43a90555ceb5fe3f08",
+            "1db0b478c12e1a2242dd",
             "4ebdf1ee67f8aaae6a69",
             "24bb6d87e8a33efe3467",
             "c27df5eb3334d9921778",
             "ad9208a6ffc69bf3f787",
             "d5296223162ad7a4e646",
             "9057a20016d51df3aa09",
-            "166162c5fdec87dc6e5d",
-            "98bbcd347a2246cdc277",
-            "9bccbafaea1bc66629ae"
+            "b9facc25b7030008ec31",
+            "166162c5fdec87dc6e5d"
           ]
         },
         {
-          "text": "AI chip và chính sách xuất khẩu",
+          "text": "cạnh tranh chip AI",
           "article_ids": [
-            "1d255fc2de33607abbb4",
-            "26a8118c2471410997dd",
-            "8292f45348697c599578",
-            "85ec951e1b0d66a01428",
-            "1f97159dc465ad6df2c1",
+            "036b60a40d942d25cfb4",
+            "da05072ebec002fbbcee",
+            "4d3fefee315fda589fef",
+            "26b6bcd39e42523b5e11",
+            "49d76c8ebaf4e7a1c20f",
             "80ff6fc8c2851870a6d1",
+            "5dfb47f4c03777481b9f",
             "e4c45a2abdd71c215a97",
             "68fda4cb79062637842f",
-            "b5dbe6a3e681c5b9e4fe",
-            "51b1d02ff6e22ed12b17",
-            "afdfd2f35aacfeac32da",
-            "deacae97cdd93c196c3d"
+            "b5dbe6a3e681c5b9e4fe"
           ]
         },
         {
-          "text": "Logistics và căng thẳng vùng Hormuz",
+          "text": "chi phí logistics",
           "article_ids": [
+            "30c765ab245c68ced42a",
             "3e9276e6088403c56cd1",
             "379364decadb09630804",
             "89c80b0f3b63cf0cc4b0",
-            "9b734060b78b9330c74c",
-            "a919bdbf9d8031a6dba0",
-            "e5dc5285b0fbfe95a5f4",
-            "62b5b5cdd73a437ef76b",
-            "5c065044bb764a4ff75c"
+            "5c065044bb764a4ff75c",
+            "7ba59ff377fe81ff4811",
+            "4e3c2b8cf3e990118523"
           ]
         }
       ],
       "watch_next": [
-        "Cập nhật kết quả cuộc họp Fed tháng 12",
-        "Giá cước vận tải biển và tình hình eo biển Hormuz",
-        "VN‑Index tiếp tục thử sức với ngưỡng 1 700 điểm"
+        "Cập nhật quyết định Fed tại cuộc họp tháng 12",
+        "Dữ liệu CPI tháng 12 và thị trường lao động",
+        "Giá trị VN-Index và tỷ giá USD/VND",
+        "Ra mắt chip Trainium của Amazon",
+        "Nghiên cứu và quyết định của Quốc hội Mỹ về xuất khẩu chip",
+        "Tăng giá cước MSC và biến động giá container Hormuz"
       ],
       "article_count": 48
     },
@@ -785,42 +777,99 @@
       "macro": {
         "label": "Vĩ mô",
         "direction": "mixed",
-        "confidence": 70,
-        "summary": "CPI 3,7% và GDP Q3 4,3% cho thấy lạm phát vẫn vượt mục tiêu, trong khi tăng trưởng vẫn mạnh. Beige Book nhấn mạnh tăng trưởng bền vững nhưng lạm phát dai dẳng, khiến Fed cân nhắc thắt chặt tiếp tục. Các báo cáo về lạm phát cao và các cú sốc cung làm tăng áp lực lên chính sách tiền tệ. Tình hình lạm phát cao có thể kéo dài, nhưng nếu tăng trưởng giảm, Fed có thể dừng thắt chặt. Thị trường tài chính có thể phản ứng tiêu cực nếu Fed tiếp tục tăng lãi suất. Các yếu tố chính là lạm phát, Fed policy, và tăng trưởng GDP.",
+        "confidence": 80,
+        "summary": "Lạm phát 3,7% và thị trường lao động mạnh khiến Fed giữ lãi suất cao, trong khi Beige Book cho thấy tăng trưởng bền vững nhưng áp lực lạm phát vẫn cao. Các báo cáo CPI và GDP cho thấy nền kinh tế vẫn tăng trưởng, nhưng lạm phát vẫn vượt mục tiêu.",
         "short_term": {
           "horizon": "1-4 tuần",
           "outlook": "mixed",
-          "summary": "Fed có thể tăng lãi suất tại cuộc họp tháng 12, ảnh hưởng tiêu cực đến thị trường tài chính; lạm phát vẫn cao, nhưng dữ liệu GDP Q3 mạnh có thể làm giảm áp lực tăng lãi suất; thị trường có thể phản ứng bất ổn."
+          "summary": "Fed có thể duy trì hoặc nhẹ nhàng tăng lãi suất nếu CPI tiếp tục cao; thị trường lao động vẫn mạnh, tạo áp lực lương; các báo cáo GDP tăng trưởng 4,3% làm tăng khả năng tiếp tục chính sách thắt chặt."
         },
         "long_term": {
           "horizon": "3-12 tháng",
           "outlook": "mixed",
-          "summary": "Nếu lạm phát giảm dần, Fed có thể dừng thắt chặt, hỗ trợ tăng trưởng; nếu lạm phát kéo dài, Fed có thể duy trì lãi suất cao, làm giảm tốc độ tăng trưởng; các yếu tố vĩ mô vẫn có tính bất ổn."
+          "summary": "Nếu lạm phát giảm, Fed có thể giảm lãi suất; nếu lạm phát duy trì cao, Fed sẽ tiếp tục thắt chặt; tăng trưởng GDP ổn định sẽ hỗ trợ quyết định chính sách."
         },
-        "drivers": [],
-        "watch_next": [],
+        "drivers": [
+          {
+            "text": "lạm phát",
+            "article_ids": [
+              "506c51a52d7f0d324bd4",
+              "5752b092052e6cf72c71"
+            ]
+          },
+          {
+            "text": "thị trường lao động",
+            "article_ids": [
+              "d33ec146423b2fda9c44",
+              "bf195b9182b864df1d4a"
+            ]
+          },
+          {
+            "text": "các báo cáo GDP",
+            "article_ids": [
+              "16a919e696d42837865c"
+            ]
+          },
+          {
+            "text": "Beige Book",
+            "article_ids": [
+              "830f55532fc0a309c253"
+            ]
+          }
+        ],
+        "watch_next": [
+          "Cập nhật CPI tháng 12",
+          "Báo cáo GDP quý III",
+          "Quyết định Fed tại cuộc họp tháng 12"
+        ],
         "article_count": 12
       },
       "vietnam": {
         "label": "Việt Nam",
         "direction": "mixed",
-        "confidence": 60,
-        "summary": "VN‑Index xoay quanh 1 700 điểm, với sự biến động mạnh trong tuần vừa qua. Dòng tiền vào thị trường đang dần tăng, nhưng vẫn chưa đủ để duy trì mức cao. Đề xuất thuế mới từ Mỹ tạo áp lực tiêu cực lên các doanh nghiệp, ảnh hưởng đến tâm lý nhà đầu tư. Các báo cáo về điều chỉnh mức 1 700 điểm cho thấy khả năng tiếp tục điều chỉnh sâu hơn vào khoảng 1 650–1 700 điểm. Tình hình kinh tế nội địa và ngoại vi vẫn chưa rõ ràng, làm tăng tính bất ổn. Thị trường có thể tiếp tục dao động quanh ngưỡng 1 700 điểm trong ngắn hạn.",
+        "confidence": 70,
+        "summary": "VN-Index dao động quanh 1.650–1.700 điểm, với xu hướng giảm ngắn hạn nhưng có dấu hiệu hồi phục. Tỷ giá USD/VND ổn định và Ngân hàng Nhà nước đã bơm ròng gần 100 nghìn tỷ đồng để hỗ trợ thanh khoản.",
         "short_term": {
           "horizon": "1-4 tuần",
           "outlook": "mixed",
-          "summary": "VN‑Index có thể thử sức với ngưỡng 1 700 điểm, tùy thuộc vào dòng tiền và tâm lý nhà đầu tư; nếu dòng tiền tăng, thị trường có thể duy trì hoặc tăng; nếu dòng tiền giảm, thị trường có thể điều chỉnh xuống."
+          "summary": "VN-Index có thể tiếp tục giảm do áp lực bán, nhưng dòng tiền vào thị trường có thể tăng nếu ngân hàng tiếp tục cung cấp thanh khoản; tỷ giá USD/VND có thể giữ ổn định."
         },
         "long_term": {
           "horizon": "3-12 tháng",
           "outlook": "mixed",
-          "summary": "Nếu tình hình kinh tế nội địa ổn định và không có tác động tiêu cực từ chính sách thuế Mỹ, VN‑Index có thể ổn định quanh 1 650–1 700 điểm; rủi ro từ lạm phát toàn cầu và chuỗi cung ứng vẫn tồn tại."
+          "summary": "Nếu lạm phát nội địa giảm và thị trường tài chính ổn định, VN-Index có thể ổn định hoặc tăng; tuy nhiên, áp lực từ chính sách thuế Mỹ và biến động thị trường toàn cầu vẫn tạo rủi ro."
         },
-        "drivers": [],
+        "drivers": [
+          {
+            "text": "VN-Index",
+            "article_ids": [
+              "ceba054b60fcd416732c",
+              "bb43a90555ceb5fe3f08",
+              "c27df5eb3334d9921778",
+              "ad9208a6ffc69bf3f787",
+              "d5296223162ad7a4e646",
+              "9057a20016d51df3aa09"
+            ]
+          },
+          {
+            "text": "tỷ giá USD/VND",
+            "article_ids": [
+              "b9facc25b7030008ec31",
+              "166162c5fdec87dc6e5d"
+            ]
+          },
+          {
+            "text": "điều kiện tiền tệ nội địa",
+            "article_ids": [
+              "1db0b478c12e1a2242dd",
+              "4ebdf1ee67f8aaae6a69"
+            ]
+          }
+        ],
         "watch_next": [
-          "VN‑Index tiếp tục thử sức với ngưỡng 1 700 điểm",
-          "Dòng tiền vào thị trường chứng khoán",
-          "Tác động của đề xuất thuế mới từ Mỹ"
+          "Giá trị VN-Index trong tuần tới",
+          "Tỷ giá USD/VND và chính sách tiền tệ",
+          "Dự báo dòng tiền vào thị trường"
         ],
         "article_count": 12
       },
@@ -828,22 +877,44 @@
         "label": "Trí tuệ nhân tạo",
         "direction": "mixed",
         "confidence": 75,
-        "summary": "Nvidia Blackwell đã xuất hiện tại cơ sở ở Trung Quốc, đồng thời các công ty chip AI đang đối mặt với rào cản xuất khẩu. Các chính sách kiểm soát xuất khẩu của Mỹ có thể hạn chế việc chuyển giao công nghệ, ảnh hưởng đến chuỗi cung ứng chip AI. Tuy nhiên, nhu cầu AI vẫn tăng, đặc biệt trong lĩnh vực thiết bị và hạ tầng AI. Các công ty như Broadcom và các nhà cung cấp thiết bị chip AI đang được đề xuất theo dõi. Cạnh tranh giữa Apple và OpenAI cũng thúc đẩy nhu cầu chip AI, nhưng rủi ro về chính sách xuất khẩu vẫn tồn tại. Thị trường có thể phản ứng bất ổn trong ngắn hạn.",
+        "summary": "Amazon chuẩn bị ra mắt chip AI Trainium, trong khi Nvidia đối mặt với cạnh tranh và kiểm soát xuất khẩu. Các nhà hoạch định chính sách và nhà đầu tư đang quan tâm đến sự phát triển công nghệ và quy định.",
         "short_term": {
           "horizon": "1-4 tuần",
           "outlook": "mixed",
-          "summary": "Nvidia Blackwell có thể gặp trễ trong sản xuất do rào cản xuất khẩu; các công ty chip AI có thể gặp khó khăn trong việc cung cấp công nghệ; nhu cầu AI vẫn tăng, nhưng thị trường có thể phản ứng tiêu cực nếu có rào cản mới."
+          "summary": "Amazon có thể ra mắt chip Trainium trong tuần tới; Nvidia sẽ tiếp tục cải tiến chip Blackwell; các cuộc thẩm vấn của Quốc hội Mỹ có thể đưa ra quy định mới."
         },
         "long_term": {
           "horizon": "3-12 tháng",
           "outlook": "mixed",
-          "summary": "Nhu cầu AI chip sẽ tăng mạnh, nhưng rủi ro về chính sách xuất khẩu và cạnh tranh quốc tế có thể làm chậm tốc độ phát triển; các công ty chip AI có thể tìm cách đa dạng hóa chuỗi cung ứng."
+          "summary": "Thị trường chip AI có thể hội tụ quanh các nhà cung cấp lớn; quy định kiểm soát xuất khẩu có thể ảnh hưởng đến chuỗi cung ứng; Amazon có thể trở thành đối thủ đáng gờm."
         },
-        "drivers": [],
+        "drivers": [
+          {
+            "text": "Amazon Trainium",
+            "article_ids": [
+              "036b60a40d942d25cfb4",
+              "da05072ebec002fbbcee"
+            ]
+          },
+          {
+            "text": "Nvidia và quy định xuất khẩu",
+            "article_ids": [
+              "4d3fefee315fda589fef",
+              "26b6bcd39e42523b5e11"
+            ]
+          },
+          {
+            "text": "Quốc hội Mỹ và kiểm soát chip",
+            "article_ids": [
+              "49d76c8ebaf4e7a1c20f",
+              "b0706eeccc8a66b121a8"
+            ]
+          }
+        ],
         "watch_next": [
-          "Sự phát triển của Nvidia Blackwell",
-          "Thay đổi chính sách xuất khẩu của Mỹ",
-          "Nhu cầu AI chip trong các ngành công nghiệp"
+          "Ra mắt chip Trainium",
+          "Quốc hội Mỹ thẩm vấn CEO Nvidia",
+          "Quy định xuất khẩu chip AI"
         ],
         "article_count": 12
       },
@@ -851,27 +922,47 @@
         "label": "Logistics",
         "direction": "mixed",
         "confidence": 70,
-        "summary": "Giá cước vận tải biển vẫn cao do căng thẳng tại eo biển Hormuz và tắc nghẽn cảng Anh. Các báo cáo cho thấy giá cước vẫn gấp đôi so với năm trước, ảnh hưởng đến chuỗi cung ứng toàn cầu. Tình hình vận tải đường sắt Mỹ tăng 4,7% trong tuần, cho thấy nhu cầu chuyển hàng bằng đường sắt vẫn mạnh. Các nhà vận chuyển Mỹ đang chịu chi phí cao do gián đoạn Hormuz. Tình hình có thể ổn định nếu căng thẳng giảm, nhưng vẫn có rủi ro cao.",
+        "summary": "MSC tăng cước vận chuyển từ Viễn Đông tới châu Âu, trong khi chi phí container toàn cầu tăng do căng thẳng Hormuz. Vận tải đường sắt ở Mỹ tăng trưởng, nhưng chi phí vận chuyển vẫn chịu áp lực từ các quy định và chi phí nhiên liệu.",
         "short_term": {
           "horizon": "1-4 tuần",
           "outlook": "mixed",
-          "summary": "Giá cước biển có thể duy trì mức cao nếu căng thẳng tại Hormuz tiếp tục; nếu có cải thiện, giá có thể giảm nhẹ; chi phí vận tải đường sắt vẫn tăng, hỗ trợ nhu cầu chuyển hàng."
+          "summary": "Chi phí cước MSC và container sẽ tiếp tục tăng; vận tải đường sắt Mỹ tăng trưởng 4,7%; chi phí vận chuyển tại Việt Nam chịu áp lực giảm giá."
         },
         "long_term": {
           "horizon": "3-12 tháng",
           "outlook": "mixed",
-          "summary": "Giá cước biển có thể ổn định nhưng vẫn cao hơn mức bình thường; tắc nghẽn cảng và gián đoạn Hormuz có thể kéo dài; chi phí vận tải đường sắt có thể tiếp tục tăng nếu nhu cầu tăng."
+          "summary": "Chi phí container có thể ổn định nếu căng thẳng Hormuz giảm; rail freight sẽ tiếp tục tăng trưởng; chi phí logistics toàn cầu phụ thuộc vào giá dầu và chính sách thương mại."
         },
-        "drivers": [],
+        "drivers": [
+          {
+            "text": "MSC cước vận chuyển",
+            "article_ids": [
+              "30c765ab245c68ced42a"
+            ]
+          },
+          {
+            "text": "chi phí container Hormuz",
+            "article_ids": [
+              "3e9276e6088403c56cd1",
+              "379364decadb09630804"
+            ]
+          },
+          {
+            "text": "rail freight Mỹ",
+            "article_ids": [
+              "ed1e5cecdb50f1cf5dee"
+            ]
+          }
+        ],
         "watch_next": [
-          "Tình hình căng thẳng tại eo biển Hormuz",
-          "Tác động của tắc nghẽn cảng Anh",
-          "Chỉ số giá cước vận tải biển"
+          "Giá cước MSC trong tuần tới",
+          "Biến động giá container Hormuz",
+          "Tăng trưởng rail freight Mỹ"
         ],
         "article_count": 12
       }
     },
-    "generated_at": "29/11/2026 10:41",
+    "generated_at": "30/11/2026 11:09",
     "window_days": 7,
     "disclaimer": "Phân tích do AI tổng hợp từ các bài báo đã lưu, không phải tư vấn đầu tư."
   }
