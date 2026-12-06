@@ -2,7 +2,7 @@
   "tickers": {
     "fed_rate": "Chưa có dữ liệu",
     "cpi": "3.7%",
-    "usd_vnd": "26,075",
+    "usd_vnd": "26,074",
     "vnindex": "1,659.55",
     "vnindex_change": "+9.81",
     "vnindex_change_pct": "+0.59%",
@@ -12,8 +12,17 @@
   },
   "macro": [
     {
-      "title": "Fed dự kiến tăng lãi suất vào tuần tới, với hai lần tăng dự kiến trong năm 2027",
-      "summary": "Cục Dự trữ Liên bang dự kiến sẽ thực hiện một đợt tăng lãi suất vào tuần tới. Ngoài ra, có khả năng sẽ có hai đợt tăng nữa trong năm 2027.",
+      "title": "Fed Mỹ dự kiến tăng lãi suất 25 điểm cơ bản để kiềm chế lạm phát",
+      "summary": "Báo TRT World cho biết Cục Dự trữ Liên bang Mỹ dự định nâng lãi suất 25 điểm cơ bản nhằm đối phó với áp lực lạm phát.",
+      "tag": "Vĩ mô / FED / Lạm phát",
+      "source": "TRT World",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE82elB0NldxaDFkY0Y4N2h5WXBLS3RVdkxSNm1wUDRVdGFMWm5qWm5kaU1JWEtTTjRnTDlHajVWT0FTc252eUdRd0VMdC1rZGlqY3B4RE1jZlE?oc=5",
+      "published_at": "Sun, 06 Dec 2026 02:52:52 GMT",
+      "id": "e14c0e50a460229765fc"
+    },
+    {
+      "title": "Fed dự kiến tăng lãi suất vào tuần tới, có kế hoạch tăng thêm hai lần vào năm 2027",
+      "summary": "Reuters đưa tin rằng Cục Dự trữ Liên bang Mỹ sẽ thực hiện một đợt tăng lãi suất trong tuần tới và đang lên kế hoạch cho hai đợt tăng nữa trong năm 2027.",
       "tag": "Vĩ mô / FED / Lạm phát",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbmR0bU1XcFhZTEdVbG1mMU9JSlJieDRSR3VHVUs5X2tQYXNBM2JXS0FLdk5mVDBpRklrRnFpcVFUcDdQY1lwMEo0WGpyeGZiSmFpZWkxd2JKM084QUdnd3gzUnVoNWFoVE1Xdjd1MTJIR2tHcUUtNlFsQlUyYlVUWktOY25BRTNDNHc?oc=5",
@@ -21,75 +30,66 @@
       "id": "a2c382cb4ab83b5cccb5"
     },
     {
-      "title": "Mặc dù tăng trưởng việc làm yếu, Fed vẫn tập trung vào lạm phát",
-      "summary": "Mặc dù thị trường việc làm tăng trưởng không mạnh, Fed vẫn duy trì trọng tâm vào việc kiểm soát lạm phát. Điều này cho thấy chính sách tiền tệ vẫn ưu tiên kiểm soát giá cả.",
+      "title": "Mặc dù tăng trưởng việc làm chậm, Fed vẫn tập trung vào lạm phát",
+      "summary": "The New York Times báo cáo rằng dù thị trường việc làm không mạnh, Cục Dự trữ Liên bang Mỹ vẫn duy trì ưu tiên kiểm soát lạm phát.",
       "tag": "Vĩ mô / FED / Lạm phát",
       "source": "The New York Times",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZU53MWZBX0tJQ3g5bFcwYmRhNVJMdzJ1bEVLSDVOTnFRWERKUGNUZWJuRThyZFRULXRXczQ3MFloUVpfY05TckdOMzBoeWJQVTZzeDRxUmRVRkhKMFMwYjZ2ZkFHdkpHUXR4T0tDQXhBb0lUQ3J6VmFQc05VdHpRd1ZHMUNPVlRfT2c?oc=5",
-      "published_at": "Fri, 04 Dec 2026 13:55:06 GMT",
+      "published_at": "Fri, 04 Dec 2026 10:43:29 GMT",
       "id": "a87bea4e65848adbe7de"
-    },
-    {
-      "title": "OECD dự đoán Fed sẽ tăng lãi suất vào tháng 12 và đầu năm 2027, và cho rằng lạm phát Mỹ sẽ trở lại mục tiêu vào năm 2028",
-      "summary": "OECD cho rằng Fed sẽ tăng lãi suất vào tháng 12 và đầu năm 2027. Tổ chức này cũng dự báo lạm phát Mỹ sẽ trở lại mức mục tiêu vào năm 2028.",
-      "tag": "Vĩ mô / FED / Lạm phát",
-      "source": "Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMWw3RjR3MGxrYWlWUjdhTFh1ZUFncElRcENhM0Q3eGo3V2FmTHloa3A3STVocWRIM3lDRUs4OU5VQXVMd19OaGZCYi1QQkJpcmY1Wm94MXBBaUNtNXdpWm9jdi1LbXVLcmJVb011Mk56WlNxVDVacUZrTkhqZTFodkdGZGlEOHBVdU9wWHgxRFRyd1BvY0NYWFRQdjhHbHM?oc=5",
-      "published_at": "Fri, 04 Dec 2026 13:29:58 GMT",
-      "id": "315032c20ada7f39a8d9"
     }
   ],
   "vietnam": [
     {
+      "title": "Chứng khoán tuần 7-11/12: VN-Index ngắt đà giảm, liệu có trở lại mốc 1.700 điểm?",
+      "summary": "Báo Công Lý phân tích diễn biến chứng khoán tuần 7-11/12, trong đó VN-Index đã ngừng xu hướng giảm và có khả năng hướng về mức 1.700 điểm.",
+      "tag": "Việt Nam / Tỷ giá / Thị trường",
+      "source": "Báo Công Lý",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeUFMZU5NTEV1eTAwSkRpak0wQnEyVFRZRl9hUTdqTDFvSUExNWViWkpHWENJS2NMV01FS1Zpbks2TzZtbFVPMEE4NFpBUVlZQW1nN3pHVV9wWV9oRm9IT2ZXRlBVYXdPZDBBVWFSSVFvY1dGZkMyUVlzVmFIbTd4TzljazJ5d0N3dDJPbnk0WjdwUDNRc1RVMl9QZ2pGQUdOM0I4MjZ5Vng5Z2U2ME9r?oc=5",
+      "published_at": "Sun, 06 Dec 2026 00:36:00 GMT",
+      "id": "f44e492351e82ba8533f"
+    },
+    {
+      "title": "VN-Index hồi phục, hướng tới vùng 1680 điểm trong tuần tới?",
+      "summary": "VnEconomy nhận định VN-Index đang hồi phục và có khả năng đạt mức 1.680 điểm trong tuần tới.",
+      "tag": "Việt Nam / Tỷ giá / Thị trường",
+      "source": "VnEconomy",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcUprXzJJSGphR0pvbmJKMWtYZU83ZGJmMzJMbmpYcW9BNnVsOTgzTnRVY1hBVmR1VEp0TEJQMTVpU3ZBS1RsTER3QUVQZ01zUnN6QjhQY2JVd3JuQVFUM3BrdmFPWlZCRndKTHBLMWJHZDdtenNLcWNISUFXWkU5R0ZFc1M1d3E0U3c?oc=5",
+      "published_at": "Sun, 06 Dec 2026 03:26:27 GMT",
+      "id": "dacf1c2653ba8eeaed03"
+    },
+    {
       "title": "VN-Index phục hồi, chất lượng dòng tiền cải thiện",
-      "summary": "VN-Index đã có dấu hiệu phục hồi và chất lượng dòng tiền được đánh giá là cải thiện. Điều này phản ánh xu hướng tích cực trên thị trường chứng khoán.",
-      "tag": "Việt Nam / Thị trường / VN-Index",
+      "summary": "Tạp chí Kinh tế - Tài chính Online cho biết VN-Index đã tăng trở lại cùng với cải thiện chất lượng dòng tiền vào thị trường.",
+      "tag": "Việt Nam / Tỷ giá / Thị trường",
       "source": "Tạp chí Kinh tế - Tài chính Online",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSy1MVDJyS1Q4ZXB1S0J2LUxCaHJCY1lsUHZvNlVaLXFFS3ViRW5ISk83RkJCb2ItbHdxQVVhdTBRNWpzaHo3NG5ZSkZVUDA4Ny1UaERDUEdObmJNb25ucVd0cHE1OUFxWDR1VHc3TDBMSUJZNmJOZ2RjM3U1eFJrMGxva09ybGNhU0gtOVNESjhCVjRBdjln?oc=5",
       "published_at": "Sat, 05 Dec 2026 09:47:22 GMT",
       "id": "87d448cd7688761cfd71"
-    },
-    {
-      "title": "Thông tư 19/2026/TT-NHNN phân cấp các thủ tục hành chính về cơ chế thử nghiệm có kiểm soát trong lĩnh vực ngân hàng",
-      "summary": "Thông tư 19/2026/TT-NHNN quy định phân cấp các thủ tục hành chính liên quan đến cơ chế thử nghiệm có kiểm soát trong lĩnh vực ngân hàng. Các quy định này nhằm tăng cường quản lý và giám sát trong ngành ngân hàng.",
-      "tag": "Việt Nam / Ngân hàng / NHNN",
-      "source": "LuatVietnam",
-      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQUi1jR2FYNWJseVJYUmlqdkVPbWNZMFF5MkJkc2JDdEdKUUFnd1VZM1YzRV91Z0F6M3ZtTHpmMkhJS3ZBNmRRWkQ2d0hWQmpKQXhJbFVKRnNFaGxBcjdINDRSdFl5ZUE5My12Zi1uNFE3cVhOSjFkSXdzQlZCMVdnOFF6cEhSSXI1WTZ4Y2F6eUFrUDVfOXpPaV9FZjE1UkxjT1BRRnRUYkZ2YVZhd0lZWWt4blhpWHpoUmJ4VF80cmNOM0FmRjhXTEpQTldFWm9TQk8wcTlVbTFrM2liZW9MWmszOVVGU0ZpZk5PZU1SeWhxVGxpT0FpeDg2dHFpR3hqaUJtM0MwT2xGSHJQaDJ3?oc=5",
-      "published_at": "Sat, 05 Dec 2026 05:45:58 GMT",
-      "id": "2368686142131145d5b0"
-    },
-    {
-      "title": "NHNN bơm ròng hơn 152.000 tỷ đồng, chứng khoán có thể hưởng lợi từ quý I/2027",
-      "summary": "NHNN đã bơm ròng hơn 152.000 tỷ đồng, tạo điều kiện cho thị trường chứng khoán có thể hưởng lợi trong quý I/2027. Số tiền này được kỳ vọng sẽ hỗ trợ thanh khoản và tăng trưởng tài chính.",
-      "tag": "Việt Nam / Ngân hàng / Tài chính",
-      "source": "Tạp chí Thương trường",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNY29uNjljV2g4MnNldG5VMGdpcTVGSnJPeUE4Q1JnRHE3UXV0aF90SWZUd1daTmVaVjZ5TFQyUEt5TE41ampCTFBrT2VSeEh5RW1ORzU5Q1dGenc0N0tMSUZzQWQ1cGdnSVUwZDQ5aEhxVUI5Mkl3U1RmMjJydUY5QjRGZ2R3VXA1cTZuN18xYUJGRmpXbUNKbTRvaGlCcERjWklUZlJCbDd1TTV5d01yM0ZWTWNyMHlhUEtV?oc=5",
-      "published_at": "Sat, 05 Dec 2026 06:06:09 GMT",
-      "id": "e445ea687c5c42613b0a"
     }
   ],
   "ai": [
     {
-      "title": "Amazon vừa ra mắt mô hình AI tiên tiến chạy hoàn toàn trên chip của mình, điều này có ý nghĩa gì đối với nhà đầu tư Nvidia",
-      "summary": "Amazon vừa ra mắt một mô hình AI tiên tiến chạy hoàn toàn trên chip của mình. Điều này có thể ảnh hưởng đến nhà đầu tư Nvidia.",
+      "title": "Sau lời khai của Jensen Huang, Washington có thể ngăn chặn việc buôn lậu chip AI không?",
+      "summary": "Council on Foreign Relations đưa tin về lời khai của CEO Nvidia Jensen Huang và đặt câu hỏi liệu Washington có thể ngăn chặn hoạt động buôn lậu chip AI.",
       "tag": "Trí tuệ nhân tạo / Chip AI",
-      "source": "Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSnlPdVB6eGJLLWp5b2VqLUM1NTQwWE1CZ25mSzNBa0pxb0RSYmFXS3NEWlVFbHFLRU43TWpGSXBkeW53QlZRSHo0MEIyZWJkYnV3SWtXZGg2VUMtV1g5azI4YV9yRWxaaUJ6SllpdEhLZXdxUWtCRG1pTEZVZTFkdW9UNDFHT2dfaGgxTjVJWl9paUNBQ1JrMG8ySUVmcDBwd2k4ZFhQNjQwOEUxNXEzWW5tWFA5WjE5ekF4YVRfQQ?oc=5",
-      "published_at": "Sat, 05 Dec 2026 14:21:00 GMT",
-      "id": "5b90f040b4ce7d0f343c"
+      "source": "Council on Foreign Relations",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOM1p1d3FFRm5uUS1tOE45MU11TmU5VjliTUV3a1hEZlNlM3VsN3Jpb0NIWGgxd0c2YXVURjEwS0h0bFhrcmJBOG9Dc0syNWM2em53Y3F1a0tfTlZvVzQzbkpkSktRLWVrRVIxeVR0SGFKRjRLM0pqZ1Z4OEFrclVTdi1OV2NycEdBSXZuYVFHSlh4UEVDVGI3bUJBdEE?oc=5",
+      "published_at": "Sat, 05 Dec 2026 22:12:57 GMT",
+      "id": "340c724fc7b48247d863"
     },
     {
-      "title": "Musk cho biết giá thuê chip AI lớn đang tăng, trong khi giá thuê các cụm nhỏ đang giảm",
-      "summary": "Musk cho biết giá thuê chip AI lớn đang tăng, trong khi giá thuê các cụm nhỏ đang giảm. Sự chênh lệch này phản ánh xu hướng thị trường chip AI hiện nay.",
+      "title": "Các công ty Trung Quốc chi hàng tỷ để tiếp cận chip AI hàng đầu tại trung tâm dữ liệu Mỹ, các chuyên gia cho biết",
+      "summary": "NBC News báo cáo các doanh nghiệp Trung Quốc đang đầu tư hàng tỷ đô la để mua quyền truy cập vào các chip AI tiên tiến trong các trung tâm dữ liệu của Mỹ.",
       "tag": "Trí tuệ nhân tạo / Chip AI",
-      "source": "Investing.com",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQNXp2VGlUWHplSkprLXVGYWJlNVJNbHRzS2NmaHFnT1V0Wk82M1k3VHVfZDFKazhSaVZFekppVzFZQjRYdVU4Ulg5MWgyVEFKX3BNMFpZNDFEUE5XaDQyeWk1ZlhHNWFwYzZudXFEbjlWUGZOaEk1U05mUm12Qk42NXlGOTk0THJkSXhkQ1RSQUUxOEJSTUxHRVExV19DT1pBLXlNSXVSUnFOdEh3Q2F1WEI5dG9wamlFc3BaSTlONmtnZ1JYYkhhMlBhb2c?oc=5",
-      "published_at": "Sat, 05 Dec 2026 16:09:15 GMT",
-      "id": "5a6b3ee4c79848cee9ab"
+      "source": "NBC News",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaHFvdDFWVC1WNXUwR2hxMzA1MDFJMXQ5MDUyeTk1aHMzMnc5Um1hSDR0RjFPQTZScWpRaEw2Tms0YU9VenZMZzRxcC0yRVdlc1RtVkoxcnVpMV9wMXM3bVZOaVU5Zlp6cWV6ZE0zUUNUdEJiQ1ozSGM3LTNSR3NGblFYNkI2Wjk2QUFjU3F4ZmF1bHR6MVhLY2p6V0N2QnVGM3dYMFU5TTJuYU5XWTFBNy1TYUM4MnVOWWc?oc=5",
+      "published_at": "Sun, 06 Dec 2026 00:43:00 GMT",
+      "id": "dc8685c52e7d98e063a5"
     },
     {
-      "title": "Các hạn chế mới của Mỹ đối với chip đã khiến các ngân hàng thắt chặt kiểm tra tài trợ cho các trung tâm dữ liệu AI ở châu Á",
-      "summary": "Các hạn chế mới của Mỹ đối với chip đã khiến các ngân hàng thắt chặt kiểm tra tài trợ cho các trung tâm dữ liệu AI ở châu Á. Điều này có thể làm chậm tiến độ đầu tư vào hạ tầng AI tại khu vực.",
+      "title": "Các hạn chế mới của Mỹ đối với chip khiến ngân hàng thắt chặt kiểm soát tài trợ cho trung tâm dữ liệu AI châu Á",
+      "summary": "Reuters đưa tin rằng các biện pháp hạn chế chip mới của Mỹ đã khiến các ngân hàng tăng cường kiểm tra tài trợ cho các trung tâm dữ liệu AI ở châu Á.",
       "tag": "Trí tuệ nhân tạo / Chip AI",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMUI3WHFYX0pvTFJkaC1pcmkwSF9Kd25LX09DdVdlb2tCMG5abjhKYnFHbUJaS3pRSnJoejVxUi0xM3lMU3c0VzFmbW5tZnlhQVpyMFFDVllVdFlfUUxoM25ycnVUWU11djRoWVJXWjRLNTVQOHpfOEcyVnZvcC1MNjE4bGtUZXZ1cm9pdnZ3WkxzOW43TlpQSjFwNk1iY19PWjdZWTUxWlp4WVh0TV8tLVdJbGpSWXZJTDMwYm5lZ0dUdENqNFpEVg?oc=5",
@@ -99,26 +99,17 @@
   ],
   "logistics": [
     {
-      "title": "Nguy cơ đứt gãy vận tải hàng hóa nếu đóng ga Giáp Bát, chuyển về Phú Xuyên",
-      "summary": "Việc đóng ga Giáp Bát có thể gây gián đoạn chuỗi cung ứng, buộc hàng hóa phải chuyển sang ga Phú Xuyên, làm tăng thời gian và chi phí vận tải cho các doanh nghiệp.",
+      "title": "Cuộc đua đầu tư của các tập đoàn logistics: Gần 40.000 tỷ đồng vào 6 bến cảng tại đặc khu Cát Hải",
+      "summary": "Khoảng 40.000 tỷ đồng được đầu tư vào sáu bến cảng trong đặc khu kinh tế Cát Hải, nâng cao năng lực xử lý hàng hóa ở miền Bắc và thúc đẩy các hành lang logistics khu vực.",
       "tag": "Logistics Việt Nam",
-      "source": "VnExpress",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMEpSamNsaHhmX1hsNmdibXlidWNoNWx0cE1OTWxxdE1OZ1ZSOEpVdUcwY0xGYWtLc21CZEdjbHdVRjk5STBQU2w2THRtRVpZOEgzc1dlcTdzLVRSMWdwWTd1MjZ3WTYyN0FnTkRrNGtoTFMyRElZcGY4REJEMWhBQUhSVm5uMkZwVTZqNFNnWkxsQ3RyRE53UElVZkFjOHJYUjBWZnB4UjJ5c3hN?oc=5",
-      "published_at": "Wed, 02 Dec 2026 21:00:00 GMT",
-      "id": "d3b2675a94ae56f002fa"
+      "source": "Người Quan Sát",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSUpKRlVZYVhQSjJNaFM5ZzVrZHdUTzNhazRQNC1mV3VqS3pwZ3d3YXlNNmg5TzhEWFlJNXdQcUI4U19OaTBsZm5KanNOWjVDeG9xbjBMcnJXbkNodlJKNzFLZzNEbC1lQnpBN2VsRlBySHBPNkR6Q1dDSkVOTDlYQlRHSmYya3JER2VFdnk0aGZrTHJDTzBXZFpycUxVVExTalZINWFTeU4tY1UzRWhaMnNYWll1cDZQZWh0cEdKdzhVRnpiNWlsSHgtMW8zSzVIRlE?oc=5",
+      "published_at": "Sun, 22 Nov 2026 08:00:00 GMT",
+      "id": "ed4a5cd670d89f54ff60"
     },
     {
-      "title": "Bộ GTVT yêu cầu điều chỉnh giảm giá cước vận tải trước 30/9",
-      "summary": "Bộ Giao thông Vận tải đề xuất giảm giá cước vận tải trước ngày 30/9 để hỗ trợ doanh nghiệp, dự kiến sẽ giảm chi phí logistics nội địa và cải thiện khả năng cạnh tranh.",
-      "tag": "Logistics Việt Nam",
-      "source": "Đời sống pháp luật",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcVkzVWJLQWdhMnQyVFprRzhERTZqLUZHR25peGpKT0x1QmNxdkEyR2VjaVhNN2EyaXl1cXpGWFYyV1dPX2g0RG5JMWpZLTlVX216N3ZuUVk0azBLXzd1MkVQSk9JM21qUHZSbk95OUwyaVdvNDI3emVWRS1EWFZaRkZqOTRoV0hWWnFscW5uWUMxQ3RnT1BjYllydmxGZm1vMlNwZW84T19mQdIBqgFBVV95cUxPcVkzVWJLQWdhMnQyVFprRzhERTZqLUZHR25peGpKT0x1QmNxdkEyR2VjaVhNN2EyaXl1cXpGWFYyV1dPX2g0RG5JMWpZLTlVX216N3ZuUVk0azBLXzd1MkVQSk9JM21qUHZSbk95OUwyaVdvNDI3emVWRS1EWFZaRkZqOTRoV0hWWnFscW5uWUMxQ3RnT1BjYllydmxGZm1vMlNwZW84T19mQQ?oc=5",
-      "published_at": "Thu, 03 Dec 2026 17:44:18 GMT",
-      "id": "01dd95acc0c712a6a8c1"
-    },
-    {
-      "title": "Thương vụ liên quan siêu cảng Cần Giờ gần 129.000 tỉ đồng được chấp thuận có điều kiện",
-      "summary": "Thương vụ đầu tư siêu cảng Cần Giờ trị gần 129.000 tỉ đồng đã được chấp thuận có điều kiện, dự án đang trong giai đoạn chuẩn bị triển khai và hứa hẹn tăng năng lực cảng, cải thiện luồng hàng quốc tế.",
+      "title": "Thương vụ siêu cảng Cần Giờ trị gần 129.000 tỷ đồng được chấp thuận có điều kiện",
+      "summary": "Giao dịch trị giá gần 129.000 tỷ đồng cho dự án siêu cảng Cần Giờ đã được chính phủ chấp thuận có điều kiện, đánh dấu bước tiến trong việc xây dựng cảng sâu nước lớn ở miền Nam, hứa hẹn mở rộng kết nối hàng hải quốc tế.",
       "tag": "Logistics Việt Nam",
       "source": "Laodong.vn",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbmoxZXl3VjRmR3c3TnZqeU84bDc5NGpHQ01Wd2FCcFZ0NXp2d2hMWFhIeGZUV0VUWUVtUDhfRlhMbXFyNWNTMnV5WlNWdGhTWFBqWjd4VlotVzVtandXeXZ3QUFqYVhjMXdjZy1aeDJMeHdLVUg4VU9xSnl6NjZQLTVqYUpOS0FUbkFsWGlrc054allNYmJGdFBpTVVVaE11S2tkSmEzeDlfT1l5VENUTTVDaHVWdWNCalhpcC1HUFRZQU1pQkE?oc=5",
@@ -126,8 +117,26 @@
       "id": "f6f1e2ddf03d00892960"
     },
     {
-      "title": "Weekly ocean freight market update: 4 December 2026",
-      "summary": "Báo cáo tuần 4/12 cung cấp các xu hướng giá cước container trên các tuyến biển chính, giúp doanh nghiệp dự báo chi phí vận chuyển quốc tế và điều chỉnh chiến lược xuất nhập khẩu.",
+      "title": "Bộ GTVT đề xuất giảm giá cước vận tải trước ngày 30/9",
+      "summary": "Bộ Giao thông Vận tải yêu cầu điều chỉnh giảm giá cước vận tải trước ngày 30/9 nhằm hạ chi phí vận chuyển, tăng tính cạnh tranh cho ngành logistics trong nước.",
+      "tag": "Logistics Việt Nam",
+      "source": "Đời sống pháp luật",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcVkzVWJLQWdhMnQyVFprRzhERTZqLUZHR25peGpKT0x1QmNxdkEyR2VjaVhNN2EyaXl1cXpGWFYyV1dPX2g0RG5JMWpZLTlVX216N3ZuUVk0azBLXzd1MkVQSk9JM21qUHZSbk95OUwyaVdvNDI3emVWRS1EWFZaRkZqOTRoV0hWWnFscW5uWUMxQ3RnT1BjYllydmxGZm1vMlNwZW84T19mQdIBqgFBVV95cUxPcVkzVWJLQWdhMnQyVFprRzhERTZqLUZHR25peGpKT0x1QmNxdkEyR2VjaVhNN2EyaXl1cXpGWFYyV1dPX2g0RG5JMWpZLTlVX216N3ZuUVk0azBLXzd1MkVQSk9JM21qUHZSbk95OUwyaVdvNDI3emVWRS1EWFZaRkZqOTRoV0hWWnFscW5uWUMxQ3RnT1BjYllydmxGZm1vMlNwZW84T19mQQ?oc=5",
+      "published_at": "Thu, 03 Dec 2026 17:44:18 GMT",
+      "id": "01dd95acc0c712a6a8c1"
+    },
+    {
+      "title": "Cơ quan liên bang Mỹ muốn định nghĩa lại môi giới vận tải khi thiệt hại trộm cắp hàng hoá đạt 725 triệu USD",
+      "summary": "Các nhà lập pháp Mỹ đề xuất tái định nghĩa môi giới vận tải nhằm tăng giám sát sau khi thiệt hại do trộm cắp hàng hoá lên tới 725 triệu USD, có thể thay đổi cấu trúc chi phí và quy trình trong ngành logistics Hoa Kỳ.",
+      "tag": "Logistics Thế giới",
+      "source": "FreightWaves",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQOFU2V1RNUjRTY0p1eDlRT2pqdGdFeWNIay0wQ0txUFVWTHREbkhKd3hlZzNWRllSRGl0WC1GVndoR2lRZ3kyYlpwQlo2Y202cUt2V2JYSVVxWGQ4SEhmUTNmVzZYRU1tQmI2eDNNSWowU1YzT0J1ZmtrTW9nM1l5YkRkQmRIaE1OVzZMSGZBa2dodDBDdW9ndjQ3NHhBRkxVUi1tb3RNMEVSOTh4WXc?oc=5",
+      "published_at": "Fri, 04 Dec 2026 15:02:41 GMT",
+      "id": "6b53cf875914f9ccf7c9"
+    },
+    {
+      "title": "Bản cập nhật thị trường vận tải biển tuần: 4 tháng 12/2026",
+      "summary": "Bản cập nhật tuần này cung cấp xu hướng giá cước vận tải biển hiện tại, phản ánh áp lực cung‑cầu và ảnh hưởng đến chi phí vận chuyển toàn cầu cho các doanh nghiệp xuất nhập khẩu.",
       "tag": "Logistics Thế giới",
       "source": "Xeneta",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1kaFo5T3ZjWGhsY1BidHo5blYyNmRXOEtqbkhpYUZXOTlvbGp4OXB1b280UEpGVkozOUw5d2ZwX1RiMlByOHRnVDRDLW1ucU56a3MzaU0xdkM3QldaVkRfRVk3Zzh4ZFhFUE8zUUJDTEpPdHBu?oc=5",
@@ -135,115 +144,106 @@
       "id": "ab559c56374633661f7d"
     },
     {
-      "title": "Autonomous Freight Railcars: The Path to Mode Shift?",
-      "summary": "Bài viết khám phá tiềm năng của tàu hàng tự động trong việc chuyển đổi phương thức vận tải, có thể giảm phụ thuộc vào đường bộ, nâng cao hiệu quả chuỗi cung ứng và giảm phát thải.",
+      "title": "Xe lửa chở hàng tự động: Con đường chuyển đổi phương thức?",
+      "summary": "Báo cáo nghiên cứu tiềm năng của xe lửa chở hàng tự động trong việc chuyển tải hàng hoá từ đường bộ sang đường sắt, nhấn mạnh lợi ích giảm phát thải và tắc nghẽn, đồng thời đề cập đến các dự án thí điểm đang triển khai.",
       "tag": "Logistics Thế giới",
       "source": "Eno Center for Transportation",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQRW9EVUZQRjJBXzhQdUpyTjNnbU5LLWRGOV85djRveHE2YW81ZkRPc191TUVKeWhpc0g3M0hVVTREeUNCWDVWaGxxS2lFSmVzbVprR2cySGlLQ29CT0xYdUZkV3RDWDhjZktSdlNXNGRKWElpMjhaaVU1TC1PZVNtVW1GUi1PVlU?oc=5",
       "published_at": "Fri, 04 Dec 2026 20:56:50 GMT",
       "id": "58c36f7863a5278039b3"
-    },
-    {
-      "title": "First Shift: Tariff proposals and freight costs reshape 2027 planning",
-      "summary": "Các đề xuất thuế quan và chi phí vận tải được trình bày sẽ ảnh hưởng đến kế hoạch chuỗi cung ứng năm 2027, buộc doanh nghiệp phải điều chỉnh chiến lược chi phí và lựa chọn phương thức vận chuyển.",
-      "tag": "Logistics Thế giới",
-      "source": "Supply Chain Management Review",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNazB2cWd6cFdVZ2hFQ1BCd1d2ZEsxdEdidy1jQXBHckozMUNIUUtpLTZSSjU4TWRZZzRGenVVLWMxOU9GVGtIR2VBT3ZMNnVJR3JfSHo0bzIzTVpEUzN3ZndkQndMcndwSjBCQm1ibGNoUzJkRVdUcUxCZHQybXd2Q1RoZWNWUHJGRndCb3hPMGVjd2psOHgxenRiWTdlUQ?oc=5",
-      "published_at": "Fri, 04 Dec 2026 14:48:00 GMT",
-      "id": "3db98505473dbf626a88"
     }
   ],
   "gold": [
     {
-      "title": "Giá vàng miếng, vàng nhẫn trơn ngày 6/12 tại SJC, PNJ, DOJI, Bảo Tín Minh Châu và Phú Quý",
-      "summary": "Giá vàng miếng và vàng nhẫn trơn được cập nhật cho ngày 6/12 tại các cửa hàng SJC, PNJ, DOJI, Bảo Tín Minh Châu và Phú Quý.",
-      "tag": "Giá vàng",
-      "source": "CafeF",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVHkxVHZBVUE1SmhqcFZmZURIRDJ1Q2phR2s0ZF9xdjE4TE9GUmxuX0VHZWhxOWhucnhNNVpoNWhwVXdRQ0I2ZFozT2tZUXRtZVlCdkRxQ0dDWlNSSkI1UXBKVzdRTl9lVTktUUVmQkhXT2x5dVk0ZERZM2JUd1lNMjM3dFZ4VjJDZjFUblJkMzVKeWxoZW9pREVXLW9nZUl2NWhfc2FJbE56OW9uWllqV0xxdExzeFVuWGg4MnhKUUo1YjA?oc=5",
-      "published_at": "Sat, 05 Dec 2026 20:15:00 GMT",
-      "id": "9c5ac5db4d2d7a892c05"
-    },
-    {
-      "title": "Giá vàng hôm nay 5.12: Vàng miếng, vàng nhẫn bật tăng mạnh",
-      "summary": "Vàng miếng và vàng nhẫn đã tăng mạnh vào ngày 5/12.",
+      "title": "Giá vàng hôm nay 6.12: Tuần thứ 2 tăng giá, chuyên gia dự báo diễn biến tuần mới",
+      "summary": "Trong ngày 6/12, giá vàng tiếp tục tăng trong tuần thứ hai. Các chuyên gia dự báo xu hướng và diễn biến của tuần tới.",
       "tag": "Giá vàng",
       "source": "Laodong.vn",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONlpMQ1dMTklDSVNPYVo2bnVfS2loNmtYdXVBa2F3c0QxX3hPNm1XR1BGWU1obU9TUnVwamtqaTB5WGVxTFl0c1VNTFdMaWdySmw1NkRGWnZ1NzQycmVLeU9WTUxOODBUY3VVWUQ4bjJwRDJxRFluczBzVDRUMHZPenFOWTU4LVFhN1N5c1E5OHQ5M0J2QXJNNkZYNHVRaThRRlZZ?oc=5",
-      "published_at": "Sat, 05 Dec 2026 02:56:42 GMT",
-      "id": "0e75e385aba4cd1e6dad"
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNclEtMDZEWlktTE9DUXliNkVCMGd3NFR5MlNzOVRydWJzdjQxMzd5V0N5bDU2NlFlb0hVZUlwZmRnSU5BVTBKdjAtdXg1Qms3ZGRPYUNFNVZfX1hDSDgzNE1tR0VXazJWSkhsRTdDNUtLcUJ6bUQwSk1HdXQ4ODBVSkpmWTNuZFRCaXBWZDRpTWlnSHZxdkZFMkRRWHFGaFoyVDhtR1BOSHNFamM5bTNVR05PUk1pc3Q1WTI0?oc=5",
+      "published_at": "Sun, 06 Dec 2026 02:57:14 GMT",
+      "id": "496eac4c84661006c20f"
     },
     {
-      "title": "Giá vàng ngày 5/12: Vàng thế giới tăng lên cao nhất hơn hai tuần, vàng trong nước bật mạnh",
-      "summary": "Giá vàng thế giới đạt mức tăng cao nhất trong hơn hai tuần, trong khi giá vàng trong nước cũng tăng mạnh vào ngày 5/12.",
+      "title": "Giá vàng hôm nay 6/12: Vàng miếng tăng sốc 2,5 triệu đồng/lượng",
+      "summary": "Vào ngày 6/12, giá vàng miếng tăng mạnh 2,5 triệu đồng mỗi lượng. Sự tăng giá này tạo sức ép lên thị trường vàng trong nước.",
       "tag": "Giá vàng",
-      "source": "Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNU2k2aVNDZTFkWURvemE1VlVzanZnWE4zbk03c0F5WFFwZnpyc2dyaTVpX3BtOWdyM25QdHpfTHdZbzFkNzB4Y0xBOFhXWTBlY1BxLVNxRVZwWnpqUlV0YkxzZjRsZVNFQWNjT1p3Z3NmZmpzTC1RZVI3dU9JOEduN1ZYdmx5enlXdVdRd3VNTTRRUHdzR1dOeGE4ZzBycVR4a1JyNzBXd3JlVEs4N3d3eA?oc=5",
-      "published_at": "Sat, 05 Dec 2026 17:48:26 GMT",
-      "id": "cdecc4a60ffbfbd3d830"
+      "source": "Thuonghieucongluan.com.vn",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNTNUaGluNk1IMlhrN1BGSWtpOVVwTTBvWTdTYmc4S09wQk9hZV9DUU56cVdHZHBETTdqLTJBd2tweklJMkhvdnlPRkw1SkZzVDRyYnpuYUFzTnJsQUxUUjhwb3JiYlhoUkM2WFduZGFNekdxWnR0Rl9oNWl6Qk5ScHRWdFNGSGtGUWhQeGpzb1VyU0Jsc2l2ODQtYWNBcHd1MjlvSDR6M3RWN3k2b0E?oc=5",
+      "published_at": "Sat, 05 Dec 2026 23:09:00 GMT",
+      "id": "25d76eb0ff9f96e663f5"
+    },
+    {
+      "title": "Giá vàng ngày 6-12: Vàng miếng duy trì mốc 138 triệu đồng/lượng",
+      "summary": "Ngày 6-12, giá vàng miếng duy trì mức 138 triệu đồng mỗi lượng. Mức giá này cho thấy sự ổn định sau các biến động gần đây.",
+      "tag": "Giá vàng",
+      "source": "Báo Gia Lai điện tử",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMkxCM1hoOXVaR2lTWWZQUGlnd2NlanN2NnJCVWpnSklJRURQVnRMU1g5NDZxeVg4WHFCak9aTHdXN0U1OUh1WGlSOS05bmhCenhza2lKb0N1dGE5UHQ0U2diRVNwYlFjXzIycjQ3dmRLZlJDWlRXN1lRM0JDSTdFcjM2VGZxdG9FTk9hbFZldDNLQVlKeDdSS0p4UzdzREQtaVliRA?oc=5",
+      "published_at": "Sun, 06 Dec 2026 03:17:06 GMT",
+      "id": "a19c99f5834bf3d960d7"
     }
   ],
   "silver": [
     {
-      "title": "Giá bạc 1 chỉ hôm nay 05/12/2026: 1 chỉ, 1 cây, 1 lượng bao nhiêu tiền?",
-      "summary": "Tiêu đề hỏi mức giá của 1 chỉ, 1 cây và 1 lượng bạc vào ngày 05/12/2026.",
+      "title": "Giá bạc 1 chỉ hôm nay 06/12/2026: 1 chỉ, 1 cây, 1 lượng bao nhiêu tiền?",
+      "summary": "Vào ngày 6/12/2026, giá bạc được công bố theo đơn vị chỉ, cây và lượng. Tiêu chuẩn này giúp người mua hiểu giá trị của mỗi đơn vị bạc.",
       "tag": "Giá bạc",
       "source": "Báo Lâm Đồng",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9ESEpBMzBzRHVxakVWYlFBckdtX1dMR050cmNRajU1dGE0US1qd0pPUllKUDlFZ1pIX0Q3TGxmZXNpeHRacW9ObXNJTQ?oc=5",
-      "published_at": "Sat, 05 Dec 2026 09:38:00 GMT",
+      "published_at": "Sat, 05 Dec 2026 21:38:00 GMT",
       "id": "af0dc37c2f2aebacd4fc"
     },
     {
-      "title": "Biến động giá bạc 5.12: Bật tăng phiên cuối tuần",
-      "summary": "Giá bạc đã tăng mạnh trong phiên giao dịch cuối tuần ngày 5/12.",
+      "title": "Biến động giá bạc 6.12: Đồng loạt tăng cao",
+      "summary": "Ngày 6/12, giá bạc biến động đồng loạt tăng cao. Xu hướng tăng này phản ánh áp lực mua vào trên thị trường.",
       "tag": "Giá bạc",
       "source": "Laodong.vn",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaHRQeTgtYm9NSDBLSklyWGZSc1RHVUREeWhpSVRndnlBek9Fc3ZNZGRvZkJFT1N4UGdoWXZqU19OeTlZTzJBelNFZU9ZTWNyM0gxOUtZZFBmNkdSOFBCdjBjWjNJUmF0d3dVOE5SVGhRbnlnSHl6ZmpGbHFpNFJYT1VJZ0p1aUx5Rmw1c3FmNUZjWWFISnRR?oc=5",
-      "published_at": "Sat, 05 Dec 2026 02:48:06 GMT",
-      "id": "22f44b5ffe051af042b2"
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPamcteEs3MUJVS2tDTTdmUHg5N1VsdWlNTHJjeVRWS2tBTTNvQ1hWVlg4MzdJS3Zzd21XYm9aZXQwbTBGTWxnMDh5SWozRmVNX3ZWMzVGM2NxNjVJSU5keTVHNWVjajd3aTBzTktnVHNFYS1tVXdCUDZpRzhaTTlBaEZLTVdtUkl4RmptZFlyZw?oc=5",
+      "published_at": "Sun, 06 Dec 2026 02:17:33 GMT",
+      "id": "f02945270e4453aaeaab"
     },
     {
-      "title": "Ngày 5/12: Giá bạc trong nước và thế giới đồng loạt tăng",
-      "summary": "Giá bạc trong nước và trên thế giới đều tăng vào ngày 5/12.",
+      "title": "Giá bạc hôm nay 6/12: Bật tăng, vượt 46 USD/ounce",
+      "summary": "Giá bạc ngày 6/12 đã bật tăng và vượt mức 46 USD mỗi ounce. Đây là mức cao nhất gần đây, cho thấy sức mua mạnh.",
       "tag": "Giá bạc",
-      "source": "Thời báo Tài chính Việt Nam",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNS3ZFVGJEZTRmbWZBX0JnMHhJV0lLd1B3YXFObDFwOG1rNDVSYXlhLVNmQmxadGc3clV5dkNMbDZELUR5S3J6ZnFTUTlPQ1NLYktPX2tmUWxya3VwVUh1MndJc2dKaTZlbk1mRlhINkROODlPLXIxbjhTdkJWbWdwTG9rZVRRN0FEZm1CVVlXTXNTS25RbVM4RE5KX3pZOEcxb1Jv?oc=5",
-      "published_at": "Sat, 05 Dec 2026 02:28:28 GMT",
-      "id": "c1afdcc8c7a746411236"
+      "source": "Thuonghieucongluan.com.vn",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWV9SNlhOUmJ5SEJJR1MzOXotakpSNDViejVxMWNHSDhSSFJNNUkwWkpZQjJaenpVUDd3SXdfUk01WDdnR2lQZ0lYdkZGeG5ScXZfU3JIeDljRFhhaE1IODlZeVh0aFJiTnhjRUVEeWpXR0I5UGZreEJuRFZnRXpQeVdfdnpRd0FTZjFCZWFJMEp4Q2FZbnA4d0Vn?oc=5",
+      "published_at": "Sat, 05 Dec 2026 23:17:00 GMT",
+      "id": "cec980f25678d5904c7e"
     }
   ],
   "stocks": [
     {
-      "title": "VN-Index phục hồi, chất lượng dòng tiền cải thiện",
-      "summary": "VN-Index đã phục hồi và chất lượng dòng tiền được cải thiện.",
+      "title": "Chứng khoán tuần 7-11/12: VN-Index ngắt đà giảm, liệu có trở lại mốc 1.700 điểm?",
+      "summary": "Trong tuần 7-11/12, VN-Index ngừng xu hướng giảm. Nhà đầu tư đang chờ xem liệu chỉ số có thể trở lại mức 1.700 điểm.",
       "tag": "VN-Index",
-      "source": "Tạp chí Kinh tế - Tài chính Online",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSy1MVDJyS1Q4ZXB1S0J2LUxCaHJCY1lsUHZvNlVaLXFFS3ViRW5ISk83RkJCb2ItbHdxQVVhdTBRNWpzaHo3NG5ZSkZVUDA4Ny1UaERDUEdObmJNb25ucVd0cHE1OUFxWDR1VHc3TDBMSUJZNmJOZ2RjM3U1eFJrMGxva09ybGNhU0gtOVNESjhCVjRBdjln?oc=5",
-      "published_at": "Sat, 05 Dec 2026 09:47:22 GMT",
-      "id": "87d448cd7688761cfd71"
+      "source": "Báo Công Lý",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeUFMZU5NTEV1eTAwSkRpak0wQnEyVFRZRl9hUTdqTDFvSUExNWViWkpHWENJS2NMV01FS1Zpbks2TzZtbFVPMEE4NFpBUVlZQW1nN3pHVV9wWV9oRm9IT2ZXRlBVYXdPZDBBVWFSSVFvY1dGZkMyUVlzVmFIbTd4TzljazJ5d0N3dDJPbnk0WjdwUDNRc1RVMl9QZ2pGQUdOM0I4MjZ5Vng5Z2U2ME9r?oc=5",
+      "published_at": "Sun, 06 Dec 2026 00:36:00 GMT",
+      "id": "f44e492351e82ba8533f"
     },
     {
-      "title": "Nhóm ngân hàng tiếp sức giúp VN-Index ngừng rơi",
-      "summary": "Nhóm ngân hàng đã hỗ trợ để VN-Index ngừng giảm.",
+      "title": "VN-Index hồi phục, hướng tới vùng 1680 điểm trong tuần tới?",
+      "summary": "VN-Index đang hồi phục và hướng tới mức 1.680 điểm trong tuần tới. Động lực này có thể thúc đẩy thị trường chứng khoán.",
       "tag": "VN-Index",
-      "source": "Fili.vn",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNOU9ZMjRnRUgxd3liN1Z1UHAtNnRZQ3hMY1NiRm5KbEhxcVFrU3czeEs5UGdTLXFWN0tCLVBLMGZhdUUzaEoxOWVlT3dmTjMzU3JiZkN4OVJFZ3Z2NWNaTGVkdV9NR19BbmJVc0Z1ZlhkblZmbFQtZTMxa3M4c2k0UGRIZG51QlZOLU4wWGoycEs?oc=5",
-      "published_at": "Sat, 05 Dec 2026 12:00:00 GMT",
-      "id": "1d758c028d4bdbbff655"
+      "source": "VnEconomy",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcUprXzJJSGphR0pvbmJKMWtYZU83ZGJmMzJMbmpYcW9BNnVsOTgzTnRVY1hBVmR1VEp0TEJQMTVpU3ZBS1RsTER3QUVQZ01zUnN6QjhQY2JVd3JuQVFUM3BrdmFPWlZCRndKTHBLMWJHZDdtenNLcWNISUFXWkU5R0ZFc1M1d3E0U3c?oc=5",
+      "published_at": "Sun, 06 Dec 2026 03:26:27 GMT",
+      "id": "dacf1c2653ba8eeaed03"
     },
     {
-      "title": "Trong ngắn hạn, VN-Index khả năng giao dịch trong biên độ 1.600-1.700 điểm",
-      "summary": "Trong ngắn hạn, VN-Index dự kiến giao dịch trong khoảng 1.600-1.700 điểm.",
+      "title": "Nhóm ngân hàng nâng đỡ VN-Index, khối ngoại vẫn mạnh tay bán ròng",
+      "summary": "Các ngân hàng đã hỗ trợ VN-Index, trong khi nhà đầu tư nước ngoài vẫn bán ròng mạnh. Sự cân bằng này ảnh hưởng đến xu hướng chung của thị trường.",
       "tag": "VN-Index",
-      "source": "Báo Cần Thơ",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWHE1aWgwSnhGcDU5S29ZSUtfLXgxN2RNUTVhZTZ4MG4tS0RDUXB2QjJscUpXS2FOdFQxTmI4STE4RFBNbU9IMnVWSHRqYVBBU2ZYT0RCMU9zdVBQeVRhNVBJTlRtUlhoc2hoc2czVURqQW84Slc3OUlIQjhHWE1Qc0FOMWNCZUZoMkNuWXdnSTh3SnEzeUVCazM4M0hzc0VkY1dLbVFoNlFNMlhfdXJDNA?oc=5",
-      "published_at": "Sat, 05 Dec 2026 09:10:00 GMT",
-      "id": "9015bba6a4f68bebc2fb"
+      "source": "Thời Báo Ngân Hàng",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbDY5TVIzWHc0dlRfaVBrUklhNnFneEg5dUEzOVBZYkZhcGJYLXdTYXBHYnVBRjlUa2NudXJ4TlExNGMzTmNTaDIwMW1EbGZEcUMwRzFnbWI3NFE1WW9GeEE2YzdhVGVCUmFnV25VY2NvYVFLOUctSDZxVW1MMk9lc2JKQ2FCS2tlT2FWN1RFenNaWFdGRGQwR2tWcVJ1VzR5M1ZxTWVR?oc=5",
+      "published_at": "Sun, 06 Dec 2026 01:11:54 GMT",
+      "id": "1a18cd1eeb3604e5d546"
     }
   ],
   "realestate": [
     {
       "title": "Bất động sản TP.HCM: Cuộc cạnh tranh về giá ngày càng rõ nét, người mua có thêm lựa chọn",
-      "summary": "Thị trường bất động sản TP.HCM đang chứng kiến cuộc cạnh tranh giá ngày càng rõ ràng, mang lại nhiều lựa chọn cho người mua.",
+      "summary": "Thị trường bất động sản TP.HCM đang chứng kiến cuộc cạnh tranh giá ngày càng rõ rệt. Người mua có thêm nhiều lựa chọn trong bối cảnh này.",
       "tag": "Nhà ở",
       "source": "Thế giới tiếp thị",
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOaTRXMXNSTktzdGs0ekQwOXRPSURleFlQTDkwRnRlNzRnckV0U1AxVEhhQnFqSUtrQ0stMnhSb3U3WnZKdzZJczdFSWZuRDlPR3lJMjJhNmpjTEpraEc0dlo4OVc2ODFiaE9la0ZXSGZzYm5YNXhEZnpZR0ZvR0gxSGs0Q2RIRHV6c09sdF8zb2pKeWlCSElId3hrZmRweFU4OUx6WEktYlJpNVZ0bHM1UzcyWXhwSjQtdFZQRzFwR0Q2NmFuMjMtdDE1QlNkUQ?oc=5",
@@ -251,27 +251,27 @@
       "id": "b8c89b83de02d0868664"
     },
     {
-      "title": "Điểm tin xây dựng - bất động sản ngày 5/12: Xin phép xây dựng trực tuyến có thể không phải nộp bản sao sổ đỏ",
-      "summary": "Tin xây dựng ngày 5/12 cho biết việc xin phép xây dựng trực tuyến có thể không cần nộp bản sao sổ đỏ.",
-      "tag": "Pháp lý",
-      "source": "PetroTimes",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQc09Hb25fS2JpVzgyN1hMbUJySTNOcXF3OHBvZk13R2J3MXlOLXVDbk5qZWVZeHlOcTRPMkh6TVJpRDRNOWlCNkpFYTlOc295aVhSUHhTOHRhYk5Wb2VIRzZabU0zdHhOV0RZaGFmd1FhcEVNVXhJeHhlel9nTkxteEZHNFlXS1ZmTU9nbU8yMV9NMnE3RXZVM1VVZUUwTS1yWEFHQTN1cTZFV2hwbmU3eDkyYVh4c2M1bmhfR256cEVib3lTYmtUdDc4UXpKbHUyanpoVWlJMDJCVnpjclF2VHlZZUFQQURo?oc=5",
-      "published_at": "Sat, 05 Dec 2026 01:37:37 GMT",
-      "id": "d61aba36b65b37e5f605"
+      "title": "Doanh thu kinh doanh bất động sản TP.HCM tăng 11,5%, triển vọng 2027 ra sao?",
+      "summary": "Doanh thu kinh doanh bất động sản TP.HCM tăng 11,5% và đang xem triển vọng năm 2027. Sự tăng trưởng này cho thấy sức mạnh của thị trường địa phương.",
+      "tag": "Nhà ở",
+      "source": "Báo Tuổi Trẻ",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVGw1ZnFNNWxDc2ktRWlSeGh2c01FOHZOTkVjSHhDYXJXMW1GNEtDS1I3ZlJ3SVZMV1FITnlaNHRqRGJhdk1Gb1p2ZzZrdUFaeklZVUI0dng3a1Y1cXh2TXBWQXo0MDFRQTQycWpMcHFDbmg2Z2pmcGd6UFI4VXV3dWZyUGRHVUFHaDJPVjYyWFRhTGhUN3NFVmgxUS1EeV9BLXp3bWlwbHpjQTlXSVJTekhtcw?oc=5",
+      "published_at": "Fri, 04 Dec 2026 07:29:00 GMT",
+      "id": "aa3a98c43adb22c608e3"
     },
     {
-      "title": "Bất động sản TP.HCM: Giá bán chịu sức ép, nhà đầu tư buộc phải thay đổi kỳ vọng",
-      "summary": "Giá bán bất động sản TP.HCM đang chịu áp lực, buộc nhà đầu tư phải điều chỉnh kỳ vọng.",
+      "title": "Thị trường bất động sản TP.HCM chờ lực đẩy mới",
+      "summary": "Thị trường bất động sản TP.HCM đang chờ một lực đẩy mới. Các yếu tố tiềm năng có thể thay đổi xu hướng hiện tại.",
       "tag": "Nhà ở",
-      "source": "Báo Dân Việt",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMmhrNVB5em1obzJZck9qeWMxTWhycXd1LUpGS0IzNDFFN1RVaTh5MUxrZWszZS15Z0dJMk5FLUphbVVwRTR1QVc2YVlRRHJnSHZNSUo5RHNqWUhxcUNYcmJCU3JTMkRCRGJSX3d4NUw5ZDU5TTh5NGVFRWZCc3lOemMxUHBsaEpXbkJzaGhjbWZJSjRIMDUzRlR5VDR3bjJkXzlPT3J1Z0dPa01MaVE?oc=5",
-      "published_at": "Sat, 05 Dec 2026 05:42:32 GMT",
-      "id": "1cb770e4593e5dd8fc49"
+      "source": "CafeF",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRU5DY3d4MFAySWdfa21qcFV6RDdkUV9RaHNTUDhZbnU1dHlsSUJaN0I1dFFSTFl6ZGVNM0U2WmtaMnp4LTFGU3J1VVU4T3lTZk1mdmk4SHZrZXQyVlM3QXo1RDU3SmZjazBZYklNczcybE91UXJYckRJcDV6d0Y2TlE4T0VWdUcxaDBvNGJUaExhajg?oc=5",
+      "published_at": "Fri, 04 Dec 2026 19:23:44 GMT",
+      "id": "c5c87b0684b002b5baf9"
     }
   ],
-  "updated_at": "06/12/2026 04:25",
+  "updated_at": "06/12/2026 10:48",
   "market_snapshot": {
-    "updated_at": "06/12/2026 04:25",
+    "updated_at": "06/12/2026 10:48",
     "gold": {
       "label": "Vàng thế giới",
       "value": "3,783.30",
@@ -284,7 +284,7 @@
       "source": "Yahoo Finance · COMEX",
       "source_url": "https://finance.yahoo.com/quote/GC%3DF",
       "updated_at": "05/12/2026 04:59",
-      "vnd_equivalent": "118.94 triệu đồng/lượng",
+      "vnd_equivalent": "118.93 triệu đồng/lượng",
       "conversion_note": "Quy đổi từ giá quốc tế; chưa gồm chênh lệch SJC, thuế và phí."
     },
     "silver": {
@@ -299,7 +299,7 @@
       "source": "Yahoo Finance · COMEX",
       "source_url": "https://finance.yahoo.com/quote/SI%3DF",
       "updated_at": "05/12/2026 04:59",
-      "vnd_equivalent": "38.67 triệu đồng/kg",
+      "vnd_equivalent": "38.66 triệu đồng/kg",
       "conversion_note": "Quy đổi từ giá quốc tế; chưa gồm thuế, phí và chênh lệch bán lẻ."
     },
     "vnindex": {
@@ -325,7 +325,7 @@
       "unit": "điểm",
       "source": "TradingView · dữ liệu trễ khoảng 15 phút",
       "source_url": "https://www.tradingview.com/symbols/HOSE-VN30/",
-      "updated_at": "06/12/2026 04:25"
+      "updated_at": "06/12/2026 10:48"
     },
     "disclaimer": "Giá Vàng/Bạc là chuẩn quốc tế COMEX; số VND là quy đổi tham khảo, không phải giá bán lẻ SJC. VN30 có thể trễ khoảng 15 phút."
   },
@@ -672,8 +672,8 @@
     "disclaimer": "Dữ liệu chỉ để tham khảo, không phải định giá hay khuyến nghị đầu tư. Trước khi đặt cọc cần kiểm tra pháp lý, quy hoạch, phí bảo trì, phí quản lý và giá giao dịch thực tế."
   },
   "investment_overview": {
-    "updated_at": "06/12/2026 04:25",
-    "summary": "Tại mốc 06/12/2026 04:25, vàng quốc tế tăng +0.33%, bạc tăng +0.43%; VN-Index tăng +0.59% và VN30 tăng +0.78% so với phiên trước. Mốc tham khảo căn hộ sơ cấp khu trung tâm TP.HCM hiện ở 102 triệu đồng/m² (-1,2% QoQ). Hãy đọc từng chuyên mục để đối chiếu động lực giá, tin mới và rủi ro riêng của từng loại tài sản.",
+    "updated_at": "06/12/2026 10:48",
+    "summary": "Tại mốc 06/12/2026 10:48, vàng quốc tế tăng +0.33%, bạc tăng +0.43%; VN-Index tăng +0.59% và VN30 tăng +0.78% so với phiên trước. Mốc tham khảo căn hộ sơ cấp khu trung tâm TP.HCM hiện ở 102 triệu đồng/m² (-1,2% QoQ). Hãy đọc từng chuyên mục để đối chiếu động lực giá, tin mới và rủi ro riêng của từng loại tài sản.",
     "items": [
       {
         "key": "gold",
