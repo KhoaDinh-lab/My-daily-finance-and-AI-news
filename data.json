@@ -2,47 +2,47 @@
   "tickers": {
     "fed_rate": "Chưa có dữ liệu",
     "cpi": "3.7%",
-    "usd_vnd": "26,006",
-    "vnindex": "1,671.98",
-    "vnindex_change": "+29.02",
-    "vnindex_change_pct": "+1.77%",
-    "vnindex_direction": "up",
-    "vnindex_previous_close": "1,642.96",
-    "vnindex_updated_at": "09/12/2026 15:33"
+    "usd_vnd": "25,936",
+    "vnindex": "1,664.59",
+    "vnindex_change": "-7.39",
+    "vnindex_change_pct": "-0.44%",
+    "vnindex_direction": "down",
+    "vnindex_previous_close": "1,671.98",
+    "vnindex_updated_at": "10/12/2026 11:11"
   },
   "macro": [
     {
-      "title": "Fed tăng lãi suất 0,25 điểm phần trăm, dự kiến nhiều lần tăng trong năm tới",
-      "summary": "Cục Dự trữ Liên bang (Fed) đã quyết định tăng lãi suất lên 0,25 điểm phần trăm. Ngân hàng này cho biết sẽ tiếp tục thực hiện nhiều đợt tăng lãi suất trong năm tới để kiềm chế lạm phát.",
+      "title": "Cục Dự trữ Liên bang (Fed) tăng lãi suất chính, cho biết sẽ tiếp tục tăng trong tương lai, bất chấp áp lực từ Trump",
+      "summary": "Fed đã nâng lãi suất chính. Bên cạnh đó, ngân hàng trung ương cho biết sẽ tiếp tục tăng lãi suất trong thời gian tới. Quyết định này được đưa ra mặc dù có áp lực từ Trump.",
+      "tag": "Vĩ mô / FED / Lạm phát",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMHJGODlsSE4xOHZmVGRKVzEyODYxNTY1VmhhV2Z0ZDFOcGFDeGpxcnU1V0hEUmFESHViX0FFcjRjUDNKSlBPSlR1ZFctekFUcU5RS3IwZmZGdFlOeWNidC1BVFJTTVd4eEtPRm03WExzWWFMZkt6ZFRSWDhfUE1mMGtBTHRGNnlTaXhGZXVITEVVcnZfT2NVTzZNX0F2UQ?oc=5",
+      "published_at": "Wed, 09 Dec 2026 22:52:00 GMT",
+      "id": "b9f2aa38e509ae67b288"
+    },
+    {
+      "title": "Fed tăng lãi suất, dự đoán sẽ có thêm các đợt tăng; Warsh cho rằng lạm phát còn quá cao",
+      "summary": "Fed tăng lãi suất và dự báo sẽ có thêm các đợt tăng trong tương lai. Warsh cho biết mức lạm phát hiện tại vẫn còn quá cao. Điều này phản ánh quan ngại về áp lực giá.",
       "tag": "Vĩ mô / FED / Lạm phát",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0RHcS00ZkNJeWRWMlpTN1kzUnpYT1U1WHJtLWtmdDVKcEpyVXl0dk1xUllKajVtMjNhbmI1ZGlWX1RIVEpYQmppWGpVaThGaXQ1aEtKVTdnWG1ONDR0UGJfYmhick56NmZXdHd0OTBCbDFLZnU0aS1ZUDZ4OG1PMnFKUjZqMTFzR3oxdU1saU5mOFJZS1cwWnhFd2liVUhtQXBZT3EzQQ?oc=5",
-      "published_at": "Wed, 09 Dec 2026 21:34:05 GMT",
+      "published_at": "Thu, 10 Dec 2026 02:27:33 GMT",
       "id": "dbc7654732a0e757f3ad"
     },
     {
-      "title": "Fed bỏ qua yêu cầu của Trump, đồng thuận tăng lãi suất",
-      "summary": "Fed đã bỏ qua áp lực từ Tổng thống Trump và bỏ phiếu đồng thuận để tăng lãi suất. Quyết định này phản ánh quan điểm độc lập của ngân hàng trung ương trong việc kiểm soát lạm phát.",
+      "title": "Fed tăng lãi suất Mỹ và cho biết khả năng sẽ tiếp tục tăng vào năm 2027",
+      "summary": "Fed đã tăng lãi suất Mỹ. Ngân hàng trung ương cho biết khả năng sẽ tiếp tục tăng lãi suất vào năm 2027. Đây là tín hiệu về chính sách tiền tệ trong tương lai.",
       "tag": "Vĩ mô / FED / Lạm phát",
-      "source": "NBC News",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWUlya1BlYUFobjd1RUlZcWx4ZzFfR3ppV2lFeDg3SFdJdUstMFlDd2tvN1VmRnkxeW1Qc21pWFFORnU5UXBKM2w3NXc3bXFRQTNxWjVxTlh6dF9xeER4UE8tZm1tSUNrak9xYmZ2bHVKYTZJWEFJMXdhZTlLbEtERjdGVXk5Z1lqemsyQzlfZDRmTkJQ?oc=5",
-      "published_at": "Wed, 09 Dec 2026 21:36:35 GMT",
-      "id": "b63c37a2184a95215b2b"
-    },
-    {
-      "title": "Tình hình lãi suất Mỹ và nền kinh tế hiện tại",
-      "summary": "BBC đưa ra phân tích về diễn biến lãi suất tại Hoa Kỳ và tác động của chúng lên nền kinh tế. Bài viết xem xét các yếu tố ảnh hưởng và dự báo xu hướng trong thời gian tới.",
-      "tag": "Vĩ mô / Lãi suất / Kinh tế",
       "source": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBuQXVLYjJab1F4NDZ6T2h3WV81UkdLa0c1VjZILWQ2RC1MRTk2YkYzWVVuNXZIS2g1RFNEOF92Wmc1bTE0YUUxcVVya1UxVVZsU3RpZTNHcVl1bUk?oc=5",
-      "published_at": "Wed, 09 Dec 2026 21:05:59 GMT",
-      "id": "465e219ee77feb6441c7"
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ILVprakZaeHRrLUd5UkljRWNJUjBIdl9HV1YzcUdoVVlTVVNhLXBRTmZVa0VXbFBDUVlIX0o2Wmp5eURNUjRUeXVVcUxJbm9JaGNmdlZpSEhIQVE?oc=5",
+      "published_at": "Wed, 09 Dec 2026 21:02:37 GMT",
+      "id": "f6068154bc5d1b16e87c"
     }
   ],
   "vietnam": [
     {
-      "title": "Chứng khoán ngày 9/12: Lực mua trở lại, VN-Index bật tăng mạnh",
-      "summary": "Vào ngày 9/12, lực mua trên thị trường chứng khoán trở lại, đẩy VN-Index tăng mạnh. Chỉ số này đạt 1.671,98 điểm, cho thấy xu hướng tích cực.",
+      "title": "Thị trường chứng khoán ngày 9/12: Lực mua trở lại, VN-Index bật tăng mạnh",
+      "summary": "Thị trường chứng khoán ngày 9/12 ghi nhận lực mua trở lại. VN-Index đã bật tăng mạnh trong phiên giao dịch. Động thái này cho thấy sự cải thiện tâm lý nhà đầu tư.",
       "tag": "Việt Nam / Thị trường / VN-Index",
       "source": "Thời báo Tài chính Việt Nam",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPenZ5b3BTOGZ3MXZ3QWh4djg3TTQ4U3F3cTdZaDh0VGFWb0FLOGs5VVpXNHJaR0VWaUdnT1NDZmw4SnpXLXdtUThsODNyVDlzb0ltVXB4YUVHT01aX1lkcUpJQS1OMUFVVUgtcm9fSndXQjMxWXB4b0phVXpiOFpqNmtLcU9tcHJua0F1OE9mWmV5WWhleG1LWWxseVlqNzAwc1JtWXpwZ1VGQQ?oc=5",
@@ -50,37 +50,28 @@
       "id": "7c1670f11ba031253f7a"
     },
     {
-      "title": "VN-Index hồi phục mạnh, hướng tới 1690 điểm sau thỏa thuận thương mại",
-      "summary": "Sau khi ký thỏa thuận thương mại, VN-Index đã tăng mạnh và đang tiến tới mức 1.690 điểm. Chỉ số hiện đang ở mức 1.671,98 điểm, phản ánh kỳ vọng tích cực từ nhà đầu tư.",
+      "title": "SHS: VN-Index có thể đạt 1.900 điểm trong năm 2027",
+      "summary": "SHS dự báo VN-Index có thể đạt mức 1.900 điểm vào năm 2027. Dự báo này dựa trên các yếu tố thị trường hiện tại. Đây là kỳ vọng tăng trưởng dài hạn.",
       "tag": "Việt Nam / Thị trường / VN-Index",
-      "source": "VnEconomy",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRzZmbEVKV3dlS2F3NHpzbmxPQV9uREhBTndVa1J3QnBQbmRuV1g2WHFEdGN1RWZ2VGNzYkZmaWtxa1dRVnB3TGZEWngwVlV0ejRsU1NRbVF2cW5YMjdzUk8yNlZWbFJRaXk1VFdxUmJMNzVUX0F3RjVHN1BMbXJFQjl4TmVTS1VBdXpJazFNS1FaLVowcjBCOQ?oc=5",
-      "published_at": "Wed, 09 Dec 2026 15:00:58 GMT",
-      "id": "044dc5db15c84132a19a"
+      "source": "Tin nhanh chứng khoán",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcFVRSlZKcVVKbGhqMFdRMUFmTE9RYm9Fc2ZmNGpoOGJpQmdScUFtaVFLM1NhZ3UyWWd1LWNNTjNsSFZ3V2dDUWR1QU00SGdQbGljSTZaTU1USGhOeERycjVmN2Z4ZGZDNzBKUlRZRVJyNWVDWGtqczBiUlZUZi10aV81QkdqaFlKVWM0RElQNnNfVUkxR1ZVdGRGODJSOXfSAZsBQVVfeXFMTmlUd0VtVk1NcGtKUFBtYXBiXzF3ZngyUlA2MHNEdnJYVjZuSU1GUTdZTTlkZDU5bmtqb2dSdURMV3ZSeHFMNFVScHhEN2ZYeGZLSWdCLXoydzZobGkxcW1LT2tNb2JXdWIyQjlTbVFuV29vMjAwZ0dzeFRrbWlxMGxTZS14XzFPTHRlZ0ZHWDQ1aWJOT3ZkbzBkYnc?oc=5",
+      "published_at": "Thu, 10 Dec 2026 01:02:26 GMT",
+      "id": "0ffe6f64dcf8061711fa"
     },
     {
-      "title": "VN-Index bật tăng gần 30 điểm",
-      "summary": "VN-Index tăng gần 30 điểm trong phiên giao dịch, đạt 1.671,98 điểm. Động lực tăng giá được hỗ trợ bởi lực mua trở lại trên thị trường.",
+      "title": "VN-Index giảm điểm đầu phiên sau quyết định tăng lãi suất của Fed",
+      "summary": "VN-Index giảm điểm trong phiên mở đầu sau khi Fed quyết định tăng lãi suất. Sự giảm điểm phản ánh tác động của chính sách tiền tệ Mỹ lên thị trường Việt Nam. Nhà đầu tư đang theo dõi diễn biến tiếp theo.",
       "tag": "Việt Nam / Thị trường / VN-Index",
-      "source": "VTV.vn",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBVaGRQRWVOcFBkS0E2QnljVDZXeGtYSVg0eXJoVUVENzNadVB6NmFWWU9GWURfUTNxa3d3RTY1WDVTMTE0R1JOQ3g3dHFwYlVCc1l3Z2JrU3Fyb3FBM1R6ZTloWlM3TXA0OUlaUTJMSzdjQVJNMkE?oc=5",
-      "published_at": "Wed, 09 Dec 2026 12:10:00 GMT",
-      "id": "fe13bc3e6d79ddcff64a"
+      "source": "Báo Tin tức và Dân tộc - TTXVN",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOeXhpTmxuNGwwd0gtdU9XamVTcDBmYm10cVpDNXRKbG1iQk5QQ1o0a05EQ29tYVdIS1NwcXprNUcxR0M4MkxPbEpGdEswX3Z3SDZEZFFPR3dUM0JTdkJsRzhtYnh2WWo4NmR3ZjgxZGJYbEEzaUMxcS1GeXNIR1FzaFdOYlZiWlE4SUg3Zm00N1BoNHZvLWxUeUlWb2hWb3k3Zk43U3RR?oc=5",
+      "published_at": "Thu, 10 Dec 2026 03:09:01 GMT",
+      "id": "07e7ad70ebefb3aa27e5"
     }
   ],
   "ai": [
     {
-      "title": "Công thức AI mới của Amazon: Mô hình mở và chip chuyên dụng",
-      "summary": "Amazon công bố chiến lược AI mới, tập trung vào các mô hình mở (open-weight) và thiết kế chip riêng để chạy chúng. Động thái này nhằm tăng tính linh hoạt và hiệu suất cho các ứng dụng AI.",
-      "tag": "Trí tuệ nhân tạo / Chip AI",
-      "source": "WSJ",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbUJwenQzYnVLaE4xQ1lMRDBxOGtvSmF1Ml9yanlkVngyTHhCS1Flb1BxamF6eFVxNFYtOTdZMUpxYWk5YjA3aFFBSDQxMl9sX0NaZmtuSmZfVWJaY1RnNXlYcTAzNkxzMl9OVnhpQ3ZZdjE0b29CNU9uQzBrYldrU1Itb1d1NzI3dWVwRm1WcEpxeldKLW9HT2ZGejA4MlAxelBORFdCOA?oc=5",
-      "published_at": "Wed, 09 Dec 2026 15:46:49 GMT",
-      "id": "6eb254ce7f7975de3761"
-    },
-    {
-      "title": "Kiểm soát xuất khẩu chip AI được đưa vào dự luật quốc phòng, nguy cơ đình trệ",
-      "summary": "Bộ Quốc phòng Mỹ đã bổ sung các quy định kiểm soát xuất khẩu chip AI vào dự luật quốc phòng, trong bối cảnh có nguy cơ chính phủ đình trệ. Biện pháp này nhằm ngăn chặn công nghệ AI rơi vào tay đối thủ.",
+      "title": "Kiểm soát xuất khẩu chip AI được thêm vào dự luật quốc phòng, chỉ còn vài ngày trước khả năng đóng cửa; các nhà lập pháp chỉ trích các thỏa thuận cổ phần của Trump",
+      "summary": "Kiểm soát xuất khẩu chip AI được đưa vào dự luật quốc phòng. Dự luật chỉ còn vài ngày trước khả năng bị đình trệ. Các nhà lập pháp cũng chỉ trích các thỏa thuận cổ phần của Trump.",
       "tag": "Trí tuệ nhân tạo / Chip AI",
       "source": "CNBC",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWnhSZ2g2UXhnM3VNd2tfZkF3azctbDVoeThaTzF1UmZpMm9pbzdteG5ZUEFobmdwTF93SFVFV2lMdTlod2dFVmNtM01mR1RkV2NiZWs1RGVSUURHbzFjOXlZUU5EVGZpcHVCMlR3MnVqamlnOFRUWkpURE42eEh3RHh4Tzg3Z9IBiwFBVV95cUxQVXZtZ2l3NGFDX3AxT1UxM21Zc3JMQW9ZZEFscllDdUhYQTZOaVBUYXlaRm5tU3RJLVhuQ3d1UWRfWmNGZEJqVlNyRkNNX0ltV2NJckpLSFd4YUM0d29PV3dHX2ZpU2dmTHRhdzkwSzZpR3VPTTZGRExOeWtlcWE5SHg3aTh5aVlVaEY0?oc=5",
@@ -88,19 +79,28 @@
       "id": "f049c867ca6d4d1836c3"
     },
     {
-      "title": "Bùng nổ chip AI có đang chậm lại?",
-      "summary": "Bài viết của The Information đặt câu hỏi về xu hướng giảm tốc của bùng nổ chip AI. Các nhà phân tích xem xét các yếu tố thị trường và nhu cầu để đánh giá tương lai của ngành.",
+      "title": "Broadcom nâng dự báo doanh thu AI năm tài chính 2027 nhờ nhu cầu chip mạnh mẽ",
+      "summary": "Broadcom đã nâng dự báo doanh thu AI cho năm tài chính 2027. Sự tăng trưởng này dựa trên nhu cầu chip AI mạnh mẽ. Công ty kỳ vọng lợi nhuận sẽ cải thiện.",
       "tag": "Trí tuệ nhân tạo / Chip AI",
-      "source": "The Information",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBYakx6NEMwTXdrNmtZd2IwNlAyckJLd1p6dVhmMzhZbWlKME9RT2VDYnA0dlRnLW11ZWJOUmNfeVBKUjBDSGp3cGk2TXpUQmFqaWtvZngwWlMyS2Raa2t4eHlXS21oRGdMcTlEeEdYMWRBT0VCcUFLWGdn?oc=5",
-      "published_at": "Wed, 09 Dec 2026 20:26:03 GMT",
-      "id": "3567c942368caa5796ee"
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMW5fSF8xNjdVcFVUTUFKbEhHbUNTNnRWRXNxR3F1NTk4SllBd2Z0T05WMlhPTVMzNDhNNXBQSzVER3hNTXhQNEc3aGpNQjhIRjlwR3BvSFNpLXJ1c1JYc2ZfSGxDU2Q4VnZBUk1pcDBiRXE1c1drSEM5UFhabmRKRDB6YW9ld1VtdUd0T2RWeWxBVWZDcm16M042MGhRWWZSR1Fwc3Z1V1VxdEV5YmFzVA?oc=5",
+      "published_at": "Wed, 09 Dec 2026 23:57:54 GMT",
+      "id": "05bf5a0064c9e5f97f96"
+    },
+    {
+      "title": "Hoạt động bình thường tại Broadcom khi doanh số chip AI tăng 245%, giúp công ty vượt qua dự báo lợi nhuận và doanh thu",
+      "summary": "Broadcom duy trì hoạt động bình thường khi doanh số chip AI tăng 245%. Sự tăng trưởng này giúp công ty vượt qua dự báo lợi nhuận và doanh thu. Thị trường đang chú ý đến xu hướng này.",
+      "tag": "Trí tuệ nhân tạo / Chip AI",
+      "source": "SiliconANGLE",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOUklWVlkxekp5eF9hYzB3Mm5uSU42NjRJNFh4ODNrVWVNcFl6Z0JORndCdzJSY1M2cnNmN0Q2V3FreUJBcjBxR0c1RjNXTjdnSnBCZjA5RXU5X0NYUTg5SkFnQlhUWEZfZUxtMTNhVGNNZ3VaMC1PRXZSdklfZm1PSUxGdDRJSXR6MGhOZkloQTBPR0huSWdzQXA5bUdOaG1YTkVfdWxUZ08wak44dm91QUdHeGFKX3hiMGxyV2hZTlI4REdBajQyVnhZdUxRSTNnRW1sVjk4RQ?oc=5",
+      "published_at": "Thu, 10 Dec 2026 00:40:00 GMT",
+      "id": "85240c4c5439a1810409"
     }
   ],
   "logistics": [
     {
-      "title": "Cuộc đua đầu tư của các tập đoàn logistics: Gần 40.000 tỷ đồng cho 6 bến cảng tại đặc khu Cát Hải",
-      "summary": "Các tập đoàn logistics lớn đang tranh nhau đầu tư gần 40.000 tỷ đồng vào sáu bến cảng thuộc đặc khu kinh tế Cát Hải, nhằm mở rộng năng lực xếp dỡ và nâng cao kết nối khu vực. Dự án dự kiến sẽ tăng khả năng xử lý hàng hóa và thu hút luồng thương mại quốc tế.",
+      "title": "Cuộc đua mới giữa các ông lớn logistics: Gần 40.000 tỷ đồng đầu tư vào 6 bến cảng tại đặc khu Cát Hải",
+      "summary": "Gần 40.000 tỷ đồng đang được đầu tư vào 6 bến cảng thuộc đặc khu Cát Hải. Đây là cuộc đua giữa các tập đoàn logistics lớn nhằm mở rộng năng lực cảng. Đầu tư dự kiến sẽ nâng cao khả năng xử lý hàng hóa và thúc đẩy giao thương.",
       "tag": "Logistics Việt Nam",
       "source": "Người Quan Sát",
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSUpKRlVZYVhQSjJNaFM5ZzVrZHdUTzNhazRQNC1mV3VqS3pwZ3d3YXlNNmg5TzhEWFlJNXdQcUI4U19OaTBsZm5KanNOWjVDeG9xbjBMcnJXbkNodlJKNzFLZzNEbC1lQnpBN2VsRlBySHBPNkR6Q1dDSkVOTDlYQlRHSmYya3JER2VFdnk0aGZrTHJDTzBXZFpycUxVVExTalZINWFTeU4tY1UzRWhaMnNYWll1cDZQZWh0cEdKdzhVRnpiNWlsSHgtMW8zSzVIRlE?oc=5",
@@ -108,8 +108,8 @@
       "id": "ed4a5cd670d89f54ff60"
     },
     {
-      "title": "Thương vụ siêu cảng Cần Giờ trị gần 129.000 tỷ đồng được chấp thuận có điều kiện",
-      "summary": "Chính phủ đã chấp thuận có điều kiện thương vụ phát triển siêu cảng Cần Giờ với giá trị khoảng 129.000 tỷ đồng. Dự án đang ở giai đoạn phê duyệt và sẽ mở rộng năng lực bến cảng sâu, góp phần nâng cao khả năng tiếp nhận tàu biển lớn và thúc đẩy logistics miền Nam.",
+      "title": "Thương vụ liên quan siêu cảng Cần Giờ gần 129.000 tỉ đồng được chấp thuận có điều kiện",
+      "summary": "Giao dịch liên quan đến siêu cảng Cần Giờ trị khoảng 129.000 tỷ đồng đã được chấp thuận có điều kiện. Dự án đang trong giai đoạn chuẩn bị triển khai sau khi nhận được phê duyệt. Nếu thực hiện, siêu cảng sẽ tăng đáng kể công suất xuất nhập khẩu.",
       "tag": "Logistics Việt Nam",
       "source": "Laodong.vn",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbmoxZXl3VjRmR3c3TnZqeU84bDc5NGpHQ01Wd2FCcFZ0NXp2d2hMWFhIeGZUV0VUWUVtUDhfRlhMbXFyNWNTMnV5WlNWdGhTWFBqWjd4VlotVzVtandXeXZ3QUFqYVhjMXdjZy1aeDJMeHdLVUg4VU9xSnl6NjZQLTVqYUpOS0FUbkFsWGlrc054allNYmJGdFBpTVVVaE11S2tkSmEzeDlfT1l5VENUTTVDaHVWdWNCalhpcC1HUFRZQU1pQkE?oc=5",
@@ -117,104 +117,95 @@
       "id": "f6f1e2ddf03d00892960"
     },
     {
-      "title": "Đề xuất hồ sơ Đề án Phát triển hệ thống trung tâm logistics Việt Nam đến năm 2035, tầm nhìn 2050",
-      "summary": "Các chuyên gia đã góp ý vào dự thảo Đề án xây dựng mạng lưới trung tâm logistics toàn quốc, đặt mục tiêu hoàn thiện vào năm 2035 và phát triển tới năm 2050. Kế hoạch dự kiến xây dựng nhiều trung tâm logistics chiến lược để nâng cao hiệu quả vận chuyển và giảm chi phí logistics.",
-      "tag": "Logistics Việt Nam",
-      "source": "vibonline",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMjdjOTRWb1pnSFNYSV81X1h0YldpdVNqZkF0RHd5eWgyOWc3WFZtUWx5eUNMRWlRcHJUbG1uQ1AtZlpWUGtPRDhydlF5M29pMDVWS0J3aDZjUzJyTWlUZHk5WVZFd2NPQVBpZ3dndlNTdEVQa1ZYS3hiZTZKVUlMaGJiQUhaVC1weFdHRHBJbU1MbXI0dGxjazJXVUxwbzNNc0xxUmhHSXdxUFRzNEJnMnBwUFg4dDFWMFM0NEFvaXM3Yk0?oc=5",
-      "published_at": "Tue, 08 Dec 2026 09:43:00 GMT",
-      "id": "41c11dcdfc821f7c1e64"
-    },
-    {
-      "title": "Lotte Global Logistics triển khai vận tải hàng hóa đường dài bằng xe đầu kéo tự hành",
-      "summary": "Lotte Global Logistics của Hàn Quốc bắt đầu thử nghiệm xe đầu kéo tự hành cho vận tải hàng hóa đường dài, nhằm tăng năng suất và giảm chi phí nhân công. Dự án đang trong giai đoạn thí điểm và có khả năng mở rộng sang các tuyến vận tải khu vực trong tương lai.",
-      "tag": "Logistics Thế giới",
-      "source": "아시아투데이",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9FX2k1NEZ3bnZCZEY4czlTNGNFTlFqRTlSVlRvSm1BZ2x1WXJMMnhvcURMTFhlQjFXdEp4VGdiOEZOQkFPaUFLY0swS2R1V0tETFpSbWxBWXVic0t4N0dlQjhOSU4zMXNT?oc=5",
-      "published_at": "Wed, 09 Dec 2026 02:09:46 GMT",
-      "id": "9f21952048db2b1dd8ab"
-    },
-    {
-      "title": "Năm bội thu của vận tải container sẽ nhường chỗ cho dư thừa tàu",
-      "summary": "Sau một năm lợi nhuận cao trong lĩnh vực vận tải container, thị trường đang chuyển sang giai đoạn dư thừa tàu, gây áp lực giảm giá cước. Sự dư thừa này có thể hạ giá vận chuyển nhưng đồng thời làm tăng cạnh tranh giữa các hãng tàu.",
-      "tag": "Logistics Thế giới",
-      "source": "Transport Topics",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1LV0NrX3BtOUk4WTdsaFBnMTVOay1GUl9aSV9uUmN6aGVmS25pdm5MLUFoeVNkblUyZ0g2Y0Vwa1V2Wkwta3A0TXJKdGxRUW5fbHd0MEF5RU5aajUwbzdZX1otN1VITE5JUnc?oc=5",
-      "published_at": "Wed, 09 Dec 2026 14:52:09 GMT",
-      "id": "fa75b262f46e69659a5a"
-    },
-    {
-      "title": "Bộ Giao thông Mỹ tăng cường minh bạch môi giới vận tải để chống gian lận trong ngành xe tải",
-      "summary": "Bộ Giao thông Hoa Kỳ công bố các biện pháp mới yêu cầu môi giới vận tải công khai thông tin chi tiết, nhằm ngăn chặn gian lận trong ngành xe tải. Chính sách này sẽ nâng cao giám sát và bảo vệ người gửi hàng, cải thiện hiệu quả thị trường vận tải Bắc Mỹ.",
+      "title": "Bộ Giao thông Vận tải Hoa Kỳ tiến hành chống gian lận vận tải đường bộ bằng cách tăng tính minh bạch cho các nhà môi giới vận tải",
+      "summary": "Bộ Giao thông Vận tải Hoa Kỳ đang triển khai các biện pháp tăng tính minh bạch cho các nhà môi giới vận tải nhằm chống gian lận trong ngành xe tải. Các biện pháp này đang được đưa vào thực thi. Mục tiêu là giảm rủi ro lừa đảo và cải thiện niềm tin của người gửi hàng.",
       "tag": "Logistics Thế giới",
       "source": "Department of Transportation (.gov)",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYjU4Y2drYk1xRXV3bWJMT3NCb1JDczB0Ri15dERrcUxZdEdmRURXNndPa2hETkJCUTZXU0k3MTJ6RG9MWXdEbWVfN1hjTjJqa2F6T0doWm9iOHpYbm1RY0JnVm5vRmdMVjYtYzNiSHpuWkZiMHk5dURFY01jU3UxeHdDT1JCUEllaDB1OTJFcEpSOHNJZTM0NUVhdWZjR1k3Y3pmYlIyMmVMUll6a1NJclhTSmljVjhlX2EwcVdDR3JXdG8?oc=5",
       "published_at": "Wed, 09 Dec 2026 15:57:27 GMT",
       "id": "3c668dfe818a75a0c338"
+    },
+    {
+      "title": "Các nút thắt giao thông vận tải ở miền Nam California cần giải pháp khu vực",
+      "summary": "Một nghiên cứu của Trường Kỹ thuật USC Viterbi chỉ ra các nút thắt giao thông vận tải ở miền Nam California đang gây tắc nghẽn nghiêm trọng. Các chuyên gia kêu gọi giải pháp khu vực để khắc phục. Việc giải quyết sẽ giúp lưu thông hàng hóa hiệu quả hơn.",
+      "tag": "Logistics Thế giới",
+      "source": "USC Viterbi School of Engineering",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcmdXaUNQd0JQWnlkQl9YU2NXN2U4NUZ3QXpUSDZRQnZ6SFpkY2FFaV9Yc015ejlZN19MSzhZc2xyakxkWVVaZU1IVG1UcFE4ODVZQzhSUC1VamlrUFh3RWxpeEJRWDQ0cDJEb0I2eTFZVXF4aFNUVWR0NTdmRmJseGRvT0pqVGZGVGtYV2k5NHV4NTdYVFdBdVZLUnpMTHdLRFBfbUoxSQ?oc=5",
+      "published_at": "Wed, 09 Dec 2026 16:48:32 GMT",
+      "id": "f8a9e813199a1afcde12"
+    },
+    {
+      "title": "Năm bội thu trong vận tải container sẽ nhường chỗ cho tình trạng dư thừa tàu",
+      "summary": "Sau một năm lợi nhuận cao, ngành vận tải container đang đối mặt với tình trạng dư thừa tàu. Sự dư thừa này có thể làm giảm giá cước và gây áp lực lên các công ty vận tải. Thị trường dự kiến sẽ điều chỉnh trong thời gian tới.",
+      "tag": "Logistics Thế giới",
+      "source": "Transport Topics",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1LV0NrX3BtOUk4WTdsaFBnMTVOay1GUl9aSV9uUmN6aGVmS25pdm5MLUFoeVNkblUyZ0g2Y0Vwa1V2Wkwta3A0TXJKdGxRUW5fbHd0MEF5RU5aajUwbzdZX1otN1VITE5JUnc?oc=5",
+      "published_at": "Wed, 09 Dec 2026 14:52:09 GMT",
+      "id": "fa75b262f46e69659a5a"
     }
   ],
   "gold": [
     {
-      "title": "Giá vàng hôm nay (10-12): Vàng thế giới bật tăng - Báo Quân đội nhân dân",
-      "summary": "Vào ngày 10/12, giá vàng trên thị trường quốc tế đã tăng mạnh, theo báo Quân đội nhân dân. Sự tăng giá này phản ánh xu hướng tăng chung của vàng toàn cầu.",
+      "title": "Giá vàng hôm nay 10/12: Vàng SJC giữ mức 136,5 triệu đồng/lượng",
+      "summary": "Vàng SJC được giao dịch ở mức 136,5 triệu đồng một lượng vào ngày 10/12. Giá này cho thấy xu hướng ổn định trong phiên giao dịch hôm nay. Thông tin được công bố bởi VOV.VN.",
       "tag": "Giá vàng",
-      "source": "Báo Quân đội nhân dân",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTDNzazRVSl80UFFXTDNnZVZvaEJXUGRBOVZYckdLeVhFLV9nRlVXVlVGWHhldC1JZDI2TVRLMDk2NjlfMHktMHVxM1FkcTRxeWNSSnl4QXZueVh0al9IbWxRc3hZZzR3U2E5MzJQdEQwUTMwZm15aGNtMDRVdnJRU2dxNnNiUDEtazl1aUl1TFhrSTQ?oc=5",
-      "published_at": "Wed, 09 Dec 2026 22:53:04 GMT",
-      "id": "5c148f5fbe4d519c69ab"
+      "source": "VOV.VN",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQekU5dWswaXJOQjlZVThRYlBNTUFhU0g1Zl96QlN0VHZJUW1aTW1UUTl5bVdfVnpZNEhmUUtGM01CMXpFMXZ2NHNyZWpnemRMcm1RbjRSMHZZU0xXR1plOTVHUU1GT3lCbkpuTFUxdkZNMDVod1JNSTgycUtsUTRJNnFnWkNaRkdpdWsyYTQyYWhNMGxkcWVpQ2M2ZS1fYWUxQ1M0?oc=5",
+      "published_at": "Thu, 10 Dec 2026 02:26:00 GMT",
+      "id": "b49cb00cdd6dfbe8bef8"
     },
     {
-      "title": "Giá vàng hôm nay 10/12/2026: Vàng thế giới tăng vọt sau quyết định của Fed - Báo Lào Cai điện tử",
-      "summary": "Ngày 10/12/2026, giá vàng toàn cầu tăng vọt sau quyết định của Cục Dự trữ Liên bang (Fed), theo báo Lào Cai điện tử. Động thái này cho thấy ảnh hưởng của chính sách tiền tệ Mỹ tới thị trường vàng.",
+      "title": "Giá vàng hôm nay 10.12: Vàng nhẫn tăng giá, thế giới kiểm tra ngưỡng kháng cự",
+      "summary": "Giá vàng nhẫn tăng trong ngày 10/12, trong khi thị trường quốc tế đang kiểm tra mức kháng cự. Sự biến động này phản ánh áp lực mua tăng lên. Nguồn Laodong.vn.",
       "tag": "Giá vàng",
-      "source": "Báo Lào Cai điện tử",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQLVMtczQtUjdJYmlHUW1FbVktQWRFZGVTWWxVbnpSaUtGS3NCTzVZLVFSZ2xlRUVuT3F6RUhsOWo2LXotVWV4WWVRNEFsX1hJNl9UM2xsd2xaQ3RhRFg2M1dYTW8xeVAwZVN2ZHZkaENPdUpRbUtoQ0pibG5lOXRKZUNBazhrWk5RMVBGenpZU1dNVW1qcHdCOEJuemEyam01b1NqbV9FQjZkRDJv?oc=5",
-      "published_at": "Wed, 09 Dec 2026 22:41:57 GMT",
-      "id": "af70bf4049635e7a7146"
+      "source": "Laodong.vn",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOblcxMnltYlJpX0JTWS1XZ0c0SExteGl0RS1NUFNaUm9aTldZZThuTDZKVkRXVllXMDd1cjd6Skd2NWs5WjQxazBHNHViTmlUNTFLRnJPOHlwZzBzRmFwaFNwOXdvanZDY2UySkp5TGNUX1ZDVGZsd0Z2Q0lEd0I4Vk1kZUxUblZkTHVVLUZQMXZXdG1DdThzU3Bfekx5d3hvTjJlYjRfX0FSdTBNWGpwN3J5Z28xRTNKQzk3eA?oc=5",
+      "published_at": "Thu, 10 Dec 2026 02:59:42 GMT",
+      "id": "0a05f5cd89150faca3d3"
     },
     {
-      "title": "Giá vàng giảm sau quyết định nâng lãi suất của Fed - Báo Dân trí",
-      "summary": "Giá vàng giảm sau quyết định nâng lãi suất của Fed, theo báo Dân trí. Việc tăng lãi suất đã làm giảm sức hấp dẫn của vàng đối với nhà đầu tư.",
+      "title": "Giá vàng hôm nay 10/12: Quay đầu tăng sau 3 ngày giảm liên tiếp",
+      "summary": "Vàng quay đầu tăng vào ngày 10/12 sau ba ngày giảm liên tiếp. Đà tăng này được ghi nhận bởi CafeF. Thị trường cho thấy dấu hiệu hồi phục.",
       "tag": "Giá vàng",
-      "source": "Báo Dân trí",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQzV1VV9ya2JPNjl1ZmQ3S0dFR05ZR3R5VmQ0M1FyOWRld3NjbVhBa0lyUnBRTF9qeTdwd2dfWFYzTi1IUWtRX01obFVsTThxdUo3Y2FNVjRSbW9VNFR2VndwNlBrc2xTUVoxb25RY2VjZ2Zjc0hzWlFtd2RIVjVoQ2dKdE1fclU5N05fdjhLQm5NYlczOHVKODM4cmV4alNjUHBXaVJPOHM?oc=5",
-      "published_at": "Wed, 09 Dec 2026 22:04:48 GMT",
-      "id": "53bea7c5f3a7880cc2a1"
+      "source": "CafeF",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeEtsUVBLby05Zll0UWR1cGl3b0ZEMDgyN3B3TEp2eXZfNEhxR3dxWTd5U0JSblZQc29GV3NUb3A2M2xuVlNEaHY3S0laMnAxaFJrU292bFdOYVJZcC0wS0toUlV4UWd4TWlKdGdDRDQ3SEVhUkVUMjZiYTNJazBiZUFKejdYa21BZG9jVUxJbFpZeTNMaXlVX2ZXazFJd2tpLTFueQ?oc=5",
+      "published_at": "Thu, 10 Dec 2026 03:48:00 GMT",
+      "id": "4909ab4b35658ca790c3"
     }
   ],
   "silver": [
     {
-      "title": "Giá bạc hôm nay 10/12/2026: Biến động trước tín hiệu chính sách từ Fed - Báo Công Thương",
-      "summary": "Giá bạc ngày 10/12/2026 biến động trước tín hiệu chính sách từ Fed, theo báo Công Thương. Những biến động này cho thấy thị trường bạc đang phản ứng với các dự báo của Fed.",
+      "title": "Giá bạc 1 chỉ hôm nay 10/12/2026: 1 chỉ, 1 cây, 1 lượng bao nhiêu tiền?",
+      "summary": "Giá bạc 1 chỉ, 1 cây và 1 lượng vào ngày 10/12 được công bố. Thông tin chi tiết từ Báo Lâm Đồng. Giá cụ thể chưa nêu trong tiêu đề.",
       "tag": "Giá bạc",
-      "source": "Báo Công Thương",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZ0k0M0d4bVN3bTQ4c3RUSEF3eUlWUG5Ca2NHbU10WlNQUnZCZFFDZ0E2ZTFWVzdXZ29nRWZ1MlJqaVJFWk9RV2h2OW1XWU1Vd0JTUDVHRkxYazVYZGRxYXU4VnR0LW41Qk9HbWt1Mm1HcVVlODhYdng0WkxvX0NrMlREbnA4YUFPcFNCaVRXVnM4bGs1Tk42S1k0VVpqZDczRUE2ek1B?oc=5",
-      "published_at": "Wed, 09 Dec 2026 22:00:00 GMT",
-      "id": "a8c45b3e24a50c078863"
+      "source": "Báo Lâm Đồng",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9ESEpBMzBzRHVxakVWYlFBckdtX1dMR050cmNRajU1dGE0US1qd0pPUllKUDlFZ1pIX0Q3TGxmZXNpeHRacW9ObXNJTQ?oc=5",
+      "published_at": "Thu, 10 Dec 2026 01:39:00 GMT",
+      "id": "af0dc37c2f2aebacd4fc"
     },
     {
-      "title": "Biến động giá bạc 9.12: Đồng loạt giảm sâu - Laodong.vn",
-      "summary": "Vào ngày 9/12, giá bạc đồng loạt giảm sâu, theo Laodong.vn. Sự giảm giá này diễn ra trên cả thị trường trong nước và quốc tế.",
+      "title": "Biến động giá bạc 10.12: Thế giới bật tăng, trong nước sụt giảm",
+      "summary": "Giá bạc trên thế giới tăng trong ngày 10/12, trong khi thị trường trong nước giảm. Sự chênh lệch này được báo cáo bởi Laodong.vn. Đánh dấu xu hướng phân hóa.",
       "tag": "Giá bạc",
       "source": "Laodong.vn",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMDdMZFFPMloxWGJPaFBSZlc3QjlmcFZ2X0hFVm1mb09JU0tuSHA2STE3TmVtRmNObnMyVDVyd2JVUUJqQ2JzcExtQXUxVjhtZkx3R2ZSWUFRaklaSEtIdW92ZC1TWGJ0Z3BoalNpZEQ1cTdtYXpOckE3TDduZkJwZVNTcUs0YjlPTlBnWVNSYw?oc=5",
-      "published_at": "Wed, 09 Dec 2026 03:06:20 GMT",
-      "id": "122e18234f51f12590f2"
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORTFLczJ2RWw3bjBNdXJ6aWFETHpJYjlsdEZBbUotLUM5NExEYTlLMlVSalpxRXV4TUdwbnA4OTctQmVrTllvYjVfVXpUUEZ4bHBmQzByLWowM284eC12M1lCY2MxZnFyOWl1cnhiem9MZXVYSmgyZWZmTEhKV083TFZaVGhVU2tSTWRweHgxVGNSQ2Y3b0VTdUhuMy1ueHhnbmxnU3pYRmN4dw?oc=5",
+      "published_at": "Thu, 10 Dec 2026 03:01:35 GMT",
+      "id": "15f2ffd4afd6bfddb2cd"
     },
     {
-      "title": "Giá bạc hôm nay: Giá bạc trong nước về mức 42,56 triệu đồng/kg - VOV.VN",
-      "summary": "Giá bạc trong nước hôm nay đạt mức 42,56 triệu đồng/kg, theo VOV.VN. Mức giá này phản ánh xu hướng hiện tại của thị trường bạc Việt Nam.",
+      "title": "Ngày 10/12: Giá bạc trong nước tăng, thế giới giảm mạnh",
+      "summary": "Trong ngày 10/12, giá bạc trong nước tăng, ngược lại thị trường quốc tế giảm mạnh. Thông tin này được Thời báo Tài chính Việt Nam đưa tin. Sự khác biệt cho thấy tính biến động.",
       "tag": "Giá bạc",
-      "source": "VOV.VN",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRVZZYWlCLWNjb3hqMFVqeTRObnEtZ1lyY3hKOVkwR2hXSTR4NmV4M2N5aHNtVm54UjJUTldSQ3JzaHJZM05lS2JHdFY0LU9uSm1qZi1VUkt3TF9EMi1iYlp0bEJUVUxTZ0lkenRSY1RpUDZzM2tRRUdOMGw1QXlfMU1GSEdHWHFOXzlRdXQ2X1UxQ0x5WXBEVTdrOW96aVVnV0lv?oc=5",
-      "published_at": "Wed, 09 Dec 2026 04:01:57 GMT",
-      "id": "f9231cf7bb80357f785f"
+      "source": "Thời báo Tài chính Việt Nam",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZ2plb1dGeXBXYU1ZLWM0T0lkVUFSVnktcFdTVjFXVGt6dHpsU3VXNzBUWHVrdU94b0JFeTdUN2doUUtSUUY3ZHlFWU9rRjNNOUd0aXNkeWVaSFZna1JGR0FLOVBCNlhuY1VnZ3IzWWtOck9lMllYS3liYWY3TkdCOWNiMUhCTFNMc1pMQkxuRnIxLU5UWmVzZklaWVFnM1li?oc=5",
+      "published_at": "Thu, 10 Dec 2026 02:29:21 GMT",
+      "id": "3957f9254ab670aeb6b7"
     }
   ],
   "stocks": [
     {
-      "title": "Chứng khoán ngày 9/12: Lực mua trở lại, VN-Index bật tăng mạnh - Thời báo Tài chính Việt Nam",
-      "summary": "Ngày 9/12, lực mua trở lại đã đẩy VN-Index bật tăng mạnh, theo Thời báo Tài chính Việt Nam. Sự tăng này cho thấy tâm lý tích cực của nhà đầu tư trên sàn chứng khoán.",
+      "title": "Chứng khoán ngày 9/12: Lực mua trở lại, VN-Index bật tăng mạnh",
+      "summary": "Vào ngày 9/12, lực mua trên thị trường chứng khoán trở lại, VN-Index bật tăng mạnh. Báo cáo từ Thời báo Tài chính Việt Nam. Động lực này hỗ trợ xu hướng tăng.",
       "tag": "VN-Index",
       "source": "Thời báo Tài chính Việt Nam",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPenZ5b3BTOGZ3MXZ3QWh4djg3TTQ4U3F3cTdZaDh0VGFWb0FLOGs5VVpXNHJaR0VWaUdnT1NDZmw4SnpXLXdtUThsODNyVDlzb0ltVXB4YUVHT01aX1lkcUpJQS1OMUFVVUgtcm9fSndXQjMxWXB4b0phVXpiOFpqNmtLcU9tcHJua0F1OE9mWmV5WWhleG1LWWxseVlqNzAwc1JtWXpwZ1VGQQ?oc=5",
@@ -222,28 +213,37 @@
       "id": "7c1670f11ba031253f7a"
     },
     {
-      "title": "[Infographic] Chứng khoán ngày 9/12: VN-Index tăng 29,02 điểm, khối ngoại mua ròng 405,4 tỷ đồng - Báo Nhân Dân điện tử",
-      "summary": "Ngày 9/12, VN-Index tăng 29,02 điểm và khối ngoại mua ròng 405,4 tỷ đồng, theo Báo Nhân Dân điện tử. Dữ liệu này cho thấy sự quan tâm mạnh mẽ của nhà đầu tư nước ngoài.",
+      "title": "Chứng khoán 10-12: VN-Index hồi phục kỹ thuật, nhận định mới về HPG, HSG và NKG",
+      "summary": "Ngày 10/12, VN-Index hồi phục về mặt kỹ thuật và có nhận định mới về các cổ phiếu HPG, HSG và NKG. Thông tin được Báo Tuổi Trẻ cung cấp. Đây là dấu hiệu cải thiện thị trường.",
       "tag": "VN-Index",
-      "source": "Báo Nhân Dân điện tử",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOeFlTNjlqdUdadEt1dV9EZ2FFSmdXb3NlR0duaFNIOHdQczlZQTZDeFVPRFRlbF9tbW8zYlRQcVpSMkJ5bXMtT2lmU2hMWWc5eE93Rl94eURpM1pwUDBONFFHYlFiYXNreHpMR1RuaGV1eGJHc2N2LWJIbUJWXzVZNVhsVTdEWFgxTnlBY1JYWkJGN1pLbWlsbjRMajd6UTl1RTE5Zjl6UDNRTWdNYnRXc2lNaWFKTXduT0w4NV8tV19TSmM?oc=5",
-      "published_at": "Wed, 09 Dec 2026 12:59:09 GMT",
-      "id": "10b28bc05f3bac98e104"
+      "source": "Báo Tuổi Trẻ",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPODVmaGRjdERtNE5idzlOTnpwd3hneXZIRlBCMHRuV0tBRzAtT25RLTA0RWxoLW5BZnpyZXVOWjlhNEc0NU40TUpSZlo2RTFndnVNbGpTdVZwRW5JRkNfellGcUlXZWY5NlhaN2djNlItRHdaSW45REY2WnhfaVQwdjJYdGlRVTh0V05BRmc0UTdIUHAwREhCSUFCcmVtV0s2V3I5akNjRlp5SUFRT3hySFREMl85NDluenc?oc=5",
+      "published_at": "Thu, 10 Dec 2026 02:23:00 GMT",
+      "id": "af9bf636f7da8b4f402a"
     },
     {
-      "title": "VN-Index bật tăng từ đáy, SSI gọi tên 11 cổ phiếu có cơ hội đón \"sóng hồi\" - CafeF",
-      "summary": "VN-Index bật tăng từ đáy, SSI đã liệt kê 11 cổ phiếu có cơ hội đón sóng hồi, theo CafeF. Các cổ phiếu này được kỳ vọng sẽ hưởng lợi từ xu hướng tăng của chỉ số.",
+      "title": "Nhịp đập Thị trường 10/12: VN-Index đỏ nhẹ sau quyết định lãi suất của Fed",
+      "summary": "Vào ngày 10/12, VN-Index giảm nhẹ (đỏ) sau quyết định tăng lãi suất của Fed. Bản tin từ Fili.vn. Sự phản ứng này cho thấy ảnh hưởng của chính sách tiền tệ Mỹ.",
       "tag": "VN-Index",
-      "source": "CafeF",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWXN5UnAyWUM3dmNmamlBTkZiVnZVWDJwdWU3NVJvZEFrUFctR25LS2xqWEQydmFTazgtYl9oZ2E5b1BtSXo2TWpSRk1ORFQyamFRTWhYekNibnZ3QjduTEpkYVU0dEMwVVd6MktVSHV4UTVPazZiakZXd3lOUkVDcFpkdFd0VVNEcGFwcm84RHZsRWxvelM4Z2VkcDlKNHVVelpNWC1CVVV6enlpNEtnTA?oc=5",
-      "published_at": "Wed, 09 Dec 2026 17:02:00 GMT",
-      "id": "933aaf7e3c556e9af3b6"
+      "source": "Fili.vn",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYk9OckNrNHp0MHpaTEhjVno3Sk8yWFJBWmszc3dnTVpCUlJueWRZYXhBbWUzTmoyOVd1MUZSMlRxcWFqSm5mekdCWVhBSVRfY0c1SGxhcWdaR2VTbGtvSWFlTzhWMUs5N3QyTU9ob3ZDa1hwSUxCTk8wVDctTDR4eVJjdlgxTGp0RFdiMjB4cV9oWFRCQTNzNThVdFdNTXhQd2pBWG1kZlZZcmoyUURRSGoyTQ?oc=5",
+      "published_at": "Thu, 10 Dec 2026 02:48:49 GMT",
+      "id": "2355ac820f0696cacd22"
     }
   ],
   "realestate": [
     {
-      "title": "Giá căn hộ TP.HCM gần 70 triệu đồng/m2, tỷ lệ hấp thụ chỉ 6% - Báo Pháp Luật Việt Nam",
-      "summary": "Giá căn hộ TP.HCM gần 70 triệu đồng/m2, với tỷ lệ hấp thụ chỉ 6%, theo Báo Pháp Luật Việt Nam. Mức giá và tỷ lệ hấp thụ này cho thấy áp lực trên thị trường căn hộ.",
+      "title": "Nguồn cung tăng, sức mua thận trọng, kịch bản nào cho thị trường nhà ở TP.HCM đến năm 2027?",
+      "summary": "Nguồn cung nhà ở tại TP.HCM tăng, trong khi sức mua còn thận trọng. Bài viết phân tích các kịch bản thị trường đến năm 2027. Nguồn tieudung.vn.",
+      "tag": "Nhà ở",
+      "source": "tieudung.vn",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMjZVMjFYd0pmUHZiMXdEdXVyT3VvZXhFZ01oSnlRUGJXc2dFdHdkWWNMV21naHJfVlI5bjNGdmJ4b0luZm93d2MwX21WTEtuUmg5TEtkU2RLc25FeW1lYVRwc1pDdW5SOFJRUG1hUTVuVUlYZi1EeWl0c0JKOFpLb196YXhmZDVfS2Z2akl4X2Q3amMtS180eUh0cDRsRkExYTNXME1nRHI3dHR5NEs2U2I2Yw?oc=5",
+      "published_at": "Thu, 10 Dec 2026 04:05:21 GMT",
+      "id": "05ffc46a8d370c8264a7"
+    },
+    {
+      "title": "Giá căn hộ TP.HCM gần 70 triệu đồng/m2, tỷ lệ hấp thụ chỉ 6%",
+      "summary": "Giá căn hộ tại TP.HCM gần 70 triệu đồng mỗi mét vuông, với tỷ lệ hấp thụ chỉ 6%. Báo Pháp Luật Việt Nam đưa tin. Tình hình cho thấy nhu cầu chưa mạnh.",
       "tag": "Căn hộ",
       "source": "Báo Pháp Luật Việt Nam",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUnNPdEFScjUtSVpBMzRJb3hzelRNVGZiRHN2R3dDeF9WWGtjN1B2azdHTmxRX3hNbHdCMXJVY3BSRHhLdUI1WkxONHZvWjRZMk54ZWZ4WmdFczU4UUNNSWE4N1ExVlMtak1pODVjdnF5TzJxVkY4eGZrNjNOWWpvYURlQ0dpM0pKYjVLTHg1eEY3dFg5TVpmNnFMZk0?oc=5",
@@ -251,81 +251,72 @@
       "id": "aa02bbde26598ac32c45"
     },
     {
-      "title": "Thực hư thông tin giá căn hộ TP.HCM giảm gần 40% - Báo Dân Việt",
-      "summary": "Báo Dân Việt đưa tin về thực hư thông tin giá căn hộ TP.HCM giảm gần 40%. Bài viết phân tích tính xác thực của các tin đồn giảm giá.",
+      "title": "Thực hư thông tin giá căn hộ TP.HCM giảm gần 40%",
+      "summary": "Bài viết kiểm chứng thông tin về việc giá căn hộ TP.HCM giảm gần 40%, xác định thực hư. Được đăng trên Báo Dân Việt. Nội dung tập trung vào độ chính xác của tin tức.",
       "tag": "Căn hộ",
       "source": "Báo Dân Việt",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOaURMUGw4Q3lYRFpLS1FIRk51RjhPQXotWU9BcFJjRlMwMnZ1bnhIbTRsOEd3M05jaFhsTlNJV2dUY25qSGphSzBBWnJwSUlwd3VtRjhvRWFNV3ZaSlRPaHFWVG9GVWgyVE9YSGRWRUhfQU5MN3p0ZHJpeThQMHg4dDBPMjROdw?oc=5",
       "published_at": "Wed, 09 Dec 2026 08:36:09 GMT",
       "id": "def2f5dbb96b9929713f"
-    },
-    {
-      "title": "Thị trường nhà ở TP.HCM: Nguồn cung tăng, thanh khoản phân hóa - Tin nhanh chứng khoán",
-      "summary": "Thị trường nhà ở TP.HCM đang chứng kiến nguồn cung tăng và thanh khoản phân hóa, theo Tin nhanh chứng khoán. Sự thay đổi này ảnh hưởng đến xu hướng giao dịch bất động sản trong thành phố.",
-      "tag": "Nhà ở",
-      "source": "Tin nhanh chứng khoán",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNM3JYY0htZi12SmJ3d0RocllseFEzYmtRZklVQV9kX3hLcXR6ZVZ5TjlxU3hWeHc0QzlmeE9mODR4cHBSS04teGVBWVNoSVFaN2l5Y2k1OU9ZbmdzUWxmdU9GQ3lRb01ITFVtYlNnX21ZSEZwbTdtcGRmRUJEVGx4MWoyTTQzTEk3WGcyVTdiUVI5bi1HQlpnaVoxNWl5dXl1SDNKamUtUkNUa1M2TUHSAaoBQVVfeXFMTzI3WjBtQU03UW0xX3pHUjFKeC1DbjRfT2prOW5KWFp4bGxhU2dNMGVnMjUxTGdiYnhYc2JzTFB6cHZFX09tOEpVd2dvdDVhRjlNYUdSV2Jrb3Vfdm5jRzFsSFpUVzFxRTdmWUxfUkNiYUNRNHpDcXBTY1dfOW1wZVBIZk9MUWRzMENiNlgyZVlwTnd6Ty1EbDJvSkVQZERDeGV1RmxVTEUxTFE?oc=5",
-      "published_at": "Tue, 08 Dec 2026 10:14:13 GMT",
-      "id": "e5d289347e5bbf5bff6e"
     }
   ],
-  "updated_at": "10/12/2026 06:00",
+  "updated_at": "10/12/2026 11:26",
   "market_snapshot": {
-    "updated_at": "10/12/2026 06:00",
+    "updated_at": "10/12/2026 11:26",
     "gold": {
       "label": "Vàng thế giới",
-      "value": "3,858.80",
-      "numeric_value": 3858.8,
-      "previous_close": "3,797.10",
-      "change": "+61.70",
-      "change_pct": "+1.62%",
+      "value": "3,806.50",
+      "numeric_value": 3806.5,
+      "previous_close": "3,801.80",
+      "change": "+4.70",
+      "change_pct": "+0.12%",
       "direction": "up",
       "unit": "USD/oz",
       "source": "Yahoo Finance · COMEX",
       "source_url": "https://finance.yahoo.com/quote/GC%3DF",
-      "updated_at": "10/12/2026 04:59",
-      "vnd_equivalent": "120.99 triệu đồng/lượng",
+      "updated_at": "10/12/2026 11:16",
+      "vnd_equivalent": "119.03 triệu đồng/lượng",
       "conversion_note": "Quy đổi từ giá quốc tế; chưa gồm chênh lệch SJC, thuế và phí."
     },
     "silver": {
       "label": "Bạc thế giới",
-      "value": "47.16",
-      "numeric_value": 47.155,
-      "previous_close": "44.92",
-      "change": "+2.23",
-      "change_pct": "+4.97%",
+      "value": "45.74",
+      "numeric_value": 45.74,
+      "previous_close": "45.47",
+      "change": "+0.27",
+      "change_pct": "+0.60%",
       "direction": "up",
       "unit": "USD/oz",
       "source": "Yahoo Finance · COMEX",
       "source_url": "https://finance.yahoo.com/quote/SI%3DF",
-      "updated_at": "10/12/2026 04:59",
-      "vnd_equivalent": "39.43 triệu đồng/kg",
+      "updated_at": "10/12/2026 11:16",
+      "vnd_equivalent": "38.14 triệu đồng/kg",
       "conversion_note": "Quy đổi từ giá quốc tế; chưa gồm thuế, phí và chênh lệch bán lẻ."
     },
     "vnindex": {
       "label": "VN-Index",
-      "value": "1,671.98",
-      "previous_close": "1,642.96",
-      "change": "+29.02",
-      "change_pct": "+1.77%",
-      "direction": "up",
+      "value": "1,664.59",
+      "previous_close": "1,671.98",
+      "change": "-7.39",
+      "change_pct": "-0.44%",
+      "direction": "down",
       "unit": "điểm",
       "source": "Yahoo Finance",
       "source_url": "https://finance.yahoo.com/quote/%5EVNINDEX.VN/",
-      "updated_at": "09/12/2026 15:33"
+      "updated_at": "10/12/2026 11:11"
     },
     "vn30": {
       "label": "VN30",
-      "value": "1,773.07",
-      "numeric_value": 1773.07,
-      "previous_close": "1,749.72",
-      "change": "+23.35",
-      "change_pct": "+1.33%",
-      "direction": "up",
+      "value": "1,763.23",
+      "numeric_value": 1763.23,
+      "previous_close": "1,773.07",
+      "change": "-9.84",
+      "change_pct": "-0.55%",
+      "direction": "down",
       "unit": "điểm",
       "source": "TradingView · dữ liệu trễ khoảng 15 phút",
       "source_url": "https://www.tradingview.com/symbols/HOSE-VN30/",
-      "updated_at": "10/12/2026 06:00"
+      "updated_at": "10/12/2026 11:26"
     },
     "disclaimer": "Giá Vàng/Bạc là chuẩn quốc tế COMEX; số VND là quy đổi tham khảo, không phải giá bán lẻ SJC. VN30 có thể trễ khoảng 15 phút."
   },
@@ -672,23 +663,23 @@
     "disclaimer": "Dữ liệu chỉ để tham khảo, không phải định giá hay khuyến nghị đầu tư. Trước khi đặt cọc cần kiểm tra pháp lý, quy hoạch, phí bảo trì, phí quản lý và giá giao dịch thực tế."
   },
   "investment_overview": {
-    "updated_at": "10/12/2026 06:00",
-    "summary": "Tại mốc 10/12/2026 06:00, vàng quốc tế tăng +1.62%, bạc tăng +4.97%; VN-Index tăng +1.77% và VN30 tăng +1.33% so với phiên trước. Mốc tham khảo căn hộ sơ cấp khu trung tâm TP.HCM hiện ở 102 triệu đồng/m² (-1,2% QoQ). Hãy đọc từng chuyên mục để đối chiếu động lực giá, tin mới và rủi ro riêng của từng loại tài sản.",
+    "updated_at": "10/12/2026 11:26",
+    "summary": "Tại mốc 10/12/2026 11:26, vàng quốc tế tăng +0.12%, bạc tăng +0.60%; VN-Index giảm -0.44% và VN30 giảm -0.55% so với phiên trước. Mốc tham khảo căn hộ sơ cấp khu trung tâm TP.HCM hiện ở 102 triệu đồng/m² (-1,2% QoQ). Hãy đọc từng chuyên mục để đối chiếu động lực giá, tin mới và rủi ro riêng của từng loại tài sản.",
     "items": [
       {
         "key": "gold",
         "label": "Vàng",
-        "status": "tăng +1.62%"
+        "status": "tăng +0.12%"
       },
       {
         "key": "silver",
         "label": "Bạc",
-        "status": "tăng +4.97%"
+        "status": "tăng +0.60%"
       },
       {
         "key": "stocks",
         "label": "Cổ phiếu Việt Nam",
-        "status": "VN30 tăng +1.33%"
+        "status": "VN30 giảm -0.55%"
       },
       {
         "key": "realestate",
@@ -702,64 +693,34 @@
     "overall": {
       "label": "Toàn cảnh",
       "direction": "mixed",
-      "confidence": 70,
-      "summary": "Trong tuần tới, các tín hiệu vĩ mô cho thấy Fed tiếp tục tăng lãi suất để kiềm chế lạm phát, gây áp lực lên các thị trường tài chính toàn cầu. Thị trường chứng khoán Việt Nam đang dao động giữa xu hướng hồi phục nhờ thỏa thuận thương mại và áp lực giảm do lo ngại lãi suất Mỹ. Ngành AI vẫn được hỗ trợ bởi nhu cầu mạnh mẽ nhưng gặp rủi ro nguồn cung và quy định xuất khẩu. Logistics đang hưởng lợi từ cước cao ngắn hạn, nhưng dự báo dư thừa tàu và áp lực giảm giá cước trong dài hạn. Các yếu tố này tạo nên bức tranh hỗn hợp, khiến triển vọng ngắn hạn và dài hạn còn nhiều bất định.",
+      "confidence": 65,
+      "summary": "Fed tiếp tục tăng lãi suất trong khi lạm phát vẫn cao, tạo áp lực tiêu cực lên thị trường tài chính. VN-Index phản ứng tiêu cực với quyết định Fed nhưng vẫn có triển vọng tăng trưởng dài hạn. Ngành AI tiếp tục tăng nhu cầu chip nhưng gặp rào cản về cung ứng và quy định. Logistics chịu tác động của tăng giá cước và nhu cầu cao, đồng thời đang chuyển đổi sang công nghệ tự hành. Tổng thể, các tín hiệu ngắn hạn cho thấy sự bất ổn, trong khi dài hạn vẫn chưa rõ ràng.",
       "short_term": {
         "horizon": "1-4 tuần",
         "outlook": "mixed",
-        "summary": "Fed có thể tiếp tục tăng lãi suất hoặc duy trì mức hiện tại, khiến đồng USD mạnh và áp lực lên VN-Index. VN-Index có thể dao động quanh mức 1.640‑1.670 tùy thuộc vào phản ứng thị trường với quyết định Fed. Nhu cầu vận tải vẫn cao, nhưng dấu hiệu dư thừa tàu bắt đầu xuất hiện, trong khi thị trường chip AI vẫn chịu áp lực nguồn cung."
+        "summary": "Trong tuần tới, Fed có thể duy trì lãi suất cao, làm giảm sức mua trên thị trường chứng khoán. VN-Index có thể tiếp tục dao động quanh mức 1.65k, phụ thuộc vào quyết định Fed. Ngành AI có thể tiếp tục tăng doanh thu chip, nhưng rủi ro về quy định vẫn tồn tại. Logistics có thể thấy mức cước tăng do nhu cầu cao, nhưng công nghệ tự hành có thể giảm chi phí trong dài hạn."
       },
       "long_term": {
         "horizon": "3-12 tháng",
-        "outlook": "mixed",
-        "summary": "Nếu Fed duy trì chính sách thắt chặt, dòng tiền toàn cầu sẽ tiếp tục bị kìm hãm, ảnh hưởng tiêu cực đến vốn đầu tư và thị trường chứng khoán. VN-Index có tiềm năng tăng nếu thỏa thuận thương mại duy trì và lãi suất Mỹ ổn định, nhưng rủi ro giảm nếu lạm phát Mỹ kéo dài. Ngành AI có thể chậm lại do quy định xuất khẩu và nguồn cung hạn chế, trong khi logistics có thể đối mặt với áp lực giảm cước do dư thừa tàu và cạnh tranh gia tăng."
+        "outlook": "uncertain",
+        "summary": "Nếu Fed duy trì chính sách chặt chẽ, lạm phát có thể giảm dần nhưng thị trường tài chính sẽ tiếp tục chịu áp lực. VN-Index có thể đạt 1.9k nếu nền kinh tế Việt Nam duy trì tăng trưởng và cải thiện môi trường đầu tư. Ngành AI có cơ hội mở rộng khi nhu cầu tăng, nhưng rủi ro về quy định và cạnh tranh khốc liệt có thể làm chậm tốc độ phát triển. Logistics có thể chuyển sang mô hình tự hành, giảm chi phí, nhưng cần thời gian để triển khai."
       },
       "drivers": [
         {
-          "text": "Fed tăng lãi suất và dự báo tiếp tục thắt chặt",
+          "text": "Tăng lãi suất Fed và lạm phát cao",
           "article_ids": [
-            "b63c37a2184a95215b2b",
             "dbc7654732a0e757f3ad",
-            "aec9983c8f0ff6ecbbc5",
-            "05c73f0700304b9cdef2",
-            "40fc301bdf1fb15369a7"
-          ]
-        },
-        {
-          "text": "VN-Index dao động giữa hồi phục và giảm điểm",
-          "article_ids": [
-            "044dc5db15c84132a19a",
-            "fe13bc3e6d79ddcff64a",
-            "824f6a93c7ec5c319b2a",
-            "7d52ada064e459c5afc9",
-            "457747df77ea81e42bc2"
-          ]
-        },
-        {
-          "text": "Cầu chip AI mạnh nhưng nguồn cung và quy định gây áp lực",
-          "article_ids": [
-            "3567c942368caa5796ee",
-            "f049c867ca6d4d1836c3",
-            "6eb254ce7f7975de3761",
-            "91f3ff8f2dfa7e8a114c",
-            "6cd48495eb6d921b5d01"
-          ]
-        },
-        {
-          "text": "Logistics: cước cao ngắn hạn, dự báo dư thừa tàu và giảm giá cước",
-          "article_ids": [
-            "fa75b262f46e69659a5a",
-            "0ec557b171ff5ea5a9cb",
-            "b96bbf6b7f5b38cc43da",
-            "12c0feb9e0bf49cba65e",
-            "f8b9e977fff684101299"
+            "b9f2aa38e509ae67b288",
+            "b63c37a2184a95215b2b",
+            "465e219ee77feb6441c7",
+            "f6068154bc5d1b16e87c"
           ]
         }
       ],
       "watch_next": [
-        "Kết quả CPI tháng 11 và biên bản họp Fed",
-        "Biến động VN-Index sau quyết định lãi suất Fed",
-        "Tiến triển quy định kiểm soát xuất khẩu chip AI"
+        "Theo dõi quyết định Fed trong tuần tới",
+        "Giám sát biến động VN-Index quanh 1.65k",
+        "Đánh giá tác động của quy định xuất khẩu chip AI"
       ],
       "article_count": 48
     },
@@ -767,167 +728,146 @@
       "macro": {
         "label": "Vĩ mô",
         "direction": "mixed",
-        "confidence": 75,
-        "summary": "Fed đã bỏ qua áp lực chính trị và đồng thuận tăng lãi suất, đồng thời công bố sẽ tiếp tục các đợt tăng trong năm tới để kiềm chế lạm phát. Các dự báo CPI cho tháng 11 cho thấy áp lực lạm phát vẫn cao (3,7%). Những tín hiệu này cho thấy khả năng tiếp tục thắt chặt tiền tệ trong ngắn và trung hạn.",
+        "confidence": 70,
+        "summary": "Fed tiếp tục tăng lãi suất trong khi lạm phát vẫn cao, tạo áp lực tiêu cực lên thị trường tài chính. Các báo cáo CPI cho thấy mức lạm phát vẫn ở mức 3,7% và Fed dự kiến sẽ tiếp tục tăng trong năm 2027. Tình hình này làm tăng bất ổn ngắn hạn nhưng có thể giúp ổn định giá trong dài hạn.",
         "short_term": {
           "horizon": "1-4 tuần",
           "outlook": "mixed",
-          "summary": "Nếu CPI tháng 11 duy trì mức cao, Fed có thể tăng lãi suất thêm 0,25 điểm. Ngược lại, nếu dữ liệu giảm nhẹ, Fed có thể tạm dừng, tạo cơ hội cho đồng USD giảm và thị trường tài chính ổn định hơn."
+          "summary": "Fed có thể duy trì lãi suất cao trong tuần tới, làm giảm sức mua trên thị trường chứng khoán. Lạm phát vẫn cao, nhưng tín hiệu giảm dần có thể xuất hiện nếu dữ liệu CPI tiếp tục tăng."
         },
         "long_term": {
           "horizon": "3-12 tháng",
-          "outlook": "mixed",
-          "summary": "Fed dự kiến sẽ thực hiện nhiều đợt tăng lãi suất trong năm 2026 và có thể tiếp tục trong 2027 nếu lạm phát không giảm. Điều này sẽ duy trì áp lực lên các thị trường vốn toàn cầu, giảm dòng tiền rủi ro và ảnh hưởng tiêu cực đến các tài sản rủi ro."
+          "outlook": "uncertain",
+          "summary": "Nếu Fed duy trì chính sách chặt chẽ, lạm phát có thể giảm dần nhưng thị trường tài chính sẽ tiếp tục chịu áp lực. Tình hình lạm phát cao có thể kéo dài, ảnh hưởng đến quyết định chính sách tiền tệ."
         },
         "drivers": [
           {
-            "text": "Fed tăng lãi suất và dự báo tiếp tục thắt chặt",
+            "text": "Tăng lãi suất Fed",
             "article_ids": [
-              "b63c37a2184a95215b2b",
               "dbc7654732a0e757f3ad",
-              "aec9983c8f0ff6ecbbc5",
-              "05c73f0700304b9cdef2",
-              "40fc301bdf1fb15369a7",
-              "343c0ff0c59f351a6ebe"
+              "b9f2aa38e509ae67b288",
+              "b63c37a2184a95215b2b"
             ]
           }
         ],
         "watch_next": [
-          "Biên bản họp Fed",
-          "Dữ liệu CPI tháng 12"
+          "Theo dõi quyết định Fed trong tuần tới",
+          "Giám sát dữ liệu CPI tháng 11"
         ],
         "article_count": 12
       },
       "vietnam": {
         "label": "Việt Nam",
         "direction": "mixed",
-        "confidence": 70,
-        "summary": "VN-Index đã có đợt tăng mạnh sau thỏa thuận thương mại, đạt gần 1.671 điểm, nhưng cũng có những phiên giảm dưới 1.640 và dự báo có thể chạm mức 1.600 nếu áp lực bán tiếp tục. Các nhà phân tích đưa ra kịch bản tăng 80% điểm từ tháng 12/2026‑3/2027, nhưng cũng cảnh báo khả năng lùi về 1.630‑1.600 trong ngắn hạn.",
+        "confidence": 60,
+        "summary": "VN-Index giảm sau quyết định tăng lãi suất Fed nhưng có triển vọng tăng trưởng dài hạn. Các nhà phân tích dự báo VN-Index có thể đạt 1.9k vào năm 2027, trong khi thị trường vẫn dao động quanh 1.65k. Thỏa thuận thương mại đã hỗ trợ tăng trưởng, nhưng lạm phát và chính sách tiền tệ Mỹ vẫn là rủi ro.",
         "short_term": {
           "horizon": "1-4 tuần",
           "outlook": "mixed",
-          "summary": "VN-Index có thể dao động trong khoảng 1.640‑1.670 tùy thuộc vào phản ứng của nhà đầu tư trước quyết định Fed. Nếu Fed duy trì hoặc tăng lãi suất, áp lực bán có thể kéo VN-Index xuống dưới 1.630."
+          "summary": "VN-Index có thể tiếp tục dao động quanh 1.65k, phụ thuộc vào quyết định Fed và dữ liệu lạm phát. Các nhà đầu tư nên theo dõi biến động ngắn hạn."
         },
         "long_term": {
           "horizon": "3-12 tháng",
-          "outlook": "mixed",
-          "summary": "Nếu thỏa thuận thương mại duy trì và môi trường tiền tệ toàn cầu ổn định, VN-Index có tiềm năng hồi phục mạnh, hướng tới mức 1.700‑1.750. Ngược lại, lãi suất Mỹ cao kéo dài sẽ làm giảm dòng vốn vào VN, gây áp lực giảm chỉ số."
+          "outlook": "uncertain",
+          "summary": "Nếu nền kinh tế Việt Nam duy trì tăng trưởng và cải thiện môi trường đầu tư, VN-Index có thể đạt 1.9k. Tuy nhiên, lạm phát và chính sách tiền tệ Mỹ vẫn là rủi ro."
         },
         "drivers": [
           {
-            "text": "VN-Index hồi phục nhờ thỏa thuận thương mại",
+            "text": "Tác động Fed lên VN-Index",
             "article_ids": [
-              "044dc5db15c84132a19a",
-              "fe13bc3e6d79ddcff64a"
-            ]
-          },
-          {
-            "text": "Rủi ro giảm điểm và dự báo giảm dưới 1.600",
-            "article_ids": [
-              "7d52ada064e459c5afc9",
-              "457747df77ea81e42bc2",
-              "9381c711f8b7ba724d1b",
-              "effdb7e6f799733ad8e1"
+              "07e7ad70ebefb3aa27e5",
+              "0ffe6f64dcf8061711fa"
             ]
           }
         ],
         "watch_next": [
-          "Biên bản họp Fed và tác động tới VN-Index",
-          "Dữ liệu xuất khẩu và nhập khẩu trong tháng tới"
+          "Theo dõi biến động VN-Index quanh 1.65k",
+          "Giám sát quyết định Fed"
         ],
         "article_count": 12
       },
       "ai": {
         "label": "Trí tuệ nhân tạo",
         "direction": "mixed",
-        "confidence": 68,
-        "summary": "Nhu cầu chip AI vẫn mạnh, với các công cụ thiết kế và đầu tư mới (Synopsys, Amazon, Ceres). Tuy nhiên, nguồn cung bị hạn chế do kiểm soát xuất khẩu và vụ buôn lậu chip AI, cùng với rủi ro giá cao và cạnh tranh ngày càng gay gắt, tạo áp lực giảm tốc tăng trưởng.",
+        "confidence": 65,
+        "summary": "Nhu cầu chip AI tăng mạnh, Broadcom ghi nhận doanh thu tăng 245%. Tuy nhiên, nguồn cung chip AI đang bị hạn chế và quy định xuất khẩu đang được xem xét. Các công ty như Apple và Google đang tăng cường sử dụng chip AI, trong khi các nhà sản xuất chip phải đối mặt với rào cản về quy định.",
         "short_term": {
           "horizon": "1-4 tuần",
           "outlook": "mixed",
-          "summary": "Các công ty như Amazon và Apple đang tung ra sản phẩm dựa trên chip AI mạnh, nhưng báo cáo về kiểm soát xuất khẩu và vụ buôn lậu có thể làm tăng lo ngại về nguồn cung trong ngắn hạn."
+          "summary": "Nhu cầu chip AI tiếp tục tăng trong tuần tới, nhưng rủi ro về quy định xuất khẩu có thể làm chậm tốc độ phát triển. Các công ty chip có thể tăng doanh thu nhưng phải đối mặt với chi phí cao."
         },
         "long_term": {
           "horizon": "3-12 tháng",
-          "outlook": "mixed",
-          "summary": "Nếu quy định xuất khẩu chặt chẽ tiếp tục, các nhà sản xuất chip AI có thể gặp khó khăn mở rộng sản xuất, dẫn đến chậm lại của bùng nổ AI. Ngược lại, các sáng kiến như chip tính bằng ánh sáng (Ceres) và mở rộng sản xuất của Google có thể tạo đà tăng trưởng mới."
+          "outlook": "uncertain",
+          "summary": "Nếu quy định xuất khẩu được điều chỉnh, ngành chip AI có thể mở rộng nhanh chóng. Tuy nhiên, rủi ro về an ninh và cạnh tranh khốc liệt có thể làm chậm tốc độ phát triển."
         },
         "drivers": [
           {
-            "text": "Nhu cầu chip AI mạnh nhưng nguồn cung hạn chế",
+            "text": "Nhu cầu chip AI tăng mạnh",
             "article_ids": [
-              "3567c942368caa5796ee",
-              "6cd48495eb6d921b5d01",
-              "f049c867ca6d4d1836c3",
-              "d97398fc1ae7d05b593f"
+              "85240c4c5439a1810409",
+              "05bf5a0064c9e5f97f96"
             ]
           },
           {
-            "text": "Đổi mới công nghệ chip AI (Amazon, Ceres)",
-            "article_ids": [
-              "6eb254ce7f7975de3761",
-              "300a60028376fc90f5ee"
-            ]
-          },
-          {
-            "text": "Rủi ro quy định và buôn lậu chip AI",
+            "text": "Rào cản quy định xuất khẩu chip AI",
             "article_ids": [
               "f049c867ca6d4d1836c3",
-              "d97398fc1ae7d05b593f"
+              "6cd48495eb6d921b5d01"
             ]
           }
         ],
         "watch_next": [
-          "Quy định xuất khẩu chip AI của Mỹ",
-          "Kết quả tài chính của các nhà sản xuất chip AI"
+          "Theo dõi quy định xuất khẩu chip AI",
+          "Giám sát doanh thu chip AI của Broadcom"
         ],
         "article_count": 12
       },
       "logistics": {
         "label": "Logistics",
         "direction": "mixed",
-        "confidence": 72,
-        "summary": "Cước vận tải ECSA‑US đạt mức cao nhất trong gần hai năm nhờ nhu cầu mạnh, nhưng dự báo năm tới sẽ chuyển sang giai đoạn dư thừa tàu, gây áp lực giảm giá cước. Các công ty như Uber Freight dự báo phí truckload tăng vào 2027 do năng lực chặt chẽ, trong khi các hãng tàu phải đối mặt với áp lực giảm lợi nhuận.",
+        "confidence": 60,
+        "summary": "Ngành logistics chịu tác động của tăng giá cước và nhu cầu cao. Container shipping đang chuyển từ lợi nhuận cao sang tình trạng dư thừa tàu, trong khi truckload rates tăng cao. Công nghệ tự hành và quy định mới đang được triển khai để giảm chi phí và tăng tính minh bạch.",
         "short_term": {
           "horizon": "1-4 tuần",
           "outlook": "mixed",
-          "summary": "Cước vận tải hiện đang ở mức cao, nhưng dấu hiệu dư thừa tàu bắt đầu xuất hiện (báo cáo Bloomberg). Các nhà vận tải có thể duy trì mức giá cao trong tuần tới, nhưng bất ổn về cung cầu sẽ tăng."
+          "summary": "Cước vận tải có thể tiếp tục tăng do nhu cầu cao, nhưng công nghệ tự hành có thể giảm chi phí trong tương lai. Các quy định mới về minh bạch có thể ảnh hưởng đến chi phí vận chuyển."
         },
         "long_term": {
           "horizon": "3-12 tháng",
-          "outlook": "mixed",
-          "summary": "Nếu dư thừa tàu tiếp tục, cước vận tải sẽ giảm, gây áp lực lên lợi nhuận các công ty tàu và nhà cung cấp dịch vụ logistics. Ngược lại, nếu nhu cầu hàng hoá nặng và truckload vẫn chặt chẽ, một số phân khúc có thể duy trì mức giá cao."
+          "outlook": "uncertain",
+          "summary": "Nếu công nghệ tự hành được triển khai rộng rãi, chi phí vận chuyển có thể giảm. Tuy nhiên, tình trạng dư thừa tàu và tăng giá cước có thể làm tăng chi phí trong ngắn hạn."
         },
         "drivers": [
           {
-            "text": "Cước vận tải cao do nhu cầu mạnh",
+            "text": "Tăng giá cước truckload",
             "article_ids": [
               "b96bbf6b7f5b38cc43da",
               "12c0feb9e0bf49cba65e"
             ]
           },
           {
-            "text": "Dự báo dư thừa tàu và áp lực giảm giá cước",
+            "text": "Dư thừa tàu container",
             "article_ids": [
-              "fa75b262f46e69659a5a",
-              "0ec557b171ff5ea5a9cb"
+              "0ec557b171ff5ea5a9cb",
+              "8cf7d4760b73e5b5edc9"
             ]
           },
           {
-            "text": "Sự thay đổi trong công nghệ vận tải (xe đầu kéo tự hành)",
+            "text": "Công nghệ tự hành xe đầu kéo",
             "article_ids": [
               "9f21952048db2b1dd8ab"
             ]
           }
         ],
         "watch_next": [
-          "Số liệu cung cầu container quý 1/2027",
-          "Biến động giá cước truckload"
+          "Theo dõi mức cước truckload",
+          "Giám sát tình trạng dư thừa tàu"
         ],
         "article_count": 12
       }
     },
-    "generated_at": "10/12/2026 06:04",
+    "generated_at": "10/12/2026 11:30",
     "window_days": 7,
     "disclaimer": "Phân tích do AI tổng hợp từ các bài báo đã lưu, không phải tư vấn đầu tư."
   }
