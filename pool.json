@@ -1,7 +1,7 @@
 {
-  "updated_at": "13/12/2026 06:39",
+  "updated_at": "13/12/2026 12:23",
   "retention_days": 14,
-  "article_count": 2441,
+  "article_count": 2453,
   "edited_count": 546,
   "sections": [
     "ai",
@@ -20,11 +20,540 @@
   "disclaimer": "Bài có edited=false chỉ gồm tiêu đề gốc từ RSS, chưa được biên tập sang tiếng Việt. Luôn đọc bài gốc theo url.",
   "articles": [
     {
+      "id": "db7b2111f34c033e95fa",
+      "title": "Robot, chip bán dẫn và 4 loại tên lửa lần đầu xuất hiện tại Triển lãm Quốc phòng 2026 - Tin tức 24h",
+      "title_vi": "",
+      "summary": "",
+      "tag": "",
+      "source": "Tin tức 24h",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxONTdjZjY4S3F1WlRaNWJQeXpkbEdvX2RyYzNBV29obkw1U1Z0aVBmbzVaY2tmTzNVWkJ0OUNFcnNaV1g3ZmMtWnpJZEo4RHA5Ni15UENySGNvMjFvSVVMTndEcl9jN1ZRRVczcV9saEpWd1VxYmJCYmd2a2k1VENScG1uRjRuZDJHc21jUW1TUDdTR1h5R2pvcW81VllxQWxpN0dSZFlRV0pYcmVTdWpZVk04ZjdXMW95MkVXU25qcENscVplZWVLTktCVzJPR1hFWGp6OVZadEdMeWtW?oc=5",
+      "published_at": "Sun, 13 Dec 2026 05:00:00 GMT",
+      "section": "semiconductor",
+      "sections": [
+        "semiconductor"
+      ],
+      "first_seen_at": "2026-12-13T12:19:19+07:00",
+      "edited": false
+    },
+    {
+      "id": "7815b5849cf78697fc03",
+      "title": "Cổ phiếu chuyển sàn được xem xét vào VN30-Index từ kỳ rà soát tháng 1/2027 - Tạp chí Kinh tế chứng khoán Việt Nam",
+      "title_vi": "Cổ phiếu chuyển sàn được xem xét vào VN30-Index từ kỳ rà soát tháng 1/2027",
+      "summary": "Bài viết thông báo việc xem xét đưa các cổ phiếu chuyển sàn vào chỉ số VN30 trong đợt rà soát tháng 1/2027. Điều này có thể ảnh hưởng đến cấu trúc VN30 và thị trường.",
+      "tag": "VN30",
+      "source": "Tạp chí Kinh tế chứng khoán Việt Nam",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOWpyOU5HbjZ3NjdkVUlwSEw5cTY2dVZJSUZVRnVibFpPRENQMlBNVGs0b1JRcWNoWDR1MTA5bUZaSDRSdWdhZXFJQ2pGTmhsanpHWGFqWVByd2JmakMyU1FwTVpSdEkxbkoybjlJVXFubGRoUWlGcWU1Z1AtWmVIOXc5WndYSHhMY2k2LWNBbHBRRS1MRV9PNUEzblRidFBRNWRF?oc=5",
+      "published_at": "Sun, 13 Dec 2026 04:22:00 GMT",
+      "section": "stocks",
+      "sections": [
+        "stocks"
+      ],
+      "first_seen_at": "2026-12-13T12:19:19+07:00",
+      "edited": true
+    },
+    {
+      "id": "4ddab3c545f508f07ef6",
+      "title": "Canada và Ấn Độ xóa bỏ hơn 95% thuế quan song phương - tin.skydoor.net",
+      "title_vi": "",
+      "summary": "",
+      "tag": "",
+      "source": "tin.skydoor.net",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWmZWQVJPUVdhMXl6aVBhb1FKM1d1RXp6dmxCZUx0M1YxbTRveVlFbFV3VjNsZnhaVUpZRzYwc0w1MlBuRE9WdUY3Y0l2bUwzeG9RQ1R3RTJpeXd3SlVRdUFuY2ozcC1jUHoyVTI1TG10Mkh6U005NF8yM1BRV21DbWxUaGNpWWpUSmxSX2tYVFY2NkRQeUlhOGdCaw?oc=5",
+      "published_at": "Sun, 13 Dec 2026 03:58:14 GMT",
+      "section": "trade_policy",
+      "sections": [
+        "trade_policy"
+      ],
+      "first_seen_at": "2026-12-13T12:19:19+07:00",
+      "edited": false
+    },
+    {
+      "id": "b459fda00a4bd9ff513f",
+      "title": "Bất ngờ với giá vàng nhẫn PNJ, rẻ hơn 5 triệu đồng so với thị trường chung - Báo Dân trí",
+      "title_vi": "",
+      "summary": "",
+      "tag": "",
+      "source": "Báo Dân trí",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNRkhQUjJrNHI1dVhUakEzdVA4Y25kRlVSVDFpUUQyZWJHYmlOTTBKb1ZLUTBVWjhOcHl5VXRyaXhnOER3LXZ2QVBoZ2M3eW5XYTFMTjBqN295NkFlZnlkc2lDSG9LOGxzTVV6SDBoUEtWVWIzZ1U5aENPb3ZTNHVpdDU2bHFzV3piVG1EQnRzS255WGt1YXlzdFhVNE40TkNkWllZUlBQWDlwSjJRVloweGg3SEZqZUpja1Ewa3JuNkp3SmJqQm53?oc=5",
+      "published_at": "Sun, 13 Dec 2026 03:52:50 GMT",
+      "section": "gold",
+      "sections": [
+        "gold"
+      ],
+      "first_seen_at": "2026-12-13T12:19:19+07:00",
+      "edited": false
+    },
+    {
+      "id": "bf50124c38e0aa7616eb",
+      "title": "Xuất khẩu Hàn Quốc lập kỷ lục nhờ bùng nổ nhu cầu bán dẫn - Vietnam+ (VietnamPlus)",
+      "title_vi": "",
+      "summary": "",
+      "tag": "",
+      "source": "Vietnam+ (VietnamPlus)",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSVEzZGNINDlPYVNMUkNkc3hjUjZMM3FEQnRwZGY1N29LWmZLQ19zeUVSZDRKYzVqOVVBT05fNzFfY1ZxZkxNWGJOVnNlQkdURDFOT1JmQzcwUlZnR05tdnktNnRWSGJHaDJLdl9wSEF4QXBCb1ZEVlFCQTJ3VG1reW5XeHdZY2EtWXZfV2Fza1hzaTNSaVBWQUxVbFVRcElsQXc?oc=5",
+      "published_at": "Sun, 13 Dec 2026 03:28:44 GMT",
+      "section": "semiconductor",
+      "sections": [
+        "semiconductor"
+      ],
+      "first_seen_at": "2026-12-13T12:19:19+07:00",
+      "edited": false
+    },
+    {
+      "id": "caf397b530efef80c96b",
+      "title": "Biến động giá bạc 13.12: Giảm sâu sau một tuần - Laodong.vn",
+      "title_vi": "Biến động giá bạc 13.12: Giảm sâu sau một tuần",
+      "summary": "Bài viết mô tả sự giảm mạnh của giá bạc vào ngày 13/12, sau một tuần giảm liên tục. Phân tích nguyên nhân và tác động tiềm năng.",
+      "tag": "Giá bạc",
+      "source": "Laodong.vn",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdDhmbWpGZlVfbXNoRElXMkJOanBmWllPeHNTQWV6blNfWnNmUGl0ZVhiUFd3NXVyNlFIOE10MnRuMUlwU09rY0NkbUZVbG0weGZlSUFCTjJfOUZpTk1SWEV5NGJiTXBXV2l0S1F2bzQ3dXcwVG9CT2JUSUM3YndJN184TnltTFZaYmJ5cS0xR0JmX21F?oc=5",
+      "published_at": "Sun, 13 Dec 2026 03:05:38 GMT",
+      "section": "silver",
+      "sections": [
+        "silver"
+      ],
+      "first_seen_at": "2026-12-13T12:19:19+07:00",
+      "edited": true
+    },
+    {
+      "id": "2ab07e2439d0c67d7b48",
+      "title": "Thêm động lực phát triển điện mặt trời mái nhà - Báo Hải Phòng",
+      "title_vi": "",
+      "summary": "",
+      "tag": "",
+      "source": "Báo Hải Phòng",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQ0swUG92bkVxemlTS2x5RXVTbWR5NVpha1ZJNkNPYWROem5FNElzZk5jZmNISlZsS3JIUGVZVUVIWGJoX3NvZHFRZG9DaE9mZUd1Wjd0dm5nSGY2UUVlYzkwdDhuTEpVdVQ0NjlFb25GTEthR0VBMXNoc2ZWelo4NjRrOEJlcWNi?oc=5",
+      "published_at": "Sun, 13 Dec 2026 03:00:01 GMT",
+      "section": "energy",
+      "sections": [
+        "energy"
+      ],
+      "first_seen_at": "2026-12-13T12:19:19+07:00",
+      "edited": false
+    },
+    {
+      "id": "b18af89127d8b20195d0",
+      "title": "Canada và Ấn Độ nhất trí cắt giảm thuế quan với hơn 95% kim ngạch thương mại - Vietnam+ (VietnamPlus)",
+      "title_vi": "",
+      "summary": "",
+      "tag": "",
+      "source": "Vietnam+ (VietnamPlus)",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSUpiaEJuelBobC1pbzBPY2ZnZEFyWkt0N1otS2Yzb0k4OHpzaC1ZNlJEZkd4ZjJzbDVfSEpDMm9yczhSTlZ4dU9NSmRzdmhfalB1b0pkOVdvdU4yOUQyZDQ1QzJBOWRqeGJScWgtOWlndkQ3eURoZl9uZ0F0YWQ0TU1IRWdIdjZvWVF4SUYtX0xqb2FfZGJvaThidDZwOFNydFl5Unk0MUhVdGNxcHdxVWNvdW9oWGNSLVE?oc=5",
+      "published_at": "Sun, 13 Dec 2026 02:50:52 GMT",
+      "section": "trade_policy",
+      "sections": [
+        "trade_policy"
+      ],
+      "first_seen_at": "2026-12-13T12:19:19+07:00",
+      "edited": false
+    },
+    {
+      "id": "1aa77b451da9a583552f",
+      "title": "Giá vàng hôm nay 13/12/2026: Giá vàng trong nước bật tăng - Tạp chí Doanh nghiệp và Hội nhập",
+      "title_vi": "Giá vàng hôm nay 13/12/2026: Giá vàng trong nước bật tăng",
+      "summary": "Bài viết thông báo mức tăng của giá vàng trong nước vào ngày 13/12/2026. Đưa ra mức giá mới và nguyên nhân tiềm năng cho sự tăng.",
+      "tag": "Giá vàng",
+      "source": "Tạp chí Doanh nghiệp và Hội nhập",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUnE0ZWhQMG1FWUgweE1ybmY0dUxqWWlzRTA5YjBQZmlxbWJ6Wnh4STNZSWYwRFhWanJMRjQxQ0RaN1k1cjZVU0NlZXc3eUFsVzZLMzkyVTJ3UjlORmx3czA2ZmhzQmFwMlhYMGIyaEVJYVVQYmJwdUdReldnY0lCNnI0M0FxVFlwenhjeGtVV0hxUVpKRDNPUzBpUDA?oc=5",
+      "published_at": "Sun, 13 Dec 2026 02:45:09 GMT",
+      "section": "gold",
+      "sections": [
+        "gold"
+      ],
+      "first_seen_at": "2026-12-13T12:19:19+07:00",
+      "edited": true
+    },
+    {
+      "id": "cf2ab6d43d486132184e",
+      "title": "Ngân hàng Nhà nước đề xuất thay đổi quy định quyết toán năm, siết đối chiếu dữ liệu kế toán - Tạp chí Tài chính Doanh nghiệp",
+      "title_vi": "Ngân hàng Nhà nước đề xuất thay đổi quy định quyết toán năm, siết chặt việc chiếu dữ liệu kế toán - Tạp chí Tài chính Doanh nghiệp",
+      "summary": "NHNN đề xuất sửa đổi quy định quyết toán năm và tăng cường kiểm tra dữ liệu kế toán, nhằm nâng cao tính minh bạch và ổn định tài chính.",
+      "tag": "Việt Nam / NHNN / Chính sách",
+      "source": "Tạp chí Tài chính Doanh nghiệp",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMWREWjNpYWpXQjBYMTRFQUVSVERVTm1fR0NYak5fMk1FZkk1MWNEQmVQR1R5RmdvUkNhMGN1MHotdDBINTlkS3lqTjAwQ21rLTVieTJOb19Vb2wzU3JvLXVvSGxMZ0pGQnRGT3JhdEM0X00waTlNR1dISldabzRxeWY1Sl9ONWFWazQ2czhkeXo3MWRxQkJ3b3NBR3R0d3NvT1BubFB1UnVCVHBnYU54dENwb1BSWndMMHhRRkZwbmdseFFxandXa29WWlk4SXN0WHJJ?oc=5",
+      "published_at": "Sun, 13 Dec 2026 02:40:00 GMT",
+      "section": "vietnam",
+      "sections": [
+        "vietnam"
+      ],
+      "first_seen_at": "2026-12-13T12:19:19+07:00",
+      "edited": true
+    },
+    {
+      "id": "af0dc37c2f2aebacd4fc",
+      "title": "Giá bạc 1 chỉ hôm nay 13/12/2026: 1 chỉ, 1 cây, 1 lượng bao nhiêu tiền? - Báo Lâm Đồng",
+      "title_vi": "Giá bạc 1 chỉ hôm nay 13/12/2026: 1 chỉ, 1 cây, 1 lượng bao nhiêu tiền?",
+      "summary": "Bài viết giải thích giá của một chỉ, một cây và một lượng bạc vào ngày 13/12/2026. Cung cấp mức giá hiện tại cho từng đơn vị.",
+      "tag": "Giá bạc",
+      "source": "Báo Lâm Đồng",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9ESEpBMzBzRHVxakVWYlFBckdtX1dMR050cmNRajU1dGE0US1qd0pPUllKUDlFZ1pIX0Q3TGxmZXNpeHRacW9ObXNJTQ?oc=5",
+      "published_at": "Sun, 13 Dec 2026 02:38:00 GMT",
+      "section": "silver",
+      "sections": [
+        "silver"
+      ],
+      "first_seen_at": "2026-10-07T09:12:01+07:00",
+      "edited": true
+    },
+    {
+      "id": "cd86f6f3bacc69510f39",
+      "title": "Gold, silver prices today, 13 December: Check retail rates of 24K, 22K gold, 999 silver in Delhi, Mumbai and Kolkata - Livemint",
+      "title_vi": "",
+      "summary": "",
+      "tag": "",
+      "source": "Livemint",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQYVRxWXhocDJ0cnBJcnlpMUJCeDZ1SkJaOWhPUER5M08tcGkya3ZsUEJ4aE5tUDlCc1Z0Zlp2ajJxVzQ1emJwdDJXWE5jZkh3bXEzLWVDT3JWczNVZFhGVDRqYWF5SVNYd2tYZGM2cnBtX3RJcDR3WmN3WDViNzA4YlhpQ3ZiLVF2V2NLd1VrWkRSLVlqWXlrN1NQNXFXek84ZW9famUtV0V0ZkFLdm95ZHo1cHBaUWlDSmNZcENMQjhScG54eUExQ21JQU9jcWFwZXZVOWhUM0QzekRTZFNXdEFqVkJ2YzVmalRzek5nN1Q2ZFU?oc=5",
+      "published_at": "Sun, 13 Dec 2026 02:35:43 GMT",
+      "section": "silver",
+      "sections": [
+        "silver"
+      ],
+      "first_seen_at": "2026-12-13T12:19:19+07:00",
+      "edited": false
+    },
+    {
+      "id": "d600c06f2e5950edcf34",
+      "title": "Canada và Ấn Độ xóa bỏ hơn 95% thuế quan song phương - Báo Công Luận",
+      "title_vi": "",
+      "summary": "",
+      "tag": "",
+      "source": "Báo Công Luận",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYlF6RWxEdWp1elVXcENlT1d3QWUtYkFBQnU5TXBCUGhjRHdxNGQ0SlpWcXFjUGFJSF9EVVhpd2JqLVl0V0NNR3JKMzdSRzEzMVNNSEZQZnV3NDNyRlhIZThJdlB0MElxdVZ0bUZZM2dmUEUweTVCRW9naE9jakIyOXVZOXFlRzc1Ql81aHJiNGk?oc=5",
+      "published_at": "Sun, 13 Dec 2026 02:33:25 GMT",
+      "section": "trade_policy",
+      "sections": [
+        "trade_policy"
+      ],
+      "first_seen_at": "2026-12-13T12:19:19+07:00",
+      "edited": false
+    },
+    {
+      "id": "a072813d04f24554da2a",
+      "title": "Cập nhật 09:03 sáng 13/12/2026: Giá vàng đồng loạt đi ngang, SJC mua 132 triệu, bán 136 triệu đồng - Báo Lâm Đồng",
+      "title_vi": "",
+      "summary": "",
+      "tag": "",
+      "source": "Báo Lâm Đồng",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdXFYei1INWJLTk43LW9aOUp2Rzc3RlVJVWFMb3pJclJRNmlNNm4zRjVScDNBcHlua0RJcmo3REhIUFd6cF9oc19JYlVzcnZNVUJPUldjUzN1TWV1YVZOUVl1YXVNaGs2REE1MjI3dEFEaTluUjF0QUo0M2FLMEdJSzVyODVTUm9qdG5aN1hER2RBdkRCODRYaEpmTGVSRnNLMmF3aHpiWWlXX1otVHlWV2NadlB1WFNRU0R3Y1pqM2hDWGhx?oc=5",
+      "published_at": "Sun, 13 Dec 2026 02:00:56 GMT",
+      "section": "gold",
+      "sections": [
+        "gold"
+      ],
+      "first_seen_at": "2026-12-13T12:19:19+07:00",
+      "edited": false
+    },
+    {
+      "id": "f95d7e5f534bd195e35f",
+      "title": "Canada seals India trade deal after China outreach, as Trump tariff threat looms - South China Morning Post",
+      "title_vi": "",
+      "summary": "",
+      "tag": "",
+      "source": "South China Morning Post",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbjRkZUFoMGpma3F0TGdENFAzOXQzcHZ6WEkyVWpZZmprVGpnTl9PRWZRNDAxNmNvMEN5UFRoMEdFODlpV0k4UjdpbnBUOGFWSDNndUY5THF3d00tWXdDbHJIWFlyYVJZQ2lkbk5MOXE2bXFPRTBGenFEZGFkanhhaDJnMERLc2VOMHJHRFE5UXRRQW92dks4MUVURkp4TzdSTVNTaVBCWjlxZThDcU5zSDh5bVd4elUwZERFUm9TQ0VLUdIBwgFBVV95cUxONTVYSWlxRTQzQWNSZzZ4VTZJVS1tMEozYkRWNnBEQ1JPTnVLVHF2UmNiTmRyQk04eml5UWZyVGVsZWhSa1ZFOVl0V2dCbHVlN213SVBpaVU0QlFMSHpBWUg0NTBxQzRZRF9ISlpWcVZrSndaT1I1WG8zcFl5Q2hrX1JTTnBBVHNVelctaVA2eTFZc3R5ZnczVmFMLTRmLUN3Z3habTdTMk5lOXpiQzVqTUNTSjk0TXdPLS1OU1RjNkJZUQ?oc=5",
+      "published_at": "Sun, 13 Dec 2026 01:53:10 GMT",
+      "section": "trade_policy",
+      "sections": [
+        "trade_policy"
+      ],
+      "first_seen_at": "2026-12-13T12:19:19+07:00",
+      "edited": false
+    },
+    {
+      "id": "b7cc38295d71d2fe6228",
+      "title": "Huawei expects revenue above 1 trillion yuan, says Ascend AI chip shipments top one million - Crypto Briefing",
+      "title_vi": "",
+      "summary": "",
+      "tag": "",
+      "source": "Crypto Briefing",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBvYzNBXzBqaXlCQmRobC0xdERJSFB5cGZWVzZmbTQ3dVJpZy1ncndrVlhzUnBMc0JYM0pCckk0T3hWN3ZGaTZITUpGa2R3VjJWNjdQRDhUVzBiZEZ6R3RPVTJUYndOa3QwZDFFQ3BaNy1ERFRNaDJYSFpuVDE?oc=5",
+      "published_at": "Sun, 13 Dec 2026 01:35:16 GMT",
+      "section": "ai",
+      "sections": [
+        "ai"
+      ],
+      "first_seen_at": "2026-12-13T12:19:19+07:00",
+      "edited": false
+    },
+    {
+      "id": "1b9cc9756aae21398f73",
+      "title": "Giá khí đốt châu Âu lao dốc khi nhập khẩu LNG cao kỷ lục - petrotimes.vn",
+      "title_vi": "",
+      "summary": "",
+      "tag": "",
+      "source": "petrotimes.vn",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTVg2cE8teWJoejVNQ2stNnNPNGl5am1UWFJETWhyd2JFVnBDcHZYS1l2WXRpUDR0cVRIX0paLWVsUExwVWJiZ1lpam9ydWVtcDhaakdmTnNvNjAtMlp6ckNZc3JNV3AzVXoxYWxBeF8yaEtBTVNFUmczdUQtSTljYl9FenNqUFVWS2t4T0dYSFY5bUd1Z0VQdDF3Tm93aFdiWEcwQXRYSXkxUQ?oc=5",
+      "published_at": "Sun, 13 Dec 2026 01:30:45 GMT",
+      "section": "energy",
+      "sections": [
+        "energy"
+      ],
+      "first_seen_at": "2026-12-13T12:19:19+07:00",
+      "edited": false
+    },
+    {
+      "id": "18f8745e42d3d47ed450",
+      "title": "Giá bạc hôm nay 13/12/2026: Giá bạc thế giới phục hồi, Phú Quý bất ngờ giảm giá - Tạp chí Doanh nghiệp và Hội nhập",
+      "title_vi": "",
+      "summary": "",
+      "tag": "",
+      "source": "Tạp chí Doanh nghiệp và Hội nhập",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMTFEX2JVUF85cXBZUDlTVHVYZkJEOUdGcWVaWmZsN2VXOW9rT3AtdVl3dmJ2WE55MlZlMWU2M05UeFJmdW92VVR0YW40a1dYUHh6NjNtSnJsdkdEdlpxd2tiVGZDb2szcXhjTHBOamd3RHhESkhSVXY1VlR5SU55QnpyWE5FcU5hcEZUam9SaHJHN3d3eWJQR1lYX3dKYmRXdTJtMU04LVNwRVlLeHNWcDlQQWw0OG9F?oc=5",
+      "published_at": "Sun, 13 Dec 2026 01:30:04 GMT",
+      "section": "silver",
+      "sections": [
+        "silver"
+      ],
+      "first_seen_at": "2026-12-13T12:19:19+07:00",
+      "edited": false
+    },
+    {
+      "id": "61d1a34f77645579dc26",
+      "title": "Warehousing prices hit COVID-era highs as capacity shrinks - FreightWaves",
+      "title_vi": "",
+      "summary": "",
+      "tag": "",
+      "source": "FreightWaves",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbTR1NUlpa2NubnJLTjY1M0JEaHdldjJNUXU4ZmMyWDhBWk9EUGhpNjFoc2h3SmZZdlhlX0YtNWlfMXhrVkhiWkM0Zm1QUGpUMlUwdml0OTl3RXZCM1Z5QWM1ck9QVHd4V21Pa3JDMnl0VlR5VGtLbDA4WVVjR1FOQkpXTkF3UVRSRDU5S3YxQjgyWDdfd0VJ?oc=5",
+      "published_at": "Sun, 13 Dec 2026 01:30:00 GMT",
+      "section": "logistics",
+      "sections": [
+        "logistics"
+      ],
+      "first_seen_at": "2026-12-13T12:19:19+07:00",
+      "edited": false
+    },
+    {
+      "id": "2eec2c012c915ad914e4",
+      "title": "Chứng khoán tuần qua: VN-Index đi ngang vùng 1.660 điểm, khối ngoại bán ròng chọn lọc - Vietnam.vn",
+      "title_vi": "",
+      "summary": "",
+      "tag": "",
+      "source": "Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMzJHQ3ZNMXNpcWxKN05vYlVpRVdVRE9WZWZWZWRZd0l1SUhOUnpObG9QU1JfMlY0U1l1ZnZ2NnVNSzhqMHNRSHowY2JFN0xyYVZzR05uN2ZaQjhTTGpWZEVfM1lma3FnbmRUeG5MWnR0dmZWd05PNzJDMVBReWdEd3BONFdmTjZZV1lDWlV5YXVJMGZ6SFdJY056dndDNGFNc2ZlZ3RWV3N5Zw?oc=5",
+      "published_at": "Sun, 13 Dec 2026 01:24:34 GMT",
+      "section": "stocks",
+      "sections": [
+        "stocks",
+        "vietnam"
+      ],
+      "first_seen_at": "2026-12-13T12:19:19+07:00",
+      "edited": false
+    },
+    {
+      "id": "2ebe777274578a03c699",
+      "title": "Liên kết với VNeID - thêm dư địa phát triển ngân hàng số - Vietnam.vn",
+      "title_vi": "",
+      "summary": "",
+      "tag": "",
+      "source": "Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPM3QwTFBnWDgtYVZydU9KYVBGeGhHMjgyYnA2ZWtaNzNHeVFuaHRwald3RUc0LTEtdmFCVU13NzdjUTJ5cXE2c183Uy1oRFZ3SjZfbDFEYWo5ajlDWjFZZTZLWkU5anJ0M01tYVJoUzZZOVEteTR6cDQzel93YUt2WHh1OA?oc=5",
+      "published_at": "Sun, 13 Dec 2026 01:18:45 GMT",
+      "section": "fintech_vn",
+      "sections": [
+        "fintech_vn"
+      ],
+      "first_seen_at": "2026-12-13T12:19:19+07:00",
+      "edited": false
+    },
+    {
+      "id": "a767b0dbef2a4836d42d",
+      "title": "Canada clinches India trade deal with farm tariff concessions, investment pledges - Reuters",
+      "title_vi": "",
+      "summary": "",
+      "tag": "",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdVhaWl9oQkpiVzB5VUJlUGtkRzktaV9DdXFYNm5jNXVhX3MtQk5JdXc2Z2ZsblBNaC1nbS0yVFM2Wm5RQUdsLTZXTnFxWktLbWNwRzBDaWxSMEdLZGJ6TlRzek16ald3Q3R1X1lMSjNuVDF1V0VTUGpILVBkcEVrdVZRWmlyT0MzcFY5Q2pOODd6cDN4YThYRHRQQjdsR0gxNTNtbjNCeUlwSTg?oc=5",
+      "published_at": "Sun, 13 Dec 2026 01:17:25 GMT",
+      "section": "trade_policy",
+      "sections": [
+        "trade_policy"
+      ],
+      "first_seen_at": "2026-12-13T12:19:19+07:00",
+      "edited": false
+    },
+    {
+      "id": "d11c786298aed854a0b1",
+      "title": "Giá bạc hôm nay 13/12 trong nước: Phú Quý bán ra 1,602 triệu đồng/lượng - Thế giới tiếp thị",
+      "title_vi": "",
+      "summary": "",
+      "tag": "",
+      "source": "Thế giới tiếp thị",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOSzFGaW9QcmxMdFFVZERhdUtJV0xFZUpIR1k3am5IQkdVdmV1RTc2MzRaZ2M2M0hobkF1Z1I3UmRwaTVBNTNNQVliQzdlNDByTGJ4eTFUQ1diZ2wxQUNVdm1pY3hqeG5OTHBvWDNyY2lxZEFtSTc3UllvcElPbjN4Qlo4VmpvT0c0WUNGRFdzNUhyUE5EVTYxeC1Cbnlqc1BjTVZhaTdmNkZBUGpaNXYxbUVwTm1jOFlyS2xwOWhoRnpMbUxtNnBLU29TR25HMUVDaU5DTm1XbTEyVzBEcnc?oc=5",
+      "published_at": "Sun, 13 Dec 2026 01:12:00 GMT",
+      "section": "silver",
+      "sections": [
+        "silver"
+      ],
+      "first_seen_at": "2026-12-13T12:19:19+07:00",
+      "edited": false
+    },
+    {
+      "id": "0928ad6cb3e7ac7d1d49",
+      "title": "Giá vàng sáng 13/12: SJC lấy lại mốc 136 triệu đồng, khép tuần giảm 2 triệu đồng/lượng - Báo Công Lý",
+      "title_vi": "Giá vàng sáng 13/12: SJC lấy lại mốc 136 triệu đồng, khép tuần giảm 2 triệu đồng/lượng",
+      "summary": "Báo cáo giá vàng sáng ngày 13/12 cho biết SJC đạt 136 triệu đồng, giảm 2 triệu so với tuần trước. Thông tin chi tiết về xu hướng giảm được nêu.",
+      "tag": "Giá vàng",
+      "source": "Báo Công Lý",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMjZ4Z0dzckdoQmI2YVZoM3M3RVdjemlHZlRLb3dLOFAzcDFuR3N2alRKcV9lY3lucXhaV2VyQlBZRi10WkxCRExFX1owcFB0ZTNiMEVOWnZNZENUdTVNbFlvcnN4ZzFYT3VraWcwanQ2ZHRJV2ppYUZIMEtCcll6Vk1KTDBwajBJRWR3WE9UWDlLdUlRS2pqZ0RscHQxNnQyNDhNSl9mdTZDcUFna1AxZjBXWnFrdWFZ?oc=5",
+      "published_at": "Sun, 13 Dec 2026 01:10:27 GMT",
+      "section": "gold",
+      "sections": [
+        "gold"
+      ],
+      "first_seen_at": "2026-12-13T12:19:19+07:00",
+      "edited": true
+    },
+    {
+      "id": "610e5dc1ddf14d515909",
+      "title": "What Is Broadcom (AVGO) Really Building With Its New AI Chip Partnership? - Yahoo Finance",
+      "title_vi": "Broadcom (AVGO) thực sự đang xây dựng gì với quan hệ đối tác chip AI mới? - Yahoo Finance",
+      "summary": "Bài viết phân tích chiến lược của Broadcom trong việc hợp tác phát triển chip AI mới, nhằm mở rộng thị phần và đáp ứng nhu cầu tính toán cao.",
+      "tag": "Trí tuệ nhân tạo / Chip AI",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVjhQTjkyTk9xSERoMklwTXJhem9ERnRPYVgwQjlkalZ0cHR2YTZhS1N0VEFTUVFXUk90WVIwSjAyeVlxQk9iaHJUUE5kQTd2V2ZrQ2xtTmhRUWo5TDVtd3lBcFJvVlVQSkp4ZGFMWGhVS3ZpMzZyeWdBZ3RiaG9aVW1ZMHRqMjJQRHJKcWFhZmdoUEdFXzRXbllVZ0E?oc=5",
+      "published_at": "Sun, 13 Dec 2026 01:10:00 GMT",
+      "section": "ai",
+      "sections": [
+        "ai"
+      ],
+      "first_seen_at": "2026-12-13T12:19:19+07:00",
+      "edited": true
+    },
+    {
+      "id": "e79eb8383a49ea4f1b43",
+      "title": "Nhìn lại tuần giao dịch sóng gió của giá vàng - Laodong.vn",
+      "title_vi": "Nhìn lại tuần giao dịch sóng gió của giá vàng",
+      "summary": "Bài viết tổng hợp diễn biến giá vàng trong tuần qua, nêu bật những biến động mạnh và các yếu tố ảnh hưởng. Nhận định về xu hướng sắp tới được đưa ra.",
+      "tag": "Giá vàng",
+      "source": "Laodong.vn",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPY0lyOWJEbWU0aEdBTmhBQVBETVIzYUlYOU0ya1M3MG9QUS05UUdOOG8tQmlmeEpXcnBkTkEzN0RGbFVqQk5weDFaalBLVm9uMmFXY0lYNTYyeUdLa2QtQ0NvNy1WNzJ3Nkc4bmQ2cmZyUlRVanRVWV96c3ZCekViTWVGc2JJTF9INUNVTG9nalYyMERqcUE?oc=5",
+      "published_at": "Sun, 13 Dec 2026 00:56:16 GMT",
+      "section": "gold",
+      "sections": [
+        "gold"
+      ],
+      "first_seen_at": "2026-12-13T12:19:19+07:00",
+      "edited": true
+    },
+    {
+      "id": "8b3839eec95bd8dfbccc",
+      "title": "British Columbia’s LNG moment is taking shape - Enbridge Inc.",
+      "title_vi": "",
+      "summary": "",
+      "tag": "",
+      "source": "Enbridge Inc.",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbVBqUTVrZC1raVRkb3kxdC1aWko1WkNZQ3NORDBrUzh0bW5uVEQ0SURyNlpQRlVFUUZyRnFPelU4NzBNNjhSWl9iSmM1OG5xQmtRcThWNHpGME5yakdfLWNCX3NBdWQ0ZEU4WFlLTENYcDJybnNRUjRSYl9VcXhuYUhLYzI3ZmdtT1RhMDlKaDVxOFl5bzNQOUxHSm9aTkY3a1c0aHJHVnB6MFpiV2c0clJ4RV9LUlV3Y293?oc=5",
+      "published_at": "Sun, 13 Dec 2026 00:53:01 GMT",
+      "section": "energy",
+      "sections": [
+        "energy"
+      ],
+      "first_seen_at": "2026-12-13T06:36:02+07:00",
+      "edited": false
+    },
+    {
+      "id": "a90e7b7ec00f010f9a1f",
+      "title": "America's AI advantage relies on hard power, not better tech - The Korea Times",
+      "title_vi": "",
+      "summary": "",
+      "tag": "",
+      "source": "The Korea Times",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZ2ZUSGY4RkhvYW5Lb0VqSEI0ZzVYejFoUlRSRHNINUlIdDNxcWJUekRGRlBWYjFZbkw4OEtLV2hCRDAxY2RJQ2d2OFBRMGhzdnJTQzVvVjk1eEQ0SGlOdk1YLVd0NFNtQkt0X013ZWdKOFl6YmpwOEdtS3FjZk42bkwzNURFdjRHajgwRFA4TUtnTDBWc0dTZTNZTzNtVnc3WXJsN01PbDVsTjE30gGsAUFVX3lxTE1nZlRIZjhGSG9hbktvRWpIQjRnNVh6MWhSVFJEc0g1SUh0M3FxYlR6REZGUFZiMVluTDg4S0tXaEJEMDFjZElDZ3Y4UFEwaHN2clNDNW9WOTV4RDRIaU52TVgtV3Q0U21CS3RfTXdlZ0o4WXpianA4R21LcWNmTjZuTDM1REV2NEdqODBEUDhNS2dMMFZzR1NlM1lPM21WdzdZcmw3TU9sNWxOMTc?oc=5",
+      "published_at": "Sun, 13 Dec 2026 00:50:03 GMT",
+      "section": "ai",
+      "sections": [
+        "ai"
+      ],
+      "first_seen_at": "2026-12-13T12:19:19+07:00",
+      "edited": false
+    },
+    {
+      "id": "1ff7617281037b591fa2",
+      "title": "US-China AI safety talks stall amid new chip export curbs - AI Weekly",
+      "title_vi": "",
+      "summary": "",
+      "tag": "",
+      "source": "AI Weekly",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeG1teU1La1QtYWVDRF9Jb3VlRV9samlrQTYyNlZta1loR2ZOdEdudC1uaUhVa2J1VEN1aGpicVJiUVVGM085bVZNRG1HR1RzaWZtWWpqTU1Sb214OG9IT3FaLUV3SnhGSzZNOFk1d0VZaDdkbEdjVnFlTUJ0cjlNM01WdVlFNGxkbkhwNA?oc=5",
+      "published_at": "Sun, 13 Dec 2026 00:29:59 GMT",
+      "section": "ai",
+      "sections": [
+        "ai"
+      ],
+      "first_seen_at": "2026-12-13T12:19:19+07:00",
+      "edited": false
+    },
+    {
+      "id": "9d8df5b1a20dd15056df",
+      "title": "Giá vàng hôm nay 13/12: Vàng thế giới thấp hơn vàng miếng SJC 17,9 triệu đồng/lượng - VIETTIMES",
+      "title_vi": "",
+      "summary": "",
+      "tag": "",
+      "source": "VIETTIMES",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPY0Z3NlB4ZTU3RXZUVzY0V1ZkQzN5MFBucmpNdW8wSjBkQkZ3T25YY29Kc3BIU2hROXBmalBGcnRPYmxkTl9nVFRxcF80TG1ESVhvVjV2VnlDZkxWZkhsejBKMlFRc244QkZfYklheGtCWWZHOWphQlV0Ry1mV2NKRTV1U05rOEROWWJJUGsydktOTmkxNGVkRVozRzdreXlQc3RKem1uMXpQTEpDdU41SnhFVktNTzA?oc=5",
+      "published_at": "Sun, 13 Dec 2026 00:21:57 GMT",
+      "section": "gold",
+      "sections": [
+        "gold"
+      ],
+      "first_seen_at": "2026-12-13T12:19:19+07:00",
+      "edited": false
+    },
+    {
+      "id": "52d3a3b529fbcca8bdb1",
+      "title": "kèo chấp hiệp phụ trận chung kết hôm nay - HueNgayNay",
+      "title_vi": "",
+      "summary": "",
+      "tag": "",
+      "source": "HueNgayNay",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNzY3VDVHTTRFWnBZM191VWJSQWE2MGxzN3hnbEZkSVc0ZThJWm01Vk51YnBIVlpaRC1tNmdiTVVoNE02NDhBZkg5UXFZTnBNU2tDdFliaXJqWHVxUlRpVFYyRlYyMEUydFhFZUM2djNRbmpQUGtkSTA5OEN5MHFzbl9JRWViZw?oc=5",
+      "published_at": "Sun, 13 Dec 2026 00:17:04 GMT",
+      "section": "fintech_vn",
+      "sections": [
+        "fintech_vn"
+      ],
+      "first_seen_at": "2026-12-13T12:19:19+07:00",
+      "edited": false
+    },
+    {
+      "id": "334411a00e029d29b34d",
+      "title": "VN-Index đang ở giai đoạn nào? | 09/12/2026 - VTVgo",
+      "title_vi": "",
+      "summary": "",
+      "tag": "",
+      "source": "VTVgo",
+      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1UUnUtVVVLQWVMN3l5aEoxUm5qWFBZeHNrSEd2VW5ZMWx2WkVRbDRLam5UNWdqNkV6RUFnUGhZODU?oc=5",
+      "published_at": "Sun, 13 Dec 2026 00:00:00 GMT",
+      "section": "stocks",
+      "sections": [
+        "stocks"
+      ],
+      "first_seen_at": "2026-12-13T12:19:19+07:00",
+      "edited": false
+    },
+    {
+      "id": "e17bb897fec74b42a2ea",
+      "title": "Giá vàng hôm nay 13/12/2026: Vàng nhẫn PNJ tăng 2 triệu đồng/lượng - Báo Lào Cai điện tử",
+      "title_vi": "",
+      "summary": "",
+      "tag": "",
+      "source": "Báo Lào Cai điện tử",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRHhDajNDaVp6cGZZWlFkRXBVcjJjOXN0d0szWTA1R1R3ckEwV0NQd0UybmhvQi1GREJfTGNhaGxhZnlwUHpUMWdDNllhS2ZCM1BQclpRcHYzeGpBUnViRXVtRVVDai05cDkwRVVuNWtHT3BYNFBnSkR1Y1FBWVp3d1RKd09rYVBSUGp5Y2laWUUyX19EU0otWk41UG5lMXBk?oc=5",
+      "published_at": "Sat, 12 Dec 2026 23:44:28 GMT",
+      "section": "gold",
+      "sections": [
+        "gold"
+      ],
+      "first_seen_at": "2026-12-13T12:19:19+07:00",
+      "edited": false
+    },
+    {
       "id": "0030ca2f6ddcd1a50b3e",
       "title": "[Video] Tồn kho bất động sản tại thành phố Hồ Chí Minh đạt hơn 11,6 nghìn tỷ đồng - Báo Nhân Dân điện tử",
-      "title_vi": "[Video] Tồn kho bất động sản tại thành phố Hồ Chí Minh đạt hơn 11,6 nghìn tỷ đồng - Báo Nhân Dân điện tử",
-      "summary": "Tồn kho bất động sản ở TP.HCM đã vượt 11,6 nghìn tỷ đồng, theo Báo Nhân Dân điện tử.",
-      "tag": "Nhà ở",
+      "title_vi": "[Video] Tồn kho bất động sản tại thành phố Hồ Chí Minh đạt hơn 11,6 nghìn tỷ đồng",
+      "summary": "Báo cáo video cho biết tổng tồn kho bất động sản ở TP.HCM vượt 11,6 nghìn tỷ đồng. Thông tin này phản ánh quy mô thị trường hiện tại.",
+      "tag": "Hạ tầng",
       "source": "Báo Nhân Dân điện tử",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYjFOemh5dkM2UTZIZXFXb3BDM3ZRN25LdklFZ2JlWDhxQlZ5YUhOdWRMZENVdWl0UVdYZ3M5WWVtZFo4R1RyTWY0YmdUR1A4RzcwWWZWdnRybTVJdXhURGhwRUhhSnVQbkcxNm9IbTZnOWtnUEVERHZlQ252ZWtHdVFGb1dOX0p1b3QxUGJfMnI3Z01UclpZTDBFTmZULTZTQUUxRElra1ptejMxNk1jM09OV3U?oc=5",
       "published_at": "Sat, 12 Dec 2026 23:24:00 GMT",
@@ -55,8 +584,8 @@
       "id": "3fe754be691ff31fa5af",
       "title": "VN-Index tăng điểm nhưng dòng tiền vẫn chọn lọc, thị trường chờ lực dẫn dắt mới - thuonghieucongluan.com.vn",
       "title_vi": "VN-Index tăng điểm nhưng dòng tiền vẫn chọn lọc, thị trường chờ lực dẫn dắt mới - thuonghieucongluan.com.vn",
-      "summary": "VN-Index tăng nhẹ, nhưng dòng tiền vẫn còn chọn lọc, thị trường đang chờ lực dẫn dắt mới, theo thuonghieucongluan.com.vn.",
-      "tag": "VN-Index",
+      "summary": "VN-Index ghi tăng trong phiên giao dịch, tuy nhiên dòng tiền vẫn tập trung vào các cổ phiếu chất lượng, khiến thị trường chờ đợi lực kéo mới để duy trì đà tăng.",
+      "tag": "Việt Nam / Thị trường / VN-Index",
       "source": "thuonghieucongluan.com.vn",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZ3l0TGVGaUNkVjYzVnJpa1hSSmRpSGhrRXUzRkhtMmx2UjkyQzlPLVBUWV96a0d0Ykp4dVhoTjYyakhuMVp2UjR4aGFBM0pBSVBDOFNFNG1VaG5QZVk5ZWRYdGhuX0Zrd1V5YWpsN1JTNzRJSWwySG13cUx0Q1ROb1RCTUZjYngta1I4NGdMV2pLLWFLNWdGbkdSbUVaUVNXZ0VoQWhwWlVYSW9yMXJMM0FzMGRNcTdIZmUzVVNTMWhqZXc?oc=5",
       "published_at": "Sat, 12 Dec 2026 23:14:00 GMT",
@@ -133,6 +662,22 @@
       "edited": false
     },
     {
+      "id": "6dc0c24c5268b213ede2",
+      "title": "Giá bạc ngày 13/12/2026: Quay đầu giảm và đối mặt nhiều thách thức - Việt Báo",
+      "title_vi": "",
+      "summary": "",
+      "tag": "",
+      "source": "Việt Báo",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTE10UlhQOW90UGlsY3J3dURWVXltLW9iMGlZdlhlOEtfTVg1WFJGUVM4SktzNmxFeHBKcVc3UmNIelc1UHdUb2pEZDhhd2FhV1BRb0tjQXJXWHNfZmZxVFRXWHJib2kwdW5BRF85UnVHZm5IZFFqRk4wQVRMc2loSHpjU3V5Wm5uT2k4bUQySFpHWnhWN0NaVWR3?oc=5",
+      "published_at": "Sat, 12 Dec 2026 22:39:30 GMT",
+      "section": "silver",
+      "sections": [
+        "silver"
+      ],
+      "first_seen_at": "2026-12-13T12:19:19+07:00",
+      "edited": false
+    },
+    {
       "id": "326e459a6a84c4b55384",
       "title": "Giá vàng hôm nay 13/12 mới nhất: Vàng SJC và vàng 9999 vừa thoát đáy, lực bán tháo vẫn tiếp diễn - Techz.vn",
       "title_vi": "",
@@ -197,6 +742,22 @@
       "edited": false
     },
     {
+      "id": "5c1d7708447d5558d7c8",
+      "title": "6% Undervalued? Lattice Semiconductor (LSCC) After Post Quantum Cryptography Buzz - Yahoo Finance",
+      "title_vi": "",
+      "summary": "",
+      "tag": "",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeEtjbEttNGppSG9UZ3lGNzhQd1lSWldYWEFYeG5aV0s0aV9USHdMWGIwVFJWblh6aFZQUUlHXzd3UjZLejd0TG5SYS1pazkwM3pDRVZIMHg3SUhqMWNIMTFoTEhJT3FmX2YtdkpBT2ZWdVNOaENINkIwV2FUZTdtekJRQ1lRRnEwV1k5UG1hVVduelFLejVfeDcwbEx0NVhiQS1LaldJMnI?oc=5",
+      "published_at": "Sat, 12 Dec 2026 22:12:05 GMT",
+      "section": "semiconductor",
+      "sections": [
+        "semiconductor"
+      ],
+      "first_seen_at": "2026-12-13T12:19:19+07:00",
+      "edited": false
+    },
+    {
       "id": "518095a04d5e69d639bc",
       "title": "Chốt giá vàng hôm nay 12/12/2026: SJC 9999 nhẫn trơn BTMC DOJI Phú Quý thứ Bảy - Vietnam.vn",
       "title_vi": "",
@@ -226,6 +787,22 @@
         "semiconductor"
       ],
       "first_seen_at": "2026-12-13T06:36:02+07:00",
+      "edited": false
+    },
+    {
+      "id": "10dfcab26fd6abb412c1",
+      "title": "Các ngân hàng và công ty fintech đang mua lại lẫn nhau: Ai là bên hưởng lợi nhiều nhất? - Evotek JSC",
+      "title_vi": "",
+      "summary": "",
+      "tag": "",
+      "source": "Evotek JSC",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbmNIZzJqbEsxV2dBekwyLWdlX045eEZaR1I3SnNkTWlLUkpaMWlyWWR0eXhMOTM2TkZ6Szc0aVVqR2NncVdHQ2ZXSzJzemV0eVdteV9tTzhVaTJpQUJqckV0UGtMcGo1SGhaMW0tMnFfR3VaVDJZZnFYQnJ1ckx4ZUx1Q0wyb0lnYWNSb19lR3NHYWJSTWFraklfR25OLWR5LXZYdDFScw?oc=5",
+      "published_at": "Sat, 12 Dec 2026 21:07:21 GMT",
+      "section": "fintech_vn",
+      "sections": [
+        "fintech_vn"
+      ],
+      "first_seen_at": "2026-12-13T12:19:19+07:00",
       "edited": false
     },
     {
@@ -309,6 +886,22 @@
       "edited": false
     },
     {
+      "id": "2a63341395eea97fd814",
+      "title": "Trump's tariff war fuels Canada’s reset with India - Politico",
+      "title_vi": "",
+      "summary": "",
+      "tag": "",
+      "source": "Politico",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOemw1TW9uaUd5alp2eHdFdXJ1U2J4REMwd1hSbFdCVDBIQXhpOWg1N1hLZ3E2N0ZDTnJwNGpGVHhRek0wYmFkWk1RTnhWM2xKakEzZXJLal9CVzRzR04zT3VqUnJnTmJyRks5NlpfQlZ4T2pSZUVLWFNodkFrMGVCaXl3ZXJIbFI2N2QtSFNpM3BYZw?oc=5",
+      "published_at": "Sat, 12 Dec 2026 19:00:00 GMT",
+      "section": "trade_policy",
+      "sections": [
+        "trade_policy"
+      ],
+      "first_seen_at": "2026-12-13T12:19:19+07:00",
+      "edited": false
+    },
+    {
       "id": "a6dbe8f4d7bb4d65090d",
       "title": "Not Nvidia. Not Micron. The AI Chip Stock I'm Buying on the Dip Heading Into 2027. - Yahoo Finance",
       "title_vi": "",
@@ -323,6 +916,22 @@
       ],
       "first_seen_at": "2026-12-13T06:36:02+07:00",
       "edited": false
+    },
+    {
+      "id": "b434a992730bce072460",
+      "title": "Not Nvidia. Not Micron. The AI Chip Stock I'm Buying on the Dip Heading Into 2027. - Nasdaq",
+      "title_vi": "Không phải Nvidia, không phải Micron: Cổ phiếu chip AI tôi mua khi giá giảm, hướng tới 2027 - Nasdaq",
+      "summary": "Nhà đầu tư chia sẻ lựa chọn mua cổ phiếu của một công ty chip AI không phải Nvidia hay Micron khi giá giảm, dự đoán tiềm năng tăng trưởng đến năm 2027.",
+      "tag": "Trí tuệ nhân tạo / Chip AI",
+      "source": "Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTWpibXQ0bWlYQ3ZIWjhhNG81Y3g4eC1aWnU3NmFqOUJSN2dnaVg1MjZ1Vzh0Y2JVSWJaRFpwemdRWXd5RXV4dEZEZUtRUURHQWgyVktLMjZadFQtUkJxUGpHcmZzZlV0QmxOQ0pvSExnOWZWYTU0YlYweGxkTFNNRU9GTXRxWkp0TVFDd1hES2N3aFViODAybkZ3?oc=5",
+      "published_at": "Sat, 12 Dec 2026 18:59:00 GMT",
+      "section": "ai",
+      "sections": [
+        "ai"
+      ],
+      "first_seen_at": "2026-12-13T12:19:19+07:00",
+      "edited": true
     },
     {
       "id": "361407a0e8767bc21f79",
@@ -341,19 +950,19 @@
       "edited": true
     },
     {
-      "id": "8b3839eec95bd8dfbccc",
-      "title": "British Columbia’s LNG moment is taking shape - Enbridge Inc.",
+      "id": "013974176665136f12ae",
+      "title": "Tin tức sáng 13-12: Nhà nước có cơ chế bù đắp chi phí hợp lý khi giá điện chưa kịp điều chỉnh - Báo Tuổi Trẻ",
       "title_vi": "",
       "summary": "",
       "tag": "",
-      "source": "Enbridge Inc.",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbVBqUTVrZC1raVRkb3kxdC1aWko1WkNZQ3NORDBrUzh0bW5uVEQ0SURyNlpQRlVFUUZyRnFPelU4NzBNNjhSWl9iSmM1OG5xQmtRcThWNHpGME5yakdfLWNCX3NBdWQ0ZEU4WFlLTENYcDJybnNRUjRSYl9VcXhuYUhLYzI3ZmdtT1RhMDlKaDVxOFl5bzNQOUxHSm9aTkY3a1c0aHJHVnB6MFpiV2c0clJ4RV9LUlV3Y293?oc=5",
-      "published_at": "Sat, 12 Dec 2026 18:53:00 GMT",
+      "source": "Báo Tuổi Trẻ",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNMWFoaXN4aU9xVXotbEZ3QTBMNm9CWWxGamN3TTcxS2JBTDVqT3lPTUg2UHdGNDdfUDdGQmFVUlB0TG9ySlR6anBEdktaRWVtS1M4SE1xRU0ta2pmLW5ici0zdXMtVm5MWFdTWkVMcTBzOUxqM0VhcXQ4cFE1NWlKZi1zRFl3MWVhcDRGcXU4SkFPTmtQWm1zc3RYbmhwRE5zb2J6SURKUUdoVXZyZU1NVHo3ay04QzlicEYzTkk5MWxWdzBtZFpVc1pQeDI2ZUU?oc=5",
+      "published_at": "Sat, 12 Dec 2026 17:59:00 GMT",
       "section": "energy",
       "sections": [
         "energy"
       ],
-      "first_seen_at": "2026-12-13T06:36:02+07:00",
+      "first_seen_at": "2026-12-13T12:19:19+07:00",
       "edited": false
     },
     {
@@ -485,10 +1094,26 @@
       "edited": false
     },
     {
+      "id": "c2083bf10457d53f7a4c",
+      "title": "NHNN bổ nhiệm ông Chu Khánh Lân làm Phó Vụ trưởng Vụ Chính sách tiền tệ - Tạp chí Doanh nghiệp & Kinh tế xanh",
+      "title_vi": "",
+      "summary": "",
+      "tag": "",
+      "source": "Tạp chí Doanh nghiệp & Kinh tế xanh",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNT3RqdU5zSEs1SmtFb0R6ZGZGZlBTZnA3R2k5R3Z0WVZmZjdPZEFlbUJyWHpqOGpJSHhZbWN4Y2YxdldOWUEyTHRLTmxobmJqUVJyZG1XQ3VHNFZxcllwQ1pVbTZIT20ybnhuQVZKSzFWVk5NLUVLTmdSZGttR2t6eUpuaE5ldWdkamZ0Uy1JSGJLeEQ1YXMzMFZvTGJ4UG5zUGxjNjRUNkFfNl9HdFhYb2xlUlJlTnh6TTB0T19pRUhkWW5CQ1ZUdnBB?oc=5",
+      "published_at": "Sat, 12 Dec 2026 14:38:41 GMT",
+      "section": "vietnam",
+      "sections": [
+        "vietnam"
+      ],
+      "first_seen_at": "2026-12-13T12:19:19+07:00",
+      "edited": false
+    },
+    {
       "id": "cd436dd18f6cd657a156",
       "title": "Forensic Analysis Reveals Chip Origins of Open-Weight AI Models - IEEE Spectrum",
-      "title_vi": "Phân tích pháp y tiết lộ nguồn gốc chip của các mô hình AI Open-Weight",
-      "summary": "Một nghiên cứu phân tích pháp y đã phát hiện nguồn gốc của các chip được sử dụng trong các mô hình AI Open-Weight. Kết quả cung cấp cái nhìn sâu hơn về cấu trúc phần cứng của AI.",
+      "title_vi": "Phân tích pháp y tiết lộ nguồn gốc chip của các mô hình AI mở - IEEE Spectrum",
+      "summary": "Nghiên cứu pháp y khám phá nguồn gốc các chip được sử dụng trong các mô hình AI mở, cung cấp thông tin quan trọng về chuỗi cung ứng công nghệ.",
       "tag": "Trí tuệ nhân tạo / Chip AI",
       "source": "IEEE Spectrum",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAwcDB6bm5iRTU4U0l1Y09tdF9vd2JtdGIzZ254NDkxdkJKOWxuRnNCSUd5S2xFeXR3ODZ1RU9HdnZJVnZQaU1hRTJHOVItc3VCMjJBeXJ1eHJ2Mzd2bjVEaXRDQzJ1cDRf?oc=5",
@@ -499,6 +1124,39 @@
       ],
       "first_seen_at": "2026-12-13T06:36:02+07:00",
       "edited": true
+    },
+    {
+      "id": "44f7ab82767a07cb2b8b",
+      "title": "Tuần 07-11/12: VIC giữ điểm cho VN-Index, KSF kéo HNX-Index - Vietstock",
+      "title_vi": "",
+      "summary": "",
+      "tag": "",
+      "source": "Vietstock",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYVdxSjBUTEl0b3V5RTAtcVRrZThkLTczdWZBSkhTLVVoblRyNUl4UjdiZGpjcDRHR3NpQUlzdHZnTEtxSWtmUVdFS1lXakgzOVllcWxpVTlUU0x3UkY0OWdZcjZyRGJEVl9wNWNxMkFXQlRfX2NtUEpMQVgxaVJWUlpIaFdsWlRPYnE1d29RUFdJUkMtZW1DTnM5Tmg4R3RMS0RZ?oc=5",
+      "published_at": "Sat, 12 Dec 2026 14:02:00 GMT",
+      "section": "stocks",
+      "sections": [
+        "stocks",
+        "vietnam"
+      ],
+      "first_seen_at": "2026-12-13T12:19:19+07:00",
+      "edited": false
+    },
+    {
+      "id": "e76a6ae2920b511012f7",
+      "title": "Should You Buy the iShares Semiconductor ETF After Its 38% Crash? The Answer Might Surprise You. - Nasdaq",
+      "title_vi": "",
+      "summary": "",
+      "tag": "",
+      "source": "Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYWRtSkhpS0FXYXU3Sm5rT3pFSm0yZkFUdEVhTGtrTmNlejQ4dEhaYThYVUFVeGVIM1RGbXBJSU9nRFhmSGt1LWt1UUI4dmFoMzREWkNkLXBxX3BnS1l1MmpwMW9HVkVTdWpJVTdDQ3MyMldnU2QzZmFKNFVPdkdVNEdnRnRHR3M1UmpoUGNESVFoY25oREZyLWJhZHVuOEYwNjA5UXNsdkRHak1obHcxR1M5d2M2eWJI?oc=5",
+      "published_at": "Sat, 12 Dec 2026 13:55:00 GMT",
+      "section": "semiconductor",
+      "sections": [
+        "semiconductor"
+      ],
+      "first_seen_at": "2026-12-13T12:19:19+07:00",
+      "edited": false
     },
     {
       "id": "4a8dd23a655dabd8c727",
@@ -711,6 +1369,22 @@
       "edited": false
     },
     {
+      "id": "ecd88aada83b86ed10cf",
+      "title": "The energy transition is an electrification story - Siemens",
+      "title_vi": "",
+      "summary": "",
+      "tag": "",
+      "source": "Siemens",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLU12eTF3WW9zeHhUSzA3d0N2M2FKcnE3VWJQT2RhSlhfcWxMamNiN0VJUnl5Ql9BeXZWTVY3dE94SzdOdTVueHBDeXVVNmktb2RsVElwb3h5VGZkUTFuN3NsWmxQTjFaMTdoT3cySE9RdWNJZTdGVUJ1NVMxamJOZ01haXFpQnVhWVVB?oc=5",
+      "published_at": "Sat, 12 Dec 2026 11:06:12 GMT",
+      "section": "energy",
+      "sections": [
+        "energy"
+      ],
+      "first_seen_at": "2026-12-13T12:19:19+07:00",
+      "edited": false
+    },
+    {
       "id": "8b3b1a5f703882b3b973",
       "title": "Đàm phán thuế quan với Mỹ: “Ngoại giao cây tre” liệu có phải bật lại Trung Quốc? - Luật Khoa tạp chí",
       "title_vi": "",
@@ -751,7 +1425,7 @@
       "source": "National Review",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdV9HMXlXOXdBUzdMeGNpR3RIQjFET29VVjhPeGRvdU84aWlDS042NDN6d0RXTkR2WF9mbHBLZV96M214b0c1NUpvRndkZ0ludlZhZktIVWEtcWc2UHFJSXl1Y3lUNHBGSmlRbC12WV95UmdYX25QU0tCN2ItLURlQjQyMnI0cGNKeHFIbkJKNDJWZ3hyU0hhZk9YSlY?oc=5",
       "published_at": "Sat, 12 Dec 2026 11:00:00 GMT",
-      "section": "trade_policy",
+      "section": "semiconductor",
       "sections": [
         "semiconductor",
         "trade_policy"
@@ -889,11 +1563,11 @@
     },
     {
       "id": "ba3e226cba6ab6d4cfda",
-      "title": "Charting the Global Economy: Fed Signals More Rate Hikes in 2027 - Bloomberg",
-      "title_vi": "Bản đồ Kinh tế Toàn cầu: Fed báo hiệu sẽ tăng lãi suất thêm vào năm 2027",
-      "summary": "Bản tin phân tích kinh tế toàn cầu cho biết Fed đã đưa ra tín hiệu sẽ thực hiện thêm các đợt tăng lãi suất trong năm 2027. Điều này cho thấy quan điểm thắt chặt chính sách tiền tệ tiếp tục.",
+      "title": "Charting the Global Economy: Fed Signals More Rate Hikes in 2027 - Bloomberg.com",
+      "title_vi": "Bản đồ kinh tế toàn cầu: Fed dự báo sẽ tăng lãi suất thêm vào năm 2027 - Bloomberg.com",
+      "summary": "Bloomberg đưa tin Fed dự kiến sẽ tiếp tục tăng lãi suất vào năm 2027, phản ánh lo ngại về tăng trưởng kinh tế và lạm phát. Dự báo này gợi ý một chu kỳ thắt chặt tiền tệ kéo dài.",
       "tag": "Vĩ mô / FED",
-      "source": "Bloomberg",
+      "source": "Bloomberg.com",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbVdKTzNZME4wZWxGeVBKREh0WnJTN2R2bzdHajNVREZyUjJLb0ZOMVVWSG5WMG5fU3ZxUE5LSEhnV3Y4MTFJQlFIRUs4b2c5Q3E3TnRfS1pfdnBrOEtxcU5CRWJDcjZTSnh5R0lTS0xMVnYydEZTRWp6QWM1S1FvanZXdHpodXR1Mk8xMU5NWkl0aUNrLW5ES2FCa0tTU0lQXzdaWm5lT182dEstZHQwMWJEQ0oxZkJRenM3VElYNXRDREN3?oc=5",
       "published_at": "Sat, 12 Dec 2026 10:00:00 GMT",
       "section": "macro",
@@ -1001,22 +1675,6 @@
       "edited": false
     },
     {
-      "id": "af0dc37c2f2aebacd4fc",
-      "title": "Giá bạc 1 chỉ hôm nay 12/12/2026: 1 chỉ, 1 cây, 1 lượng bao nhiêu tiền? - Báo Lâm Đồng",
-      "title_vi": "Giá bạc 1 chỉ hôm nay 12/12/2026: 1 chỉ, 1 cây, 1 lượng bao nhiêu tiền?",
-      "summary": "Bài viết giải thích giá hiện tại của bạc theo các đơn vị chỉ, cây và lượng vào ngày 12/12/2026. Thông tin chi tiết về mức giá được cung cấp.",
-      "tag": "Giá bạc",
-      "source": "Báo Lâm Đồng",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9ESEpBMzBzRHVxakVWYlFBckdtX1dMR050cmNRajU1dGE0US1qd0pPUllKUDlFZ1pIX0Q3TGxmZXNpeHRacW9ObXNJTQ?oc=5",
-      "published_at": "Sat, 12 Dec 2026 08:39:00 GMT",
-      "section": "silver",
-      "sections": [
-        "silver"
-      ],
-      "first_seen_at": "2026-10-07T09:12:01+07:00",
-      "edited": true
-    },
-    {
       "id": "e74ccad9ce17e22c3abe",
       "title": "NHNN thông báo kết luận thanh tra Công ty CP Thủy sản Minh Phú Hậu Giang - Báo Đời sống và Pháp luật",
       "title_vi": "NHNN thông báo kết luận thanh tra Công ty CP Thủy sản Minh Phú Hậu Giang - Báo Đời sống và Pháp luật",
@@ -1116,7 +1774,7 @@
       "id": "1802b82583b0673621bc",
       "title": "VN-Index phục hồi, thanh khoản trở lại nhưng dòng tiền chưa đồng thuận - Tạp chí Kinh tế - Tài chính Online",
       "title_vi": "VN-Index phục hồi, thanh khoản trở lại nhưng dòng tiền chưa đồng thuận",
-      "summary": "Bài viết nhận định VN-Index đã phục hồi và thanh khoản tăng trở lại, nhưng dòng tiền chưa đồng nhất. Các yếu tố hỗ trợ và rủi ro được phân tích.",
+      "summary": "Bài viết phân tích sự phục hồi của VN-Index và sự cải thiện thanh khoản, nhưng lưu ý dòng tiền chưa đồng nhất. Đánh giá triển vọng ngắn hạn của thị trường.",
       "tag": "VN-Index",
       "source": "Tạp chí Kinh tế - Tài chính Online",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYXQ2Y19HUFFTN1F2empVZGxsbF9lc25JSVB2VE90LXZwaXA2QWdXWXZ3dUZTWk5Fakd5VVh0TmV6bXNzS0RNSTR3Z1NOb080akExamFOdENYdUUySE9ENkxRdlRIVnc1THI4WS0zUXNxWmJkaVh5S1lab3puVmxFOVdJYmFkcnVoSHBmZmxUVHhsSHVqNEVQRWFKTzl0dVZlQmRCT0FIdHhBNnF3bGRfQjlfaw?oc=5",
@@ -1385,6 +2043,22 @@
         "energy"
       ],
       "first_seen_at": "2026-12-12T13:40:37+07:00",
+      "edited": false
+    },
+    {
+      "id": "9646048e7ccac645ade6",
+      "title": "Napas ra mắt dịch vụ thanh toán VietQRMe, mở rộng tiện ích thanh toán bằng mã QR - Laodong.vn",
+      "title_vi": "",
+      "summary": "",
+      "tag": "",
+      "source": "Laodong.vn",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPZGVZell0X0poREpKNTZYNFVsZHBLTmxlOV9Gb25JUHZnQ3QxU052Nkw5N3N1TWw1cHg2Z2ZUb3NZb1R2bWo1ei1rN01VUjM2TGh5TFJLcTdkLWllOHFvVl9acDBZd3JCUll0LXhkVERXUmZodERCRENzMDFZcXlvbmNKM0Jlcmw3a1BkWkVDcXVlZmxQSmFxR19pNDc0Z2oyU1p6Snd0UlY0SmdsRlp1LWJycFUwMEJaUDBxX2VyZEhaaWRnbHROaHNhbFVmZw?oc=5",
+      "published_at": "Sat, 12 Dec 2026 04:09:08 GMT",
+      "section": "fintech_vn",
+      "sections": [
+        "fintech_vn"
+      ],
+      "first_seen_at": "2026-12-13T12:19:19+07:00",
       "edited": false
     },
     {
@@ -1662,6 +2336,22 @@
       "edited": false
     },
     {
+      "id": "2161685f41a1393a1963",
+      "title": "Đưa dịch vụ tài chính số đến gần người dân - Báo Thanh Hóa",
+      "title_vi": "",
+      "summary": "",
+      "tag": "",
+      "source": "Báo Thanh Hóa",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcFQ4TzV2NnJSTGlCRWIyVmx0bWVqcnlPWXNqMmluRk9QM1NuM2ZtNDQ4X3QyWjRxNE9iUjhoa0N2Y29zTGI2N1BIZk40cllZOEFYTV9rV0otQU5DWWoyblU3dlFVNExiUzJwdTJkOEVBZGU2SmYxZ1ZzOWVmTkRTZFpR?oc=5",
+      "published_at": "Sat, 12 Dec 2026 01:45:00 GMT",
+      "section": "fintech_vn",
+      "sections": [
+        "fintech_vn"
+      ],
+      "first_seen_at": "2026-12-13T12:19:19+07:00",
+      "edited": false
+    },
+    {
       "id": "13e87e451aca7414a5e1",
       "title": "El Nino và bài toán phòng vệ rủi ro cho nông nghiệp và chuỗi cung ứng Việt Nam - Tạp chí Doanh nhân trẻ",
       "title_vi": "",
@@ -1777,9 +2467,9 @@
     {
       "id": "7b17ea6cec644725dd51",
       "title": "Why Raising Interest Rates Won’t Fix Geopolitical Inflation: UMD's Michael Faulkender on the November CPI Report | Newswise - Newswise",
-      "title_vi": "Tại sao việc tăng lãi suất không giải quyết lạm phát địa chính trị: Michael Faulkender (UMD) phân tích báo cáo CPI tháng 11",
-      "summary": "Michael Faulkender của Đại học Maryland cho rằng việc tăng lãi suất không thể giải quyết được áp lực lạm phát do các yếu tố địa chính trị. Ông phân tích báo cáo CPI tháng 11 để đưa ra quan điểm này.",
-      "tag": "Vĩ mô / FED / Lạm phát",
+      "title_vi": "Tại sao việc tăng lãi suất không giải quyết được lạm phát địa chính trị: Michael Faulkender (UMD) phân tích báo cáo CPI tháng 11 - Newswise",
+      "summary": "Bài phân tích cho rằng việc tăng lãi suất không thể khắc phục lạm phát do các yếu tố địa chính trị, dựa trên báo cáo CPI tháng 11. Tác giả nhấn mạnh cần các biện pháp khác để kiểm soát giá.",
+      "tag": "Vĩ mô / Lạm phát",
       "source": "Newswise",
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOcWdWek5EdVpPSnpBSWh0d1ZWUndTLTVRY1hNMGZoTzBOUXVIWmpQa0tIdGZ6UHZZYmxqdXJiVGdwUkxKLUw0S0NwNlgtT3ZtTTJLd3BSYTlxNF9EQ1BHblB5aUVmSlExaVhlMS10emN2Y3BuMWRWMjRiakhGS3hUVVVrX0I1N1EwVnJxcXVzbjRyc2VLbS1LVTFwRG1xZEVESjRreU91alZCTXFQb0N5cDV1TXNvSGhnTWV5WGpvSVhqdWxwaG5zY2lpLXQtOHlVLTIyTFhjY0RneEh5bnfSAd4BQVVfeXFMTnFnVnpORHVaT0p6QUlodHdWVlJ3Uy01UWNYTTBmaE8wTlF1SFpqUGtLSHRmelB2WWJsanVyYlRncFJMSi1MNEtDcDZYLU92bU0yS3dwUmE5cTRfRENQR25QeWlFZkpRMWlYZTEtdHpjdmNwbjFkVjI0YmpIRkt4VFVVa19CNTdRMFZycXF1c240cnNlS20tS1UxcERtcWRFREo0a3lPdWpWQk1xUG9DeXA1dU1zb0hoZ01leVhqb0lYanVscGhuc2NpaS10LTh5VS0yMkxYY2NEZ3hIeW53?oc=5",
       "published_at": "Sat, 12 Dec 2026 01:05:00 GMT",
@@ -2308,8 +2998,8 @@
     {
       "id": "63b24569089ebf67f29a",
       "title": "Fed policymakers express concerns about inflation path - Reuters",
-      "title_vi": "Các nhà hoạch định chính sách Fed bày tỏ lo ngại về xu hướng lạm phát",
-      "summary": "Các nhà hoạch định chính sách của Cục Dự trữ Liên bang (Fed) đã bày tỏ lo ngại về hướng đi của lạm phát. Bài viết nêu ra những quan ngại này và tác động tiềm tàng tới chính sách tiền tệ.",
+      "title_vi": "Các nhà hoạch định chính sách Fed bày tỏ lo ngại về con đường lạm phát - Reuters",
+      "summary": "Các nhà hoạch định của Cục Dự trữ Liên bang (Fed) cho biết họ lo ngại về xu hướng lạm phát hiện tại, cho thấy áp lực giá vẫn còn mạnh. Điều này có thể ảnh hưởng đến quyết định chính sách tiền tệ trong thời gian tới.",
       "tag": "Vĩ mô / FED / Lạm phát",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcHY2RnY4eTVjWUFrUjY5SlJCd1hXZGxnZTAwQnlHR0NiTlhNMHRkZUliT2p6V3ZCT3A1RlJZTVVYdm5tUXZGMkZ6WFNOSTh5cUZuNFFMM2xqRkxDVl83cXdpcG4yUDFWZzRaU1o4UXhhSTJhdjFPaGxIZU1uWlR2aHR2OHc3OHhENTZFLWxaM0NyUFJCVDlSeU8wYXN0VF9W?oc=5",
@@ -2513,6 +3203,22 @@
       ],
       "first_seen_at": "2026-12-12T08:02:54+07:00",
       "edited": true
+    },
+    {
+      "id": "e5f4fea0df214d6fdeb0",
+      "title": "Is the Bond Market Ready for More Rate Hikes? - Goldman Sachs",
+      "title_vi": "",
+      "summary": "",
+      "tag": "",
+      "source": "Goldman Sachs",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMHo2NlhOdFZnMEdtaUJuN1loS1M3bjZobGFIamY2RE41ZHc3OXNodDFFRk9RQWhTR0RXQkhTcWZOaHFRX2x4Y3V6Qy1zbjljZmFjQkdMM0wyQUJuNnNDV2ZOYXFFaTJQMmVveS1DakRObFZzenhtLVRueGF0aGpRYmI2N0lDbm4yRTBfblhqZlkzTHlINmh5aEJ3?oc=5",
+      "published_at": "Fri, 11 Dec 2026 19:01:13 GMT",
+      "section": "macro",
+      "sections": [
+        "macro"
+      ],
+      "first_seen_at": "2026-12-13T12:19:19+07:00",
+      "edited": false
     },
     {
       "id": "db39e6540b27ecca5ca5",
@@ -2772,6 +3478,22 @@
       "edited": false
     },
     {
+      "id": "607ffec1fa4a77c8c9e2",
+      "title": "Quy định về thu phí thanh toán qua NHNN khi tài khoản ngoại tệ không đủ số dư - CafeF",
+      "title_vi": "",
+      "summary": "",
+      "tag": "",
+      "source": "CafeF",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOM2lHSmdWYVNiZ21MQ282VkxtV3I3dU1LZ2ExOERSMlBhaHo4aGtjOXFDOXdvT0tYTmFCcVB0M0o4YzcwdXdzLU4tblI5QUt1dW1sSENJSjlUUUJzcGJaR18xSmlyRFR6Y3UySkw5TmJrM3dBanRfMXp5V1RkTDBQOFRscDdfTmRab1hHMXRiRERZenJtTWc1RWUyYVZYYWJVUTJIUFpJdUgwUi03a1pXRHpCTDc2VXcz?oc=5",
+      "published_at": "Fri, 11 Dec 2026 15:15:00 GMT",
+      "section": "vietnam",
+      "sections": [
+        "vietnam"
+      ],
+      "first_seen_at": "2026-12-13T12:19:19+07:00",
+      "edited": false
+    },
+    {
       "id": "db82fba29831ce1d8bfc",
       "title": "Easing Power Grid Congestion with CANOS-PST & CANOS-Switch - Google DeepMind",
       "title_vi": "",
@@ -2901,6 +3623,22 @@
       "edited": false
     },
     {
+      "id": "9cabaed095d18465cdc0",
+      "title": "Texas buys $500 million in gold bullion; comptroller says U.S. fiat currency can’t be trusted - Kitco",
+      "title_vi": "",
+      "summary": "",
+      "tag": "",
+      "source": "Kitco",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZUpuZUUzeDI2YWRiT1p2SlZ5Y1RZNXdQQ1J4WkR6YXJBR3Y2OE5IM2FEWUptM0JSdjJzWlRjd2k2d2M5dWIyRGhRV0tMdnllZGZVTlM2SzJ0VmRMdFBNVXNnSFczR0N1LTl0RVZSSmhGa0JLcGpqNFhqVnA5ZHhPNnJTMGtMSVJUakZ3dG9WUkQ3X2EwMEoxcTZPd1ZtdzZYWXhTdDUzS1RoYmpmdm9SQXdvQjdBdTVzd18xdA?oc=5",
+      "published_at": "Fri, 11 Dec 2026 14:18:26 GMT",
+      "section": "gold",
+      "sections": [
+        "gold"
+      ],
+      "first_seen_at": "2026-12-13T12:19:19+07:00",
+      "edited": false
+    },
+    {
       "id": "465f579f615e450e0bca",
       "title": "Báo cáo ngày 11/12/2026: VN-Index có thể tiếp tục giao dịch trong biên 1,600-1,700, PNJ giảm áp lực thanh toán, DGC giảm chi phí nguyên liệu - Pinetree Securities",
       "title_vi": "",
@@ -2967,8 +3705,8 @@
     {
       "id": "f403592e151d93ab2fae",
       "title": "[Infographic] Chứng khoán tuần 7-11/12: VN-Index đi ngang quanh 1.660 điểm, khối ngoại bán ròng hơn 2.300 tỷ đồng - Báo Nhân Dân điện tử",
-      "title_vi": "[Infographic] Chứng khoán tuần 7-11/12: VN-Index đi ngang quanh 1.660 điểm, khối ngoại bán ròng hơn 2.300 tỷ đồng - Báo Nhân Dân điện tử",
-      "summary": "Tuần 7-11/12, VN-Index dao động quanh mức 1.660 điểm và khối ngoại ghi bán ròng hơn 2.300 tỷ đồng, theo Báo Nhân Dân điện tử.",
+      "title_vi": "[Infographic] Chứng khoán tuần 7-11/12: VN-Index đi ngang quanh 1.660 điểm, khối ngoại bán ròng hơn 2.300 tỷ đồng",
+      "summary": "Infographic tóm tắt diễn biến chứng khoán tuần 7-11/12, cho thấy VN-Index duy trì quanh 1.660 điểm và khối ngoại bán ròng hơn 2.300 tỷ đồng. Cung cấp số liệu chính.",
       "tag": "VN-Index",
       "source": "Báo Nhân Dân điện tử",
       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOaDBFbDFEaWdsTS1DTmJzVkJ3THlNNDA1dXNsZWZlS01DM1lOZXdjTHlCanNlaE5vZHU2SFo2anVRc0l6MUxsOXRGNkdBQ0hEMzExZk9ZeEE4TWFFalc0QUFHQ2p3UlBjSkQtRC12cU1hNlZrN1M1MzhfZkMtMWNUNjNycWFZa2hnZ2c0a2M1X2ZOWjZudVBVLTZRT19HcWdCWFFxLUx2VFktcVZiNWFMZU9QTFVMRmdYLS04dnZ0LWlmM2h2b2NzeGxoN0VsbXBOWEZENk5HSFVZUQ?oc=5",
@@ -2984,8 +3722,8 @@
     {
       "id": "07533f94c196123b5f90",
       "title": "Current price of silver as of Friday, Dec. 11, 2026 - Fortune",
-      "title_vi": "Giá bạc hiện tại vào thứ Sáu, ngày 11/12/2026 - Fortune",
-      "summary": "Bài viết của Fortune cung cấp mức giá hiện tại của bạc vào ngày 11/12/2026. Thông tin được trình bày ngắn gọn, dựa trên dữ liệu thị trường.",
+      "title_vi": "Giá bạc hiện tại tính đến thứ Sáu, 11/12/2026 - Fortune",
+      "summary": "Bài viết của Fortune cung cấp mức giá bạc toàn cầu tính đến ngày 11/12/2026. Thông tin được trình bày bằng tiếng Anh, nhưng tiêu đề cho biết nội dung là mức giá hiện tại.",
       "tag": "Giá bạc",
       "source": "Fortune",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9wYjEyVzBRVmFfLTcwbm1sZFJSb3I0bmpYTFJFcmlteHdtdzJtQVIwd21JLWtXNjc2aVRLSlhzMHpSLWplUWpQSlBhaXBKclV1NFhCTjlJN2FTY3F6dEFUVHZ4UXAzVnRzSnNvZkhiUm0?oc=5",
@@ -3080,8 +3818,8 @@
     {
       "id": "02a28cd43f5cd40ae241",
       "title": "North Europe and UK Port Congestion: What You Should Do Now - Flexport",
-      "title_vi": "China to US ocean freight rates flat ahead of pre-Lunar New Year demand",
-      "summary": "Giá cước vận tải biển giữa Trung Quốc và Hoa Kỳ duy trì ổn định trước nhu cầu tăng lên trước Tết Nguyên Đán, ảnh hưởng đến thương mại xuyên Thái Bình Dương.",
+      "title_vi": "Tắc nghẽn cảng ở Bắc Âu và Vương quốc Anh: Các biện pháp cần thực hiện ngay",
+      "summary": "Các cảng ở khu vực Bắc Âu và Vương quốc Anh đang gặp tình trạng tắc nghẽn nghiêm trọng. Các doanh nghiệp được khuyến nghị thực hiện các biện pháp ngay để giảm thiểu ảnh hưởng đến hoạt động logistics.",
       "tag": "Logistics Thế giới",
       "source": "Flexport",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE01T2g2VC1MejNyZmhsbGcxRUJEVHZnN09EbUlBbXpvbGZfRWdXTUlLY202eXpjY2ZHc2JXNWs2cWNLZEhrTWUxNzl3M2hVU3FMR0xRamdLMXhpaWdPOXd0QktGeFYta1lGVG02ZWhscWU4SlVLTGs3MU9TNA?oc=5",
@@ -5846,7 +6584,7 @@
       "id": "be8e0e5ca855d639228a",
       "title": "Hà Tĩnh chấn chỉnh tình trạng giá cước vận tải “tăng nhanh, chậm giảm” - dangcongsan.vn",
       "title_vi": "Hà Tĩnh chấn chỉnh tình trạng giá cước vận tải “tăng nhanh, chậm giảm”",
-      "summary": "Tại tỉnh Hà Tĩnh, cơ quan quản lý đang can thiệp để điều chỉnh giá cước vận tải, do giá đang tăng nhanh nhưng giảm chậm. Biện pháp này nhằm ổn định chi phí vận chuyển cho doanh nghiệp địa phương.",
+      "summary": "Tỉnh Hà Tĩnh đang thực hiện biện pháp chấn chỉnh giá cước vận tải do xu hướng tăng nhanh và giảm chậm. Việc điều chỉnh nhằm ổn định chi phí vận chuyển cho doanh nghiệp trong khu vực.",
       "tag": "Logistics Việt Nam",
       "source": "dangcongsan.vn",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQakNtdGM2Ni14SV9BN3VMbWw0UU5hZ2wtUFZkbzdsRmlhaWU0RlYzUmQtTzlfNTNaaHhnVkg2SHhWZ1Z2MTVZSHRMZk1HTTlRaUdnSmQ5aXU0eEt1SmdjVmM4dkc1S0VuSUVjTHdMdUpmOTVUNWZwR1NoVGJfRElxLXJXOVl0MVUyVDdmVWlmV3JxV3B4Z0ZlZWljUHZ6OElWcmZ6UFhYTEFZU1dFc2hlQWtNb2o5ZEljUFlFaVdYdTBVQQ?oc=5",
@@ -5857,6 +6595,22 @@
       ],
       "first_seen_at": "2026-12-11T07:59:54+07:00",
       "edited": true
+    },
+    {
+      "id": "36b0cb11f946307e14ca",
+      "title": "Thấy gì từ loạt dự án bất động sản ở TPHCM cùng giảm giá? - Vietnam.vn",
+      "title_vi": "",
+      "summary": "",
+      "tag": "",
+      "source": "Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbElWMWtXajNZUF8xT21BRkIyV2drU0RfcGVoeGJqV3VjaVdUcXhoNTZGcUxld3NuMnhpV1RwcnhjdWZVelJydzFzVEd1U2JINTEyZDltNmJYMG9yR0I1VUc3ZTR0cXI5MUczV1d5cnRtVTFhZGs1NXpYTEdpalpmRnU0TzBxQQ?oc=5",
+      "published_at": "Thu, 10 Dec 2026 15:06:55 GMT",
+      "section": "realestate",
+      "sections": [
+        "realestate"
+      ],
+      "first_seen_at": "2026-12-13T12:19:19+07:00",
+      "edited": false
     },
     {
       "id": "8c65abae1bccfc33518c",
@@ -5957,8 +6711,8 @@
     {
       "id": "2ea3ffa18a7467b590bb",
       "title": "Thủ tục quy hoạch có thể trở thành điểm nghẽn mới của thị trường bất động sản - Nhaquanly",
-      "title_vi": "Thủ tục quy hoạch có thể trở thành điểm nghẽn mới của thị trường bất động sản - Nhaquanly",
-      "summary": "Thủ tục quy hoạch có thể tạo ra điểm nghẽn mới cho thị trường bất động sản, theo Nhaquanly.",
+      "title_vi": "Thủ tục quy hoạch có thể trở thành điểm nghẽn mới của thị trường bất động sản",
+      "summary": "Bài viết cảnh báo rằng quy trình thủ tục quy hoạch có thể gây ra tắc nghẽn cho thị trường bất động sản. Đề xuất cần cải thiện để tránh ảnh hưởng tiêu cực.",
       "tag": "Pháp lý",
       "source": "Nhaquanly",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMnBhY2VDU2RwclRrcG1GaGZpaWpQUlJJbFNmWkpIeGgzOXl1Z1YxRmxJR3ZZVmxLQTgwaHc3cUdnM1o2SVZETDVfREllWXJBUndDVTU5b0R1T1J5cTNrTFlfRW9NQ2ZwRzJDZXQ3TFBlcWV5Tks2VURrLU5yVndvaUtCSk84LUJGX183eGNfWE1ULXI0dEhBQVZNWnR2ZWM0MU95NmRkck5iajc2QUVr?oc=5",
@@ -6589,7 +7343,7 @@
       "id": "de5e6b2b50f91a54055e",
       "title": "Vận tải hàng hóa hàng không toàn cầu chững lại - Tạp chí Hàng không",
       "title_vi": "Vận tải hàng hóa hàng không toàn cầu chững lại",
-      "summary": "Vận tải hàng không toàn cầu đang chững lại, cho thấy tốc độ tăng trưởng chậm lại. Xu hướng này có thể ảnh hưởng đến chuỗi cung ứng quốc tế và giá cước hàng không.",
+      "summary": "Vận tải hàng hóa bằng đường hàng không trên toàn cầu đang chững lại. Sự chững lại này ảnh hưởng đến tốc độ và chi phí của chuỗi cung ứng quốc tế.",
       "tag": "Logistics Thế giới",
       "source": "Tạp chí Hàng không",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNLTBUdGlneVcwdWxxN0RraEQ0UHFmVnpjbmVvcXNsUHdybHFRWXZZb01PdUUxYUNMdmFTdDBaVF9ZR0lyb1FGVkFLMElSRXJ6SC1GNWlqd2tYZDNqcWVNbWtheHJtQlMwYTFlRU9hTi1oVldvUURBckZNaGJfT3RkclJiVTUyZy0tcFVyZ0N3?oc=5",
@@ -7069,9 +7823,9 @@
     {
       "id": "4f6193f5482488aa1ae5",
       "title": "Đường sắt Lào Cai - Hà Nội - Hải Phòng bước vào giai đoạn thiết kế kỹ thuật - CafeF",
-      "title_vi": "",
-      "summary": "",
-      "tag": "",
+      "title_vi": "Đường sắt Lào Cai - Hà Nội - Hải Phòng bước vào giai đoạn thiết kế kỹ thuật",
+      "summary": "Tin tức cho biết dự án đường sắt liên kết Lào Cai, Hà Nội và Hải Phòng đã vào giai đoạn thiết kế kỹ thuật. Dự án hạ tầng này hứa hẹn cải thiện giao thông khu vực.",
+      "tag": "Hạ tầng",
       "source": "CafeF",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSWFNRDBWRjAycUcyMV9sY1NSYXNESHJmQkd1N3luUXM4ZjRTa2trSF9aX2g3Qk1La3ZxS1JyUXRmdVlPSk1Sa1hjb083VDFDcXBpTEdjdFRCWVM0NDc2U2VZZ0l6MTZWQm5sLWZuTFFBTU9QelJiRnc0VTVRaWJ4cEk5cHVFNFpxNUljQnp0MUlBUXpvbzFhNjZxcFRaS3pBSDVUbF9HTkFMT0VPUFZoeQ?oc=5",
       "published_at": "Thu, 10 Dec 2026 05:49:00 GMT",
@@ -7080,7 +7834,7 @@
         "realestate"
       ],
       "first_seen_at": "2026-12-13T06:36:02+07:00",
-      "edited": false
+      "edited": true
     },
     {
       "id": "60bb61dd45f406d285a9",
@@ -16211,6 +16965,22 @@
         "trade_policy"
       ],
       "first_seen_at": "2026-12-08T04:18:46+07:00",
+      "edited": false
+    },
+    {
+      "id": "bb04fc9e4487599622a5",
+      "title": "Panama Canal reduces Neopanamax vessel draft limit amid low rainfall - Kuehne+Nagel",
+      "title_vi": "",
+      "summary": "",
+      "tag": "",
+      "source": "Kuehne+Nagel",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaG4ySGJqSXV3UklZbDI3S2s3UnNfNnhWQ29vUnZQYnhWYXJWSjRLRVROcUlmZXJHM0ZpNC04NG82czRyclVDZ003WXBFRmE3bEhxcGFGVkFpUFcxcWVnSlNybTFaQ1ExUVJVbXpzREQ3Umt3bTRIaUFPRzdheUZJY0R4aVpwV2tYcV9ITkt2TGM?oc=5",
+      "published_at": "Mon, 07 Dec 2026 12:18:00 GMT",
+      "section": "logistics",
+      "sections": [
+        "logistics"
+      ],
+      "first_seen_at": "2026-12-13T12:19:19+07:00",
       "edited": false
     },
     {
@@ -38731,591 +39501,6 @@
         "logistics"
       ],
       "first_seen_at": "2026-11-29T23:41:34+07:00",
-      "edited": false
-    },
-    {
-      "id": "4d915a143e5839209287",
-      "title": "VN-Index giằng co quanh vùng hỗ trợ 1.650 điểm, SSI Research dự báo mục tiêu 1.940 điểm năm 2027 - Báo Pháp Luật Việt Nam",
-      "title_vi": "",
-      "summary": "",
-      "tag": "",
-      "source": "Báo Pháp Luật Việt Nam",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNaUpETWlMY3VRUS1nOVN1NFNvaEtwQldMWVNWWThhNXFZZUJ0VUpzM3FJYUMtejlhbjlWVW9xeFJ0TkpxZmlBdk5yY1B1aVZreXFwcUZKMDhaU1Y0OHpBbjQ0RkttTGpySk53WFNfcmJJcDhPMmx3cU1mVDhBc3VEbEtGLWZhTjhSckRFY2tFWmZlM3ROVkVGNEJ5ZVd3SklxQTFOWi1HUGpsaS1HU1VPZWNMU3htWFhYN0Y4S3pHMHhhX2M3ZHRZWlhpTlJvZw?oc=5",
-      "published_at": "Sun, 29 Nov 2026 05:18:09 GMT",
-      "section": "stocks",
-      "sections": [
-        "stocks",
-        "vietnam"
-      ],
-      "first_seen_at": "2026-11-29T23:41:34+07:00",
-      "edited": false
-    },
-    {
-      "id": "247ff42c430e8e39a3c4",
-      "title": "Việt Nam’s Energy Transition at a Crossroads: $15.5 Billion Pledged but Justice Remains Underfunded - The Vietnamese Magazine",
-      "title_vi": "",
-      "summary": "",
-      "tag": "",
-      "source": "The Vietnamese Magazine",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNNGZqanI4c0RFb3NwLVJJdWNrc21PR19DS2plLV84SFkzMHdmZTlxMDhiSHVWVUpfbDVfcWd0Rl9YdllSbllzbGtYM1pxTjlaNzE4bHJqQUgyNHFaaHhSUlVZelRJRkFuZ2JaVFJCWjZOU3V0TlhjMHE2N1lQMmNYaE52aC1DUDJGODRCLTdHU0tFQndpSGU3RWpGTEh5dnQtUjRRbmhiTTc5MHJ2ejBZWEYxTVJiZ1hOWDI5UG51bDBXVDFNWVB4b1FwVQ?oc=5",
-      "published_at": "Sun, 29 Nov 2026 05:01:46 GMT",
-      "section": "energy",
-      "sections": [
-        "energy"
-      ],
-      "first_seen_at": "2026-11-29T23:41:34+07:00",
-      "edited": false
-    },
-    {
-      "id": "ad441b80f7b2c98f0750",
-      "title": "Thuế quan Mỹ gây thêm sức ép lên các nền kinh tế châu Á - Tin nhanh chứng khoán",
-      "title_vi": "",
-      "summary": "",
-      "tag": "",
-      "source": "Tin nhanh chứng khoán",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQXhiWkJwT2JYenlvTXJtLUd4WVFFODQxWHU0NEIzNjJCTlduX2U2SlM1SG5aZXhKYTlUQ0lNLTNqZ2lqejloZVluZEpYUENlbzFnckQzdTNvQmJxWGVKUUhmZUZoRUl1LVBncDBZRmc5UTFKUFFBek1QdkpfRUpRRllzTXpZb3JzVzFueVpoU3NhaFdiVjJUSmhYb1BOWEF3T2d0c9IBpAFBVV95cUxQQXhiWkJwT2JYenlvTXJtLUd4WVFFODQxWHU0NEIzNjJCTlduX2U2SlM1SG5aZXhKYTlUQ0lNLTNqZ2lqejloZVluZEpYUENlbzFnckQzdTNvQmJxWGVKUUhmZUZoRUl1LVBncDBZRmc5UTFKUFFBek1QdkpfRUpRRllzTXpZb3JzVzFueVpoU3NhaFdiVjJUSmhYb1BOWEF3T2d0cw?oc=5",
-      "published_at": "Sun, 29 Nov 2026 05:01:33 GMT",
-      "section": "trade_policy",
-      "sections": [
-        "trade_policy"
-      ],
-      "first_seen_at": "2026-11-29T23:41:34+07:00",
-      "edited": false
-    },
-    {
-      "id": "8de5996660427bc2cc17",
-      "title": "12 đội thi xuất sắc nhất tranh tài tại Vòng Chung kết Cuộc thi Tài năng trẻ Logistics Việt Nam 2026 - شبكة تواصل الإخبارية",
-      "title_vi": "",
-      "summary": "",
-      "tag": "",
-      "source": "شبكة تواصل الإخبارية",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9HMlhfbkhjeV9Lc3lWN1I4Zk5mUU9OY0c2VVREZlR5YlpUNGE4ajI3blZYbV9zdTVnQjc1OEtJUHhzVUloLUJBTzJsejFVN3JyaDhF?oc=5",
-      "published_at": "Sun, 29 Nov 2026 04:35:17 GMT",
-      "section": "logistics",
-      "sections": [
-        "logistics"
-      ],
-      "first_seen_at": "2026-11-29T23:41:34+07:00",
-      "edited": false
-    },
-    {
-      "id": "8ba3fb4b4e5d80833b3c",
-      "title": "LPBank mang giải pháp ngân hàng số AI-First đến sự kiện Chuyển đổi số ngành Ngân hàng năm 2026 - tin.skydoor.net",
-      "title_vi": "",
-      "summary": "",
-      "tag": "",
-      "source": "tin.skydoor.net",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUTRQM2pFMGx3UEttMDNPbkg1blI4VlFobDBfempYVnEtQXBFYllkWi1KdUtvQk1HYjdWd3dhYzdQRHZxUTk5czZxSExVNWtYbGNpTnBFS0tpSkdNZnlGazFqUzRpSjNCaEt3bTQyMVJxc21WM1MweU9TSmZUcFlKd3E5c1VXMk82U3JnZnlSUkJKUVY0SXVrZ1FNOWY4a2NUVGc?oc=5",
-      "published_at": "Sun, 29 Nov 2026 03:56:15 GMT",
-      "section": "fintech_vn",
-      "sections": [
-        "fintech_vn"
-      ],
-      "first_seen_at": "2026-11-29T23:41:34+07:00",
-      "edited": false
-    },
-    {
-      "id": "d23b66f1693180b0e41e",
-      "title": "Hội nghị Tổ chức Thành viên năm 2026 của NAPAS: NAPAS cùng các TCTV cam kết tiếp tục chung tay xây dựng hệ sinh thái thanh toán số hiện đại, an toàn, bền vững - tin.skydoor.net",
-      "title_vi": "",
-      "summary": "",
-      "tag": "",
-      "source": "tin.skydoor.net",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdEpmZ1RoRkEtTUZpSmpWTEZ5MXBEZUg4QXdkX3ViWmdSTFpibk1GWFc5R1ZxNmhMS20yamx5S0xHZXM1QlNCNGtlcWRsUWlqOEdfN3pSN1lSY3J4UGdReFdmMW5yOGc1Q0VHRmZGdTNyQUE5cTBBMEpYSWgwUHpYOWprbWUyaWVXRHFnUXNNVzFoRWg5aXpWOW1jMTlxVzZ1eUVpcHpFQQ?oc=5",
-      "published_at": "Sun, 29 Nov 2026 03:54:53 GMT",
-      "section": "fintech_vn",
-      "sections": [
-        "fintech_vn"
-      ],
-      "first_seen_at": "2026-11-30T04:26:30+07:00",
-      "edited": false
-    },
-    {
-      "id": "e38856aa1e1993c4e0b1",
-      "title": "Mua bạc từ cuối tháng 8, nay bán ra có thể lỗ hơn 23 triệu đồng/kg - Laodong.vn",
-      "title_vi": "",
-      "summary": "",
-      "tag": "",
-      "source": "Laodong.vn",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTHgxSWRSc0lRbWFubU9OMkREQ3BpanNyN1BMNTB4UFI4RzlnYjZoUDN2VFBscXhrSTJRSVh1aGMxak5ucVJBcl9RVHFnbktLU1RlYW9QQUotVTJxTnBXbUZaaGxDZFVyeE1UY0swa2dVTmI3R2dGdnVUXzY0SWJWdThlelpvcnlINTgtYUtKSXhrQk5PTHhyYnZLcExRbXdGTlJJd1Y5dk5xLU5sMlhn?oc=5",
-      "published_at": "Sun, 29 Nov 2026 03:53:12 GMT",
-      "section": "silver",
-      "sections": [
-        "silver"
-      ],
-      "first_seen_at": "2026-11-29T23:41:34+07:00",
-      "edited": false
-    },
-    {
-      "id": "7dc7da3dd599e60d43b4",
-      "title": "12 đội thi xuất sắc nhất tranh tài tại Vòng Chung kết Cuộc thi Tài năng trẻ Logistics Việt Nam 2026 - Tạp chí Công Thương",
-      "title_vi": "",
-      "summary": "",
-      "tag": "",
-      "source": "Tạp chí Công Thương",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOQmhlTkI1UVoySG12NS04TWZHWnEtclUxSV9UdlVKMUthTkl4UGo5c3pIaEYtVmNDOHhwQ2VmV2VkM2NqZldGeWNpczRiQXpHdGxVTV94SE5ieEhENXh1bGxFNENwdV9LeEg0TmwwY0hYbzFvMkktUUN5WVFWckJhMzFyX0Q3ZG9pTFZBX0RVWS1WZ3JDUEZJRWV5ZUFmS3pXU0RaZEYtVzBIUV9WNDVzX3J1ajZlZEVTcF9qSjRpUFhCVThMbEplWmxNY1pPZkVORWVkaA?oc=5",
-      "published_at": "Sun, 29 Nov 2026 03:45:00 GMT",
-      "section": "logistics",
-      "sections": [
-        "logistics"
-      ],
-      "first_seen_at": "2026-12-01T03:44:28+07:00",
-      "edited": false
-    },
-    {
-      "id": "bce2a8b219c60f35dde5",
-      "title": "Xu thế dòng tiền: Thị trường sẽ sớm vượt qua cú sốc thuế quan mới - VnEconomy",
-      "title_vi": "",
-      "summary": "",
-      "tag": "",
-      "source": "VnEconomy",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQS0NDMURhbFNNTTJldmpTN0NtaUt3ZnRWbkZDTU9HbVJ0RkRNakRDd1dQSTg2Ykw0RU00akxvRWt4NTZvTnA1bGRuTzhBLUNYQy1KRXo1ZkE0eE5iRzRRWmRIdkJlQ1hZaXN1Vm5LeW9KeXBpZTk0THlzSkpHT3Nyejh5cnVxSXFrUDlBVl9HTXdMalE?oc=5",
-      "published_at": "Sun, 29 Nov 2026 03:44:16 GMT",
-      "section": "trade_policy",
-      "sections": [
-        "trade_policy"
-      ],
-      "first_seen_at": "2026-11-29T23:41:34+07:00",
-      "edited": false
-    },
-    {
-      "id": "4ebdf1ee67f8aaae6a69",
-      "title": "Dự báo biến động 24 năm VN-Index bằng AI, sai số giảm tới 15,3% - VietnamFinance",
-      "title_vi": "Dự báo biến động 24 năm VN-Index bằng AI, sai số giảm tới 15,3%",
-      "summary": "Công nghệ AI được áp dụng để dự báo xu hướng VN-Index trong 24 năm tới, với độ sai lệch giảm xuống còn 15,3%. Dự báo này dựa trên mức hiện tại 1.653,90 điểm của chỉ số.",
-      "tag": "Việt Nam / Tỷ giá / Thị trường",
-      "source": "VietnamFinance",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOR0Jvb2VjZnRYRXc2ZjY4S0hENnVTRUxwaENUcmdrY3E0czhiU1NDN0FsQXpraEJhRE8wcDFiMFZZMUJMZkZUbDI2UUQwV0NvbmhHVjh5R1Eyd210QW1vb3lFTlhkNV9xN0VMTGtWa2lMZno2TTZubVBWeXRaUU5URHNHT1o4aTJ5ZC10eWtuS2ZoZ2txVUZLaVIzOVNObEhx?oc=5",
-      "published_at": "Sun, 29 Nov 2026 03:15:00 GMT",
-      "section": "stocks",
-      "sections": [
-        "stocks",
-        "vietnam"
-      ],
-      "first_seen_at": "2026-11-29T10:38:22+07:00",
-      "edited": true
-    },
-    {
-      "id": "adc859e0bed3435137dc",
-      "title": "Giá vàng hôm nay 29/11: Vàng thế giới tiếp tục tăng - VIETTIMES",
-      "title_vi": "Giá vàng hôm nay 29/11: Vàng thế giới tiếp tục tăng",
-      "summary": "Ngày 29/11, giá vàng trên thị trường toàn cầu tiếp tục tăng. Đây là xu hướng tăng giá so với ngày trước.",
-      "tag": "Giá vàng",
-      "source": "VIETTIMES",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOX01qN2xwZ2JGVndXT05USXNlZmlqOGZZLWJyWjFmY0ZqQ3pjYldVRkJ4WVlvVTQ2aXY3UXJaNVNIVG9nZ0FrbVE0ZzdSbGpmaElvNHpVc3R5a1QtSURKV3cyWDg4T05EWlZ4MWxUTHJ5dUdmdURhaTB5NHdVOVBaaUNuWm9fNEFmOEtHd0o2OA?oc=5",
-      "published_at": "Sun, 29 Nov 2026 03:09:02 GMT",
-      "section": "gold",
-      "sections": [
-        "gold"
-      ],
-      "first_seen_at": "2026-11-29T10:38:22+07:00",
-      "edited": true
-    },
-    {
-      "id": "c3b8fa365b32d7c36220",
-      "title": "Giá vàng hôm nay 29.11: Chuyên gia dự báo lạc quan trong ngắn hạn - Laodong.vn",
-      "title_vi": "Giá vàng hôm nay 29.11: Chuyên gia dự báo lạc quan trong ngắn hạn",
-      "summary": "Vào ngày 29/11, giá vàng được cập nhật. Các chuyên gia dự báo xu hướng lạc quan trong ngắn hạn.",
-      "tag": "Giá vàng",
-      "source": "Laodong.vn",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbzNnUWhKV2pxb04wUURHT1FqU1h0dVJsdGljLUFMQk8tcS1hUVFjNjZKQVlJU25OZTVNZzY2WWNvNXRHa1BudGpkYUlobWVuNEMtbGpld1JCS2x6TDBBSFQxT0JFUVNsWTJHU1lSM1FaWDI0cEwtU1h5Q1g2VUJyeWV4T3hpMGYwT0Jxcjd3MTVMRDNMSU00aHpUbTlka2NaMzMyckU4RFN1N29mQkE?oc=5",
-      "published_at": "Sun, 29 Nov 2026 03:05:12 GMT",
-      "section": "gold",
-      "sections": [
-        "gold"
-      ],
-      "first_seen_at": "2026-11-29T10:38:22+07:00",
-      "edited": true
-    },
-    {
-      "id": "f9caf76417ebebedc0a4",
-      "title": "Nỗi lo thuế quan Mỹ tăng áp lực lên dòng vốn ngoại: Lũy kế bán ròng trên HoSE vượt 5 tỷ USD - VietnamFinance",
-      "title_vi": "",
-      "summary": "",
-      "tag": "",
-      "source": "VietnamFinance",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMWQ4VDM0QzlKbWhDMVlVRnRDM0xaT3QweUlWODg4WlN4U3JxSEUxYndweVVsZ1FUbmFoV1BZTW1maWc1WWYtMDVVSWJnWUtPbmZVT3ZpdTQwTmI2YlhrQjhDSExRYmdkdHM4S2tBRFJaVlBCdWp4TDg2eHg2cGV6UkwySlpkZmowdWJRV2dWbWIwRTJ1WU9lM1c4QWpyYmVzNWQ2YVNfQ2xIaU1KUlRlOFZoeFg0UFU3UElCZC1IdVl6eERTNkR1Tw?oc=5",
-      "published_at": "Sun, 29 Nov 2026 03:00:00 GMT",
-      "section": "trade_policy",
-      "sections": [
-        "trade_policy"
-      ],
-      "first_seen_at": "2026-11-29T10:38:22+07:00",
-      "edited": false
-    },
-    {
-      "id": "3ac8f836f5c23d7bec1f",
-      "title": "Nâng cao năng lực bảo trì, chẩn đoán tua-bin điện gió cho vùng ĐBSCL - Báo Cần Thơ",
-      "title_vi": "",
-      "summary": "",
-      "tag": "",
-      "source": "Báo Cần Thơ",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdVAwTFo0TmhTa1hkcW91U3RqRDgxVGJhNGNnS1poY3A1M0JnYXo2R3ZvMVZIeC1BZlJTX2hiWTljbE5BeElPenJRSVhxN04xSy1pRzBDQmRLTkVGTldqMTJKWTdOS2g2NVlYdFUyWGVsWjZvWlZ3SkZJZG1hbGhwdzR2VGNpRTUyUi1ZZFRTUkxoODVQclJVRHc2cTI0dTlReUdUeTAzWTU?oc=5",
-      "published_at": "Sun, 29 Nov 2026 02:47:00 GMT",
-      "section": "energy",
-      "sections": [
-        "energy"
-      ],
-      "first_seen_at": "2026-11-29T10:38:22+07:00",
-      "edited": false
-    },
-    {
-      "id": "a8bcb6976263c394dd71",
-      "title": "Giá vàng hôm nay: SJC giữ mốc 136 triệu đồng, kỳ vọng phục hồi - Tạp chí Kinh tế - Tài chính Online",
-      "title_vi": "",
-      "summary": "",
-      "tag": "",
-      "source": "Tạp chí Kinh tế - Tài chính Online",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYzI0MlBra1oyVkt1VG1XRkhjTFM5bDFNQktLLUlKRFA2b3JPZzJGYjVjTUJNbGNVOGxjZEdHUVJMWDBfcTBqMVRuQ2UyZjA2ZEN3TnV5WF9rWmJlS0M4U2VDNkhFNEd5YnFvcVNkOS1BX2RfZ0kxMk5LTkpxdWZSd01oTWo2RmZCOTZJS0JER3pKNEl3cGNtZTlJZUcwcGl0X0VZeUY5WQ?oc=5",
-      "published_at": "Sun, 29 Nov 2026 02:35:15 GMT",
-      "section": "gold",
-      "sections": [
-        "gold"
-      ],
-      "first_seen_at": "2026-11-29T10:38:22+07:00",
-      "edited": false
-    },
-    {
-      "id": "10e16b213dbeb543bd11",
-      "title": "VN-Index hồi phục nhẹ nhưng cần thời gian xác nhận tính bền vững - VnEconomy",
-      "title_vi": "VN-Index hồi phục nhẹ nhưng cần thời gian xác nhận tính bền vững",
-      "summary": "Theo VnEconomy, VN-Index đã có mức hồi phục nhẹ, tuy nhiên cần thời gian để xác nhận tính bền vững của xu hướng này.",
-      "tag": "VN-Index",
-      "source": "VnEconomy",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOODdXeFpnM2RLcW1rZTVlZzZhS3UwUjczYVAycWF3TmdnMkpuajdrcmZJZEZ5bVhjZnRxdkRZb1FLc3I2clVCeXl1YmFYWUxtRTQ2WVVzUVQ1eng0VXR6WWVLNHpzSnN5V21EZWd2SHFDbjNfYUhnV0J2WEZUbE1UWktYMjNnZU9zckFsclVwcVFQYmc?oc=5",
-      "published_at": "Sun, 29 Nov 2026 02:31:15 GMT",
-      "section": "stocks",
-      "sections": [
-        "stocks",
-        "vietnam"
-      ],
-      "first_seen_at": "2026-11-29T10:38:22+07:00",
-      "edited": true
-    },
-    {
-      "id": "b62e70668e1e967c2869",
-      "title": "Gold price crash drops value of India’s gold reserves by over $4 billion in a week, dragging India’s fore - The Times of India",
-      "title_vi": "",
-      "summary": "",
-      "tag": "",
-      "source": "The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxNaTlaTGl4a0diMzdtT01mUi1NTzBvTUQwTF94WkJySHRUN3hoQzZzYm9KMDg2N05ZbDkzTUNzSmtSOXRjbjUweFdxckxFcHRSR0g4NkRGUzBlQUdycG84OUl5aEVHZ0pPX2Z1MUNlZTNZZlVyOTE3MnlfVkMwR0dEVEhCTmE5ZnZ2cUZzbFFNQk1oNm9HZXRqNTBTWHZBVDNFOUlYU01lcUl2Q1lGaEtWMzVsN3JFWDNsRzRFY3Q4aHlnUjlpcHpPdDdOWTJ1bTlmYW16Ny1nY2YzakFjNGxBNGhJS2JWUjBLYnFnUGhHQlJQaER5M3RzVERsNVNDc1lRbDJOa1ZPNXJQV1JvMVkycVJrNDdBdjduYTc2RU45aE8wcWpoVkIzbnowRmdTZmVxTGlBVDBmbmhhRGVJVjFocnV2cUR1TENGVjBhUHVYM2VTZ9IB1wJBVV95cUxOZVRNWnFOZGh1OXJNdEp1WFFmTmg4U3BxNjgxMGxER1BVWTJadG0xeERiclFwcHIzc2xQRzZaTFRoSXdtdVBYVXFnMTQzZXRhVUkyenRUVm0yTllOR2M3QUtRNHdlYlctc3p6MkFlN2YwUVlsM1JfNWlaWDZUdE1UakVUWnE4RXF1bEE4MktseW9Jcmh0akFjWTJCcFlWcmN0Yk50MFpEQnNUbDdXVU91YnJCOXlYaHY5ZlpEMmp2ZnRIalVPalEwdHBScGcyNkM5b0Z4MEUya19mTi03WlpHaTIyLTdLYmdSRzlXZnhtb2lSU2R1dTBfWTR5OTFLVk8tQmtPRURJWU4tNG5CQUxGNkFuNS04elVpSTVBWjVIb0xQTktyWEFUZTVtTE5Kc0RxTUhqTXZZb3NsdE5PenpaajJHWDc1Y3pmaGhzaGp6WjI2UEluRmdz?oc=5",
-      "published_at": "Sun, 29 Nov 2026 02:31:00 GMT",
-      "section": "gold",
-      "sections": [
-        "gold"
-      ],
-      "first_seen_at": "2026-11-29T10:38:22+07:00",
-      "edited": false
-    },
-    {
-      "id": "dbd996b9c558ed0d690d",
-      "title": "GG Power tung ba sản phẩm pin lưu trữ, đón đầu thị trường điện mặt trời mái nhà - baodautu",
-      "title_vi": "",
-      "summary": "",
-      "tag": "",
-      "source": "baodautu",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTkI0dm9vdFYzSkNPdW1kd1Q0LUJ3dW0xNlhmV1o4RzV0Y3lUMTgtR013LTdEdURBeUloMWRYTXBYbjJ6TnZxQ1lWeE9qTlVKbktIcTBxdDVJRWhlekxzbl9kLXlyNkpVN0F1NXhzUGdBTHBYZl80VjlzSFdQUjdNZHdRc3dEc0EzaVJHazJPN0t4b1llM21sdEFhWUZPUnJhdS1VVlVNQzdaTU1ickl0Sw?oc=5",
-      "published_at": "Sun, 29 Nov 2026 02:29:00 GMT",
-      "section": "energy",
-      "sections": [
-        "energy"
-      ],
-      "first_seen_at": "2026-11-29T10:38:22+07:00",
-      "edited": false
-    },
-    {
-      "id": "cd851313f559a9bf29dd",
-      "title": "Biến động giá bạc 29.11: Khởi sắc nhưng triển vọng vẫn nhiều lực cản - Laodong.vn",
-      "title_vi": "Biến động giá bạc 29.11: Khởi sắc nhưng triển vọng vẫn nhiều lực cản",
-      "summary": "Vào ngày 29/11, giá bạc có xu hướng tăng lên nhưng vẫn gặp nhiều rào cản về triển vọng. Bản tin được đăng trên Laodong.vn.",
-      "tag": "Giá bạc",
-      "source": "Laodong.vn",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTGtzQm9Dd0RYekdqLUlsaE1WREhCNkZrLVpzZ1FTaVg0V3dyTmFocDIwRXRyRG5YQng0eXVvdzFHZ2MtR3FWaGljaUlmOXdyU3ZINjhlTnlOdm5UcHdxVVI0WXhETzdFeUdPeGdEZ0gzOEpYR2NoNlBfZzNDY3dRV1ZYS3BfeXRzcVduN2F5Ui1TNW9fS082dW1OZWhmbkZpN1UtbkF2NTJpbUE1ZmZCbW1n?oc=5",
-      "published_at": "Sun, 29 Nov 2026 02:22:44 GMT",
-      "section": "silver",
-      "sections": [
-        "silver"
-      ],
-      "first_seen_at": "2026-11-29T10:38:22+07:00",
-      "edited": true
-    },
-    {
-      "id": "92adbc3fbb086fb24de2",
-      "title": "Giá bạc tuần qua: Phục hồi với đà tăng nhanh hơn giá vàng - VietnamFinance",
-      "title_vi": "",
-      "summary": "",
-      "tag": "",
-      "source": "VietnamFinance",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcDJZWGV0aTVtRG0xOTVZQndWc05FZjJsNDZLX1czUE55dzZhbmV5QzN5ZzBOM3Y5S1VmTXktRWVoVVVXZlNOWUVONzJValJ6WmtoT1lRcnhnMnJzOGlxZE9WV19iSXZWUENqSnZOM1o3YlVJOHhSZ0dCTm5pVUY0eVN2N3Z5UVU5VWw3QjQzakdLM29oVm1kNHBzQQ?oc=5",
-      "published_at": "Sun, 29 Nov 2026 02:15:00 GMT",
-      "section": "silver",
-      "sections": [
-        "silver"
-      ],
-      "first_seen_at": "2026-11-29T10:38:22+07:00",
-      "edited": false
-    },
-    {
-      "id": "f5362e8c683f473a82f3",
-      "title": "Giá vàng ngày 29-11: Vàng miếng SJC giữ mốc 136 triệu đồng/lượng - Báo Gia Lai điện tử",
-      "title_vi": "Giá vàng ngày 29-11: Vàng miếng SJC giữ mốc 136 triệu đồng/lượng",
-      "summary": "Vào ngày 29/11, vàng miếng SJC duy trì mức giá 136 triệu đồng một lượng. Giá này không thay đổi so với mức trước.",
-      "tag": "Giá vàng",
-      "source": "Báo Gia Lai điện tử",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMEJESDF2dEE1RWdhLTdkZE45VVhoc1pKWlVhY2wwYkVsampCbjVYd0NmaHAzekd5bUthV09RVnViazRMUGVFcWxpNHhvUDBxS0lfQW9heUU0c2t6ZWFxdWstTUhQVFpxbnpVRjRNRjBxY01GVV9OUldrM3lOUHg2Y0RDVG1BcWxkUlcxd2F1RExOZWVOSW5wNHNSZ2tkbm9EQ3hLQWtn?oc=5",
-      "published_at": "Sun, 29 Nov 2026 02:00:00 GMT",
-      "section": "gold",
-      "sections": [
-        "gold"
-      ],
-      "first_seen_at": "2026-11-29T10:38:22+07:00",
-      "edited": true
-    },
-    {
-      "id": "1bd9602e7307b7456108",
-      "title": "INFOGRAPHIC: Thị trường chứng khoán tuần qua 23-27/11/2026 - Tạp chí Kinh tế - Tài chính Online",
-      "title_vi": "",
-      "summary": "",
-      "tag": "",
-      "source": "Tạp chí Kinh tế - Tài chính Online",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUnRQSHAwaTZLeDRzY2dqX2RiT0NqWTNXdHhNU2EwMk1Uc1NPNXUybXFla3EyM2FNWEJONnptcFFZLVZqbTgySXVUNkhoVGdmcGlSN3BMSXNhc1RSa0FrdDB6YlA0bWpoc3ZkN1RTbmtIQlhId3RsY3lndjFMZGVLS1B5VlVZeElzLWtCTWRwS1JnSzdjdFMwZ3FPSUpySkpvX1dJ?oc=5",
-      "published_at": "Sun, 29 Nov 2026 01:51:17 GMT",
-      "section": "stocks",
-      "sections": [
-        "stocks",
-        "vietnam"
-      ],
-      "first_seen_at": "2026-11-29T10:38:22+07:00",
-      "edited": false
-    },
-    {
-      "id": "7931d81ea16d4606f81c",
-      "title": "Tổng thống Trump bảo vệ chính sách thuế quan sau thất bại bầu cử giữa kỳ - Báo Tin tức và Dân tộc - TTXVN",
-      "title_vi": "",
-      "summary": "",
-      "tag": "",
-      "source": "Báo Tin tức và Dân tộc - TTXVN",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQV3lsUTJ1NTl6YUZHRXctMTY5d0FGNFNuUXhYd01uWnptS2tMbmFmRVBva0M2VHBLbWdHWWx3UEM2eThyWUo4Nk83NXh6Q1FJU1FzLUZhU1FrcUxvZzNnOUJQMGJEckVTTGZmaEZCa3J5QldyQWpEOEl3SmxLMmkzRTczOXNWblRtd1I3RmxyX0g2eDF2d3ViSVE0SUp0ZnptLWl0REZoWExxV0ptbHVR?oc=5",
-      "published_at": "Sun, 29 Nov 2026 01:32:35 GMT",
-      "section": "trade_policy",
-      "sections": [
-        "trade_policy"
-      ],
-      "first_seen_at": "2026-11-29T10:38:22+07:00",
-      "edited": false
-    },
-    {
-      "id": "bba9d72706ca88856cf6",
-      "title": "VN-Index định giá thấp ngang thời COVID-19, có nên giải ngân? - Báo Tuổi Trẻ",
-      "title_vi": "",
-      "summary": "",
-      "tag": "",
-      "source": "Báo Tuổi Trẻ",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQM2xnRjRUV3F4cWpOTzVlRk1zV3NpR0RXbW9kOHNDd0JKc0JOMmhOV1I3X2RrUkNPVk4xQ0FXa2phcUFBNUx5M1A1ejZVRnZQWW1yYTh3MTZRSDV6TjJmMFNfMGlXN0FFWldhYllFTUxqcFl6b0ZRcXJxMnJ4T3NHVGtnNm42OTVqWXNTejltNW1rVkhzZWpFRTNWaw?oc=5",
-      "published_at": "Sun, 29 Nov 2026 01:32:00 GMT",
-      "section": "stocks",
-      "sections": [
-        "stocks",
-        "vietnam"
-      ],
-      "first_seen_at": "2026-11-29T23:41:34+07:00",
-      "edited": false
-    },
-    {
-      "id": "6d48c838165f1c59a334",
-      "title": "Phân tích kỹ thuật chứng khoán Việt Nam: Tuần 30/11-04/12/2026 - Fili.vn",
-      "title_vi": "",
-      "summary": "",
-      "tag": "",
-      "source": "Fili.vn",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZTVFYkw5cmhCOEwwX0c1bjFYa2F3a3pabjhpcmc4MUtUSklKRzNzSGwwYVlUS0Vuc1QzWUU1N0wtbzA0MnFFNEhuMEJNMUZrSENQb3c2MkN3cFgwYnA4MWhaQ3VTZjBtYmZJRU9MZEJPazJ5VEdFbUtIWE1iYzBDRXg5N2xjT01EQnNId3ZGVndfSHhqNlhrNldBbHB3UE0?oc=5",
-      "published_at": "Sun, 29 Nov 2026 01:31:26 GMT",
-      "section": "stocks",
-      "sections": [
-        "stocks"
-      ],
-      "first_seen_at": "2026-11-29T10:38:22+07:00",
-      "edited": false
-    },
-    {
-      "id": "7b86f66dfefd0a8266ec",
-      "title": "Giá bạc hôm nay 29/11 trong nước: Phú Quý bán ra 1,577 triệu đồng/lượng - Thế giới tiếp thị",
-      "title_vi": "",
-      "summary": "",
-      "tag": "",
-      "source": "Thế giới tiếp thị",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZlRVVFhaTXZJbTJYcUliMjdKLUV2UGRKcVF1T01qZzVLSXJqM0lLX0dXUF9qeG1aa1lmcG5BWUdCbjE4c3dpdVZjLTgteE5ybnhPU25RMjFNdWZhX0l3eVc2N2ZQckFfazFYWEhWOGVmVGhwbk4zTU5NdmJFZ194VTJiUUhPYnBYUTlLbHQxLXhRV1p1aGJLZWNEanVHRmtKNUJsOUxXMHBPcE83cnpicHFzWmNuTnVKYVhHS1d3OWs4cjJndGdaUHBHUGtXOU9GWFhr?oc=5",
-      "published_at": "Sun, 29 Nov 2026 01:21:00 GMT",
-      "section": "silver",
-      "sections": [
-        "silver"
-      ],
-      "first_seen_at": "2026-11-29T10:38:22+07:00",
-      "edited": false
-    },
-    {
-      "id": "51d34dd4ebf6a4b21cd2",
-      "title": "Giá bạc hôm nay 29/11/2026: Giá bạc trong nước đi ngang, bạc thế giới giữ trên 43 USD/ounce - Tạp chí Doanh nghiệp và Hội nhập",
-      "title_vi": "Giá bạc hôm nay 29/11/2026: Giá bạc trong nước đi ngang, bạc thế giới giữ trên 43 USD/ounce",
-      "summary": "Vào ngày 29/11/2026, giá bạc trong nước duy trì mức đi ngang. Trên thị trường quốc tế, bạc giữ mức trên 43 USD mỗi ounce.",
-      "tag": "Giá bạc",
-      "source": "Tạp chí Doanh nghiệp và Hội nhập",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQWlEUXJNTUc0UzFXOUJtaXdqN3hsTDVPbW5yZ09FMTYxYkxnWU9lTW8ySXI2TWU2X2JfNnJvaXlLcTZPSHZ0UENLUEZRMzlJdjh3Y25FaG1KcmtkVThDZWdZTFp0YlAtay1SekV1aFdsZzh3WDlIZTFORlBzblJxMEJQcUlBNTNnbmNvSnRQVG9EdUlCdWZNaWFwczVES3liRnd2SlU0ZjdYTlhjeVIyQWFEdjQ5eURMbHg2R2ZUYnhqTlhVX25z?oc=5",
-      "published_at": "Sun, 29 Nov 2026 01:15:42 GMT",
-      "section": "silver",
-      "sections": [
-        "silver"
-      ],
-      "first_seen_at": "2026-11-29T10:38:22+07:00",
-      "edited": true
-    },
-    {
-      "id": "e257c0ee41fa783f2b98",
-      "title": "Tuần giao dịch giàu cảm xúc: Bán tháo diện rộng, VN-Index đánh rơi gần 35 điểm - Thời Báo Ngân Hàng",
-      "title_vi": "Tuần giao dịch giàu cảm xúc: Bán tháo diện rộng, VN-Index đánh rơi gần 35 điểm",
-      "summary": "Trong tuần giao dịch, đã xảy ra bán tháo rộng rãi, khiến VN-Index giảm gần 35 điểm. Tình hình tạo ra cảm xúc mạnh trên thị trường.",
-      "tag": "VN-Index",
-      "source": "Thời Báo Ngân Hàng",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSmc0bmI0b294blpHTnNhYVJCQlU4MUJYU29vSldQSlZTb1A0cU0weUtteXktZVdNOHY5cHYwLTJRUEZfYjFNQmNnMU9DYVhYQk1ISmV2b2lMYWFxSzQzV1NUcW1qTG1wanQ5V3BpWHdDUXlCM1M2bnlOTXBXX3RtZDF3c3JoY05QVnNpZkxRTjdoTFI5X1RmQ19RTk9xdmhheV9HYTFodXlVZVdOanRSS2FmNWJWdw?oc=5",
-      "published_at": "Sun, 29 Nov 2026 01:07:26 GMT",
-      "section": "stocks",
-      "sections": [
-        "stocks",
-        "vietnam"
-      ],
-      "first_seen_at": "2026-11-29T10:38:22+07:00",
-      "edited": true
-    },
-    {
-      "id": "85c69f5160c88e899c55",
-      "title": "KN Holdings khởi công dự án điện mặt trời nổi hơn 7.661 tỷ đồng - VnExpress",
-      "title_vi": "",
-      "summary": "",
-      "tag": "",
-      "source": "VnExpress",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMHNhdE02WHk2YU5wX0VxUmpWeW1PR1J5Nk1lNEdjSWVBSlF5U1k2NVlVQ2Y5a3ltX2xoREhiTnpjOWF0dElvakRBOF9kb1htWlU3a3V4eHYweXhqdXZHaWNZdFVzdTZSRUVTSndtMWJEdlg1RndPQ3M3YnRnWGR0Z1ZheFIzaW1fcjQ4TGZ6c3FOZ3ZWckZnOUhvb250bGs?oc=5",
-      "published_at": "Sun, 29 Nov 2026 01:00:00 GMT",
-      "section": "energy",
-      "sections": [
-        "energy"
-      ],
-      "first_seen_at": "2026-11-29T10:38:22+07:00",
-      "edited": false
-    },
-    {
-      "id": "2b63eb75c73446c48cf1",
-      "title": "Chứng khoán tuần tới: VN-Index chưa thoát áp lực điều chỉnh - Việt Báo",
-      "title_vi": "",
-      "summary": "",
-      "tag": "",
-      "source": "Việt Báo",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQclpNbTNrUTZLMkZsb1p3TlRiLWI1MGR1dXRxSnBQYXNuYjktSThIbDVNUEw4SHJ5TjdIMEJmdjJrZVVVTEhYZ1BCNTdvV0Y0eHp2VGhEUFVOTDE3U0NyQUZaRndNSXAydDJpQ1RjVWpSdnJKN2ZfdjM4bkZGaDItSi1NeVB2M0ZmV3oteWVYRmI0N1U?oc=5",
-      "published_at": "Sun, 29 Nov 2026 00:52:21 GMT",
-      "section": "stocks",
-      "sections": [
-        "stocks",
-        "vietnam"
-      ],
-      "first_seen_at": "2026-11-29T10:38:22+07:00",
-      "edited": false
-    },
-    {
-      "id": "877164847bbd8919cabb",
-      "title": "Trump Admin Proposes Tariff's Against China - news8000.com",
-      "title_vi": "",
-      "summary": "",
-      "tag": "",
-      "source": "news8000.com",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOX19SRE1oRXc0OTVLT1ZPaVc0Nkk4bk9BUTRxeEVuVmtJMXBEckRDUUQtVkY0dDdWS0l1LVp6WnBrZENsdGdncHdlbnRCcTB0M0JXaHFHWXJvZC1KeVJSaFE5dEpKUXNldkpQSUE3cUI2TlBKV3lDZEdxd3E4WE1ER1h6eFBIenRKd0lpMWpfN1FFTFVTSVgzNDNpUV9sYks4TnozQ3AzYTI5SEo0TTZsWjlMcVJrT2NXWkNtOA?oc=5",
-      "published_at": "Sun, 29 Nov 2026 00:48:00 GMT",
-      "section": "trade_policy",
-      "sections": [
-        "trade_policy"
-      ],
-      "first_seen_at": "2026-11-29T10:38:22+07:00",
-      "edited": false
-    },
-    {
-      "id": "c9bad681abb400bd27bf",
-      "title": "Thanksgiving inflation, the Fed’s debt trap, and Gold’s eastward shift [Video] - FXStreet",
-      "title_vi": "",
-      "summary": "",
-      "tag": "",
-      "source": "FXStreet",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWm1pSm5RbEl0ZWpnTjFTTzhmX09PTVAxUldiYU1mZTd0Y2xxNVRROWxhY2t3NUlON1pSZy1BLWlCN3E3alRoOGpTUTIyR3NnbGI2Z180LTFtZVk0OVpsZEJXNEZaUGh5SGdBdkRmZmhCcjIzNDFVdUZURVVYSVhWMkF5NWNSSmptX2hjc0FlUDZaUlIyYlhSWVNqNk1jQVlVTUw5dlBIcHlVenBDWloxUDVXWQ?oc=5",
-      "published_at": "Sun, 29 Nov 2026 00:29:27 GMT",
-      "section": "macro",
-      "sections": [
-        "macro"
-      ],
-      "first_seen_at": "2026-11-30T04:26:30+07:00",
-      "edited": false
-    },
-    {
-      "id": "07aafb41c296563d065b",
-      "title": "VN-Index đứng vững nhờ dòng tiền nội? - 24HMoney",
-      "title_vi": "",
-      "summary": "",
-      "tag": "",
-      "source": "24HMoney",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQeGxmN21PM0JTWmlnQUdyUDB2cHIxWUgwdDJWYldwbHNGS1g0a3JqX1pIa2VOUk1MN1VERUt6cFI4d25yb3p4SnNnbVdQVmZSeVAtaUhHQkVrbi0tVHUtMlh0d0drUExnVkMxNVJzay15RG9XYlFZanlHaEFrZGhkREVrSQ?oc=5",
-      "published_at": "Sun, 29 Nov 2026 00:01:19 GMT",
-      "section": "stocks",
-      "sections": [
-        "stocks",
-        "vietnam"
-      ],
-      "first_seen_at": "2026-11-29T10:38:22+07:00",
-      "edited": false
-    },
-    {
-      "id": "7d52f6b9102902e67090",
-      "title": "VN-Index chờ 'sóng tăng' trong năm 2027 - Nhadautu.vn",
-      "title_vi": "VN-Index chờ “sóng tăng” trong năm 2027",
-      "summary": "Nhadautu.vn cho rằng VN-Index đang chờ một đợt tăng mạnh trong năm 2027.",
-      "tag": "VN-Index",
-      "source": "Nhadautu.vn",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5WU1VpNFA2eW9WSnhCcTB1VUNzUENDN19zOEFMT3dPNElpSXM0VmN5U0pISG5DdS03Nk9NcFB5Qmtic0JxcG9DaFFOU2xRakI2QkdnRnRFalFMMkNhSV9iSHdFUzZmVFRHR1JQYXIxNkIyYmk3VjJqSU1n?oc=5",
-      "published_at": "Sun, 29 Nov 2026 00:00:00 GMT",
-      "section": "stocks",
-      "sections": [
-        "stocks",
-        "vietnam"
-      ],
-      "first_seen_at": "2026-11-29T10:38:22+07:00",
-      "edited": true
-    },
-    {
-      "id": "a35cdcf77d301fb8edba",
-      "title": "Khánh Hòa có thêm hai dự án điện mặt trời gần 200 MW - Nhadautu.vn",
-      "title_vi": "",
-      "summary": "",
-      "tag": "",
-      "source": "Nhadautu.vn",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVUZ0enU4R2RKc0RJZ1E1Wm1YekVncllFa05aTmtXNFk1LTdiQ19wY1dySlN2cW5YcWp3TGtVd0pOT19sdkR3QTdjRkdJUmpYbGJaeGxpT25RczNvY2I1czR0ampJTlF6M0dHVWFtdzU0ajVSRnJSSUtfdTMxVUg0dElLZWtCRVZWaWVQbzFn?oc=5",
-      "published_at": "Sun, 29 Nov 2026 00:00:00 GMT",
-      "section": "energy",
-      "sections": [
-        "energy"
-      ],
-      "first_seen_at": "2026-11-29T10:38:22+07:00",
-      "edited": false
-    },
-    {
-      "id": "4c87a0c364c46c2d268e",
-      "title": "Lắp điện mặt trời mái nhà: Pin lưu trữ có cần thiết? - Báo Dân trí",
-      "title_vi": "",
-      "summary": "",
-      "tag": "",
-      "source": "Báo Dân trí",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZXkyOUVqNXlyd2dJYTJkdDRHbmtEZjZLUy1sRmczRmh3YnM1RmxseThxS29RaFREN29lTU1vYUEzZEhLZGo5bVpMZ1RvVDRGVEpYUnpFQUlaT21pTTFFRmhYZVJmQld3N3h6MmVwLXJyUVNBbGNZUDFib09qb3ZSbWoxUFVqdkcwY29KQTIwUTRYQ0RCbXNBbU5qUXlsbWs5MVdheWlQUW4?oc=5",
-      "published_at": "Sat, 28 Nov 2026 23:43:31 GMT",
-      "section": "energy",
-      "sections": [
-        "energy"
-      ],
-      "first_seen_at": "2026-11-29T10:38:22+07:00",
       "edited": false
     }
   ]
